@@ -21,3 +21,21 @@ Return `Day` and `Cancellation Rate` in any order.
 ### Approach
 
 Join `Trips` to `Users` twice (once for client, once for driver), filter to unbanned users and dates `2013-10-01`..`2013-10-03`, and compute the daily cancellation ratio rounded to 2 decimals.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    t.request_at AS Day,
+    ROUND(
+        SUM(CASE WHEN t.status != 'completed' THEN 1 ELSE 0 END) / COUNT(*),
+        2
+    ) AS `Cancellation Rate`
+FROM Trips t
+JOIN Users c
+  ON t.client_id = c.users_id AND c.banned = 'No'
+JOIN Users d
+  ON t.driver_id = d.users_id AND d.banned = 'No'
+WHERE t.request_at BETWEEN '2013-10-01' AND '2013-10-03'
+GROUP BY t.request_at;
+```
