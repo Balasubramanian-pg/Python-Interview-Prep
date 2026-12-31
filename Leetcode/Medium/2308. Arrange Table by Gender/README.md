@@ -18,3 +18,25 @@ This problem asks us to rearrange the Genders table so that rows alternate betwe
 ### Approach
 
 The reference SQL query solves this problem using window functions for ranking or row-to-row comparisons, `UNION` to combine result sets, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+(SELECT *, ROW_NUMBER() OVER (ORDER BY user_id) AS row_num
+ FROM Genders
+ WHERE gender = 'female')
+UNION ALL
+(SELECT *, ROW_NUMBER() OVER (ORDER BY user_id) AS row_num
+ FROM Genders
+ WHERE gender = 'other')
+UNION ALL
+(SELECT *, ROW_NUMBER() OVER (ORDER BY user_id) AS row_num
+ FROM Genders
+ WHERE gender = 'male')
+ORDER BY row_num,
+         CASE gender
+           WHEN 'female' THEN 1
+           WHEN 'other' THEN 2
+           WHEN 'male' THEN 3
+         END
+```
