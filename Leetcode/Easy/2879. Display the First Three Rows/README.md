@@ -23,3 +23,8 @@ import pandas as pd
 def selectFirstRows(employees: pd.DataFrame) -> pd.DataFrame:
     return employees.head(3)
 ```
+
+### Edge Cases & Review Notes
+
+- If `employees` has fewer than 3 rows, `head(3)` returns all available rows without raising.
+- Does not mutate the input DataFrame.
