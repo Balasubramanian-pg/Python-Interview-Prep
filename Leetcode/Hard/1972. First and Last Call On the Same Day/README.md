@@ -41,3 +41,7 @@ SELECT DISTINCT user_id
 FROM DailyCalls
 WHERE first_contact = last_contact
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
