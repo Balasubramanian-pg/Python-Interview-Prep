@@ -160,7 +160,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1141. User Activity For The Past 30 Days I](Leetcode/Easy/1141.%20User%20Activity%20for%20the%20Past%2030%20Days%20I/README.md)
 - [1142. User Activity For The Past 30 Days Ii](Leetcode/Easy/1142.%20User%20Activity%20for%20the%20Past%2030%20Days%20II/README.md)
 - [1148. Article Views I](Leetcode/Easy/1148.%20Article%20Views%20I/README.md)
-- [1173. Immediate Food Delivery I](Leetcode/Easy/1173.%20Immediate%20Food%20Delivery%20I.md)
+- [1173. Immediate Food Delivery I](Leetcode/Easy/1173.%20Immediate%20Food%20Delivery%20I/README.md)
 - [1179. Reformat Department Table](Leetcode/Easy/1179.%20Reformat%20Department%20Table.md)
 - [1211. Queries Quality And Percentage](Leetcode/Easy/1211.%20Queries%20Quality%20and%20Percentage.md)
 - [1241. Number Of Comments Per Post](Leetcode/Easy/1241.%20Number%20of%20Comments%20per%20Post.md)
