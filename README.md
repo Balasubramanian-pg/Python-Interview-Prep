@@ -236,7 +236,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2881. Create A New Column](Leetcode/Easy/2881.%20Create%20a%20New%20Column/README.md)
 - [2882. Drop Duplicate Rows](Leetcode/Easy/2882.%20Drop%20Duplicate%20Rows/README.md)
 - [2883. Drop Missing Data](Leetcode/Easy/2883.%20Drop%20Missing%20Data/README.md)
-- [2884. Modify Columns](Leetcode/Easy/2884.%20Modify%20Columns.md)
+- [2884. Modify Columns](Leetcode/Easy/2884.%20Modify%20Columns/README.md)
 - [2885. Rename Columns](Leetcode/Easy/2885.%20Rename%20Columns.md)
 - [2886. Change Data Type](Leetcode/Easy/2886.%20Change%20Data%20Type.md)
 - [2887. Fill Missing Data](Leetcode/Easy/2887.%20Fill%20Missing%20Data.md)
