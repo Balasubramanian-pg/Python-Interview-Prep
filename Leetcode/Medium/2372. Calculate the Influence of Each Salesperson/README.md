@@ -20,3 +20,16 @@ Table: `Salesperson`
 ### Approach
 
 The reference SQL query solves this problem using outer joins to preserve unmatched rows, `GROUP BY` aggregation.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    sp.salesperson_id,
+    sp.name,
+    COALESCE(SUM(s.price), 0) as total
+FROM Salesperson sp
+LEFT JOIN Customer c ON sp.salesperson_id = c.salesperson_id
+LEFT JOIN Sales s ON c.customer_id = s.customer_id
+GROUP BY sp.salesperson_id, sp.name
+```
