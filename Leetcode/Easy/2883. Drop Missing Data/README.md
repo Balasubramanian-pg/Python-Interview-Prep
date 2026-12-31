@@ -2,3 +2,13 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 2883. Drop Missing Data
+
+## Problem
+
+Given a pandas `DataFrame` named `students` with columns `student_id`, `name`, and `age`, drop any row where the `name` column is missing (`NaN` / `None`).
+
+## Solution
+
+*Solution coming soon.*
