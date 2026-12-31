@@ -73,7 +73,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2051]` **Monthly Active Users**](002%20Medium/2051%20monthly%20active%20users/README.md) — *Medium* (Aggregations & Grouping)
 - [`[2058]` **Total Shipment Weight**](001%20Easy/2058%20total%20shipment%20weight/README.md) — *Easy* (Window Functions & Ranking)
 - [`[2059]` **Player With Longest Streak**](003%20Hard/2059%20player%20with%20longest%20streak/README.md) — *Hard* (Date & Time Analytics)
-- [`[2060]` **Manager Of The Largest Department**](003%20Hard/2060%20manager%20of%20the%20largest%20department.md) — *Hard* (Data Transformation & Analytics)
+- [`[2060]` **Manager Of The Largest Department**](003%20Hard/2060%20manager%20of%20the%20largest%20department/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[2072]` **Active Users Per Platform**](001%20Easy/2072%20active%20users%20per%20platform/README.md) — *Easy* (Aggregations & Grouping)
 - [`[2075]` **Homework Results**](003%20Hard/2075%20homework%20results.md) — *Hard* (Data Transformation & Analytics)
 - [`[2097]` **Premium Accounts**](002%20Medium/2097%20premium%20accounts/README.md) — *Medium* (Joins & Relational Data)
@@ -315,7 +315,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2049]` **Total Order Per Status Per Service**](003%20Hard/2049%20total%20order%20per%20status%20per%20service/README.md) — *Hard* (Uber)
 - [`[2052]` **User Growth Rate**](003%20Hard/2052%20user%20growth%20rate/README.md) — *Hard* (Salesforce)
 - [`[2055]` **Average Customers Per City**](003%20Hard/2055%20average%20customers%20per%20city/README.md) — *Hard* (LinkedIn)
-- [`[2060]` **Manager Of The Largest Department**](003%20Hard/2060%20manager%20of%20the%20largest%20department.md) — *Hard* (Tech Industry)
+- [`[2060]` **Manager Of The Largest Department**](003%20Hard/2060%20manager%20of%20the%20largest%20department/README.md) — *Hard* (Tech Industry)
 - [`[2062]` **Questions In Second Quarter**](003%20Hard/2062%20questions%20in%20second%20quarter.md) — *Hard* (Meta / Facebook)
 - [`[2075]` **Homework Results**](003%20Hard/2075%20homework%20results.md) — *Hard* (Tech Industry)
 - [`[9642]` **Find The Number Of Unique Properties**](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties.md) — *Hard* (Airbnb)
@@ -424,7 +424,7 @@ Essential reading for senior data engineering technical rounds:
 | `2057` | **Weight For First Shipment** | 🔴 `Hard` | Amazon | Date & Time Analytics | [View Solution](003%20Hard/2057%20weight%20for%20first%20shipment/README.md) |
 | `2058` | **Total Shipment Weight** | 🟢 `Easy` | Tech Industry | Window Functions & Ranking | [View Solution](001%20Easy/2058%20total%20shipment%20weight/README.md) |
 | `2059` | **Player With Longest Streak** | 🔴 `Hard` | Tech Industry | Date & Time Analytics | [View Solution](003%20Hard/2059%20player%20with%20longest%20streak/README.md) |
-| `2060` | **Manager Of The Largest Department** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2060%20manager%20of%20the%20largest%20department.md) |
+| `2060` | **Manager Of The Largest Department** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2060%20manager%20of%20the%20largest%20department/README.md) |
 | `2062` | **Questions In Second Quarter** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/2062%20questions%20in%20second%20quarter.md) |
 | `2063` | **Change Of Currency Exchange Rates** | 🔴 `Hard` | Salesforce | Date & Time Analytics | [View Solution](003%20Hard/2063%20change%20of%20currency%20exchange%20rates.md) |
 | `2072` | **Active Users Per Platform** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/2072%20active%20users%20per%20platform/README.md) |
