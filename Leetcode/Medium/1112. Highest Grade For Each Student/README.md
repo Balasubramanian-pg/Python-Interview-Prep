@@ -20,3 +20,27 @@ This is essentially a "group by with top N per group" problem, which is a common
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, table joins to combine related entities, `GROUP BY` aggregation, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH MaxGrades AS (
+    -- Step 1: Find maximum grade for each student
+    SELECT student_id, MAX(grade) AS max_grade
+    FROM Enrollments
+    GROUP BY student_id
+),
+EligibleCourses AS (
+    -- Step 2: Get all courses that match the max grade for each student
+    SELECT e.student_id, e.course_id, e.grade,
+           ROW_NUMBER() OVER(PARTITION BY e.student_id
+                            ORDER BY e.course_id) AS row_num
+    FROM Enrollments e
+    JOIN MaxGrades m ON e.student_id = m.student_id AND e.grade = m.max_grade
+)
+-- Step 3: Select the course with lowest ID for each student
+SELECT student_id, course_id, grade
+FROM EligibleCourses
+WHERE row_num = 1
+ORDER BY student_id;
+```
