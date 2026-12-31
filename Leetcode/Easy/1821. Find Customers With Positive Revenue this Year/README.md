@@ -18,3 +18,11 @@ This problem asks us to find customer_ids who had positive revenue specifically 
 ### Approach
 
 The reference SQL query filters and projects the required columns directly from the source table(s).
+
+### Reference SQL Solution
+
+```sql
+SELECT customer_id
+FROM Customers
+WHERE year = 2021 AND revenue > 0
+```
