@@ -434,7 +434,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1369. Get The Second Most Recent Activity](Leetcode/Hard/1369.%20Get%20the%20Second%20Most%20Recent%20Activity/README.md)
 - [1384. Total Sales Amount By Year](Leetcode/Hard/1384.%20Total%20Sales%20Amount%20by%20Year/README.md)
 - [1412. Find The Quiet Students In All Exams](Leetcode/Hard/1412.%20Find%20the%20Quiet%20Students%20in%20All%20Exams/README.md)
-- [1479. Sales By Day Of The Week](Leetcode/Hard/1479.%20Sales%20by%20Day%20of%20the%20Week.md)
+- [1479. Sales By Day Of The Week](Leetcode/Hard/1479.%20Sales%20by%20Day%20of%20the%20Week/README.md)
 - [1635. Hopper Company Queries I](Leetcode/Hard/1635.%20Hopper%20Company%20Queries%20I.md)
 - [1645. Hopper Company Queries Ii](Leetcode/Hard/1645.%20Hopper%20Company%20Queries%20II.md)
 - [1651. Hopper Company Queries Iii](Leetcode/Hard/1651.%20Hopper%20Company%20Queries%20III.md)
