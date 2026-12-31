@@ -24,3 +24,8 @@ SET sex = CASE
             WHEN sex = 'm' THEN 'f'
           END;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
