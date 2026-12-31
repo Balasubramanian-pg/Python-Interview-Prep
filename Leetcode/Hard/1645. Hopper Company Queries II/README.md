@@ -73,3 +73,10 @@ LEFT JOIN
 ORDER BY
     m.month;
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
+- Use `COUNT(DISTINCT ...)` carefully when source tables can contain duplicate rows.
+- Check rounding precision and guard against division by zero on empty groups.
+- Confirm tie-breaker sort columns and directions match the specification.
