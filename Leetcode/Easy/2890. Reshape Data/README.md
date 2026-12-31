@@ -8,4 +8,6 @@ Given a wide pandas `DataFrame` named `report` with columns `product`, `quarter_
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Use `pd.melt` with `id_vars=['product']`, `var_name='quarter'`, and `value_name='sales'` to unpivot wide data to long format.
