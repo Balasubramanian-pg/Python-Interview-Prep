@@ -22,3 +22,28 @@ Return `employee_id`, `employee_name`, `department`, and `meeting_heavy_weeks`, 
 ### Approach
 
 Aggregate `duration_hours` by employee and ISO week (`YEARWEEK(meeting_date, 1)` for Monday–Sunday), filter weeks > 20 hours, and count meeting-heavy weeks `>= 2`.
+
+### Reference SQL Solution
+
+```sql
+WITH WeeklyMeetings AS (
+    SELECT
+        employee_id,
+        YEARWEEK(meeting_date, 1) AS yr_wk,
+        SUM(duration_hours) AS total_hours
+    FROM meetings
+    GROUP BY employee_id, yr_wk
+    HAVING SUM(duration_hours) > 20
+)
+SELECT
+    e.employee_id,
+    e.employee_name,
+    e.department,
+    COUNT(*) AS meeting_heavy_weeks
+FROM WeeklyMeetings wm
+JOIN employees e
+  ON wm.employee_id = e.employee_id
+GROUP BY e.employee_id, e.employee_name, e.department
+HAVING COUNT(*) >= 2
+ORDER BY meeting_heavy_weeks DESC, e.employee_name ASC;
+```
