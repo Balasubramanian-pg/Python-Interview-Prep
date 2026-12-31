@@ -47,3 +47,8 @@ GROUP BY e.employee_id, e.employee_name, e.department
 HAVING COUNT(*) >= 2
 ORDER BY meeting_heavy_weeks DESC, e.employee_name ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Use mode `1` in `YEARWEEK(date, 1)` so weeks run Monday–Sunday.
+- Strictly greater than `20` hours qualifies a week as meeting-heavy.
