@@ -41,3 +41,7 @@ SELECT
 FROM InstallDates i
 GROUP BY i.install_dt;
 ```
+
+### Edge Cases & Review Notes
+
+- Check rounding precision and guard against division by zero on empty groups.
