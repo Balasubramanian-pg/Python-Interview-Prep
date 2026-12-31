@@ -184,7 +184,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10351]` **Activity Rank**](002%20Medium/10351%20activity%20rank/README.md) — *Medium* (Window Functions & Ranking)
 
 ### Amazon (4 Questions)
-- [`[2057]` **Weight For First Shipment**](003%20Hard/2057%20weight%20for%20first%20shipment.md) — *Hard* (Date & Time Analytics)
+- [`[2057]` **Weight For First Shipment**](003%20Hard/2057%20weight%20for%20first%20shipment/README.md) — *Hard* (Date & Time Analytics)
 - [`[2136]` **Customer Tracking**](003%20Hard/2136%20customer%20tracking.md) — *Hard* (Window Functions & Ranking)
 - [`[10322]` **Finding User Purchases**](002%20Medium/10322%20finding%20user%20purchases/README.md) — *Medium* (Window Functions & Ranking)
 - [`[10553]` **Finding Purchases**](002%20Medium/10553%20finding%20purchases/README.md) — *Medium* (Window Functions & Ranking)
@@ -362,7 +362,7 @@ Essential reading for senior data engineering technical rounds:
 ### Date & Time Analytics (17 Questions)
 - [`[2018]` **Inactive Free Users**](003%20Hard/2018%20inactive%20free%20users/README.md) — *Hard* (Tech Industry)
 - [`[2035]` **Avg Order Cost During Rush Hours**](003%20Hard/2035%20avg%20order%20cost%20during%20rush%20hours/README.md) — *Hard* (DoorDash)
-- [`[2057]` **Weight For First Shipment**](003%20Hard/2057%20weight%20for%20first%20shipment.md) — *Hard* (Amazon)
+- [`[2057]` **Weight For First Shipment**](003%20Hard/2057%20weight%20for%20first%20shipment/README.md) — *Hard* (Amazon)
 - [`[2059]` **Player With Longest Streak**](003%20Hard/2059%20player%20with%20longest%20streak.md) — *Hard* (Tech Industry)
 - [`[2063]` **Change Of Currency Exchange Rates**](003%20Hard/2063%20change%20of%20currency%20exchange%20rates.md) — *Hard* (Salesforce)
 - [`[2163]` **Sorting Movies By Duration Time**](002%20Medium/2163%20sorting%20movies%20by%20duration%20time/README.md) — *Medium* (Netflix)
@@ -421,7 +421,7 @@ Essential reading for senior data engineering technical rounds:
 | `2053` | **Retention Rate** | 🔴 `Hard` | Salesforce | Window Functions & Ranking | [View Solution](003%20Hard/2053%20retention%20rate/README.md) |
 | `2054` | **Consecutive Days** | 🔴 `Hard` | Salesforce | Window Functions & Ranking | [View Solution](003%20Hard/2054%20consecutive%20days/README.md) |
 | `2055` | **Average Customers Per City** | 🔴 `Hard` | LinkedIn | Data Transformation & Analytics | [View Solution](003%20Hard/2055%20average%20customers%20per%20city/README.md) |
-| `2057` | **Weight For First Shipment** | 🔴 `Hard` | Amazon | Date & Time Analytics | [View Solution](003%20Hard/2057%20weight%20for%20first%20shipment.md) |
+| `2057` | **Weight For First Shipment** | 🔴 `Hard` | Amazon | Date & Time Analytics | [View Solution](003%20Hard/2057%20weight%20for%20first%20shipment/README.md) |
 | `2058` | **Total Shipment Weight** | 🟢 `Easy` | Tech Industry | Window Functions & Ranking | [View Solution](001%20Easy/2058%20total%20shipment%20weight/README.md) |
 | `2059` | **Player With Longest Streak** | 🔴 `Hard` | Tech Industry | Date & Time Analytics | [View Solution](003%20Hard/2059%20player%20with%20longest%20streak.md) |
 | `2060` | **Manager Of The Largest Department** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2060%20manager%20of%20the%20largest%20department.md) |
