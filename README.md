@@ -206,7 +206,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1821. Find Customers With Positive Revenue This Year](Leetcode/Easy/1821.%20Find%20Customers%20With%20Positive%20Revenue%20this%20Year/README.md)
 - [183. Customers Who Never Order](Leetcode/Easy/183.%20Customers%20Who%20Never%20Order/README.md)
 - [1853. Convert Date Format](Leetcode/Easy/1853.%20Convert%20Date%20Format/README.md)
-- [1873. Calculate Special Bonus](Leetcode/Easy/1873.%20Calculate%20Special%20Bonus.md)
+- [1873. Calculate Special Bonus](Leetcode/Easy/1873.%20Calculate%20Special%20Bonus/README.md)
 - [1890. The Latest Login In 2020](Leetcode/Easy/1890.%20The%20Latest%20Login%20in%202020.md)
 - [1939. Users That Actively Request Confirmation Messages](Leetcode/Easy/1939.%20Users%20That%20Actively%20Request%20Confirmation%20Messages.md)
 - [196. Delete Duplicate Emails](Leetcode/Easy/196.%20Delete%20Duplicate%20Emails.md)
