@@ -11,4 +11,6 @@ To solve this problem, I need to update all 'f' values to 'm' and all 'm' values
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using `CASE WHEN` conditional logic.
