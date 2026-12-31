@@ -38,3 +38,8 @@ FROM Bounds
 WHERE cum_asc >= total_cnt / 2.0
   AND cum_desc >= total_cnt / 2.0;
 ```
+
+### Edge Cases & Review Notes
+
+- Works for both even and odd total counts because `AVG(num)` averages the two middle values when even.
+- Use `2.0` to avoid integer division.
