@@ -14,3 +14,19 @@ Let me solve this problem step by step while explaining my thought process.
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `HAVING` to filter aggregated groups.
+
+### Reference SQL Solution
+
+```sql
+SELECT project_id
+FROM Project
+GROUP BY project_id
+HAVING COUNT(employee_id) = (
+    SELECT MAX(emp_count)
+    FROM (
+        SELECT COUNT(employee_id) AS emp_count
+        FROM Project
+        GROUP BY project_id
+    ) AS counts
+);
+```
