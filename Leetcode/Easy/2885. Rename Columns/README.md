@@ -32,3 +32,8 @@ def renameColumns(students: pd.DataFrame) -> pd.DataFrame:
         'age': 'age_in_years',
     })
 ```
+
+### Edge Cases & Review Notes
+
+- Returns a new DataFrame by default without mutating the caller's object.
+- Unmapped columns remain untouched.
