@@ -43,3 +43,8 @@ FROM RankedCalls
 WHERE rn <= 3
 ORDER BY type DESC, duration_formatted DESC, first_name DESC;
 ```
+
+### Edge Cases & Review Notes
+
+- Use `SEC_TO_TIME(duration)` (or `TIME_FORMAT(SEC_TO_TIME(duration), '%H:%i:%s')`) for `HH:MM:SS` formatting.
+- Verify the exact descending sort order: `type DESC, duration_formatted DESC, first_name DESC`.
