@@ -20,3 +20,21 @@ The problem asks us to:
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `CASE WHEN` conditional logic, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    ad_id,
+    ROUND(
+      IFNULL(
+        COUNT(CASE WHEN action = 'Clicked' THEN 1 END) /
+        COUNT(CASE WHEN action IN ('Clicked', 'Viewed') THEN 1 END) * 100,
+        0
+      ),
+      2
+    ) AS ctr
+FROM Ads
+GROUP BY ad_id
+ORDER BY ctr DESC, ad_id;
+```
