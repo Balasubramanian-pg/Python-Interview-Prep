@@ -16,3 +16,24 @@ Let's build the solution incrementally:
 ### Approach
 
 The reference SQL query solves this problem using table joins to combine related entities.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    l1.account_id,
+    l1.ip_address AS ip1,
+    l2.ip_address AS ip2,
+    l1.login AS login1,
+    l1.logout AS logout1,
+    l2.login AS login2,
+    l2.logout AS logout2
+FROM
+    LogInfo l1
+JOIN
+    LogInfo l2 ON l1.account_id = l2.account_id
+WHERE
+    l1.ip_address != l2.ip_address
+    AND l1.login <= l2.logout
+    AND l2.login <= l1.logout;
+```
