@@ -378,7 +378,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [3056. Snaps Analysis](Leetcode/Medium/3056.%20Snaps%20Analysis/README.md)
 - [3058. Friends With No Mutual Friends](Leetcode/Medium/3058.%20Friends%20With%20No%20Mutual%20Friends/README.md)
 - [3087. Find Trending Hashtags](Leetcode/Medium/3087.%20Find%20Trending%20Hashtags/README.md)
-- [3089. Find Bursty Behavior](Leetcode/Medium/3089.%20Find%20Bursty%20Behavior.md)
+- [3089. Find Bursty Behavior](Leetcode/Medium/3089.%20Find%20Bursty%20Behavior/README.md)
 - [3118. Friday Purchase Iii](Leetcode/Medium/3118.%20Friday%20Purchase%20III.md)
 - [3124. Find Longest Calls](Leetcode/Medium/3124.%20Find%20Longest%20Calls.md)
 - [3126. Server Utilization Time](Leetcode/Medium/3126.%20Server%20Utilization%20Time.md)
