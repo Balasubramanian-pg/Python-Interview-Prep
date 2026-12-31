@@ -116,7 +116,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10128]` **Abigail Breslin Nominations**](001%20Easy/10128.%20Abigail%20Breslin%20Nominations/README.md) — *Easy* (Date & Time Analytics)
 - [`[10148]` **Find The Top 5 Cities With The Most 5 Star Businesses**](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines/README.md) — *Hard* (Window Functions & Ranking)
 - [`[10161]` **Ranking Hosts By Beds**](002%20Medium/10161%20ranking%20hosts%20by%20beds/README.md) — *Medium* (Window Functions & Ranking)
-- [`[10164]` **Total Adwords Earnings**](001%20Easy/10164%20total%20adwords%20earnings/README.md) — *Easy* (Aggregations & Grouping)
+- [`[10164]` **Total Adwords Earnings**](001%20Easy/10164.%20Total%20Adwords%20Earnings/README.md) — *Easy* (Aggregations & Grouping)
 - [`[10167]` **Total Number Of Housing Units**](001%20Easy/10167%20total%20number%20of%20housing%20units/README.md) — *Easy* (Date & Time Analytics)
 - [`[10170]` **Gende With Most Doctor Appointments**](001%20Easy/10170%20gende%20with%20most%20doctor%20appointments/README.md) — *Easy* (Aggregations & Grouping)
 - [`[10172]` **Best Selling Item**](003%20Hard/10172%20best%20selling%20item/README.md) — *Hard* (Joins & Relational Data)
@@ -298,7 +298,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10006]` **Find The Averag Distance Traveled In Each Hour**](001%20Easy/10006.%20Find%20The%20Averag%20Distance%20Traveled%20In%20Each%20Hour/README.md) — *Easy* (Tech Industry)
 - [`[10026]` **Aroma-based Winery Search.**](003%20Hard/10026%20aroma%20based%20winery%20search/README.md) — *Hard* (Tech Industry)
 - [`[10049]` **Reviews Of Categories**](002%20Medium/10049%20reviews%20of%20categories/README.md) — *Medium* (Meta / Facebook)
-- [`[10164]` **Total Adwords Earnings**](001%20Easy/10164%20total%20adwords%20earnings/README.md) — *Easy* (Tech Industry)
+- [`[10164]` **Total Adwords Earnings**](001%20Easy/10164.%20Total%20Adwords%20Earnings/README.md) — *Easy* (Tech Industry)
 - [`[10170]` **Gende With Most Doctor Appointments**](001%20Easy/10170%20gende%20with%20most%20doctor%20appointments/README.md) — *Easy* (Tech Industry)
 - [`[10176]` **Bikes Last Used**](001%20Easy/10176%20bikes%20last%20used/README.md) — *Easy* (Tech Industry)
 - [`[10182]` **Number Of Streets Per Zip Code**](002%20Medium/10182%20number%20of%20streets%20per%20zip%20code/README.md) — *Medium* (Salesforce)
@@ -502,7 +502,7 @@ Essential reading for senior data engineering technical rounds:
 | `10148` | **Find The Top 5 Cities With The Most 5 Star Businesses** | 🔴 `Hard` | Tech Industry | Window Functions & Ranking | [View Solution](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines/README.md) |
 | `10159` | **Ranking Most Active Guests** | 🟡 `Medium` | Airbnb | Window Functions & Ranking | [View Solution](002%20Medium/10159%20ranking%20most%20active%20guests/README.md) |
 | `10161` | **Ranking Hosts By Beds** | 🟡 `Medium` | Tech Industry | Window Functions & Ranking | [View Solution](002%20Medium/10161%20ranking%20hosts%20by%20beds/README.md) |
-| `10164` | **Total Adwords Earnings** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10164%20total%20adwords%20earnings/README.md) |
+| `10164` | **Total Adwords Earnings** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10164.%20Total%20Adwords%20Earnings/README.md) |
 | `10167` | **Total Number Of Housing Units** | 🟢 `Easy` | Tech Industry | Date & Time Analytics | [View Solution](001%20Easy/10167%20total%20number%20of%20housing%20units/README.md) |
 | `10170` | **Gende With Most Doctor Appointments** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10170%20gende%20with%20most%20doctor%20appointments/README.md) |
 | `10171` | **Find The Genre Of The Person With The Most Number Of Oscar Winnings** | 🔴 `Hard` | Netflix | Joins & Relational Data | [View Solution](003%20Hard/10171%20find%20the%20genre%20of%20the%20person%20with%20the%20most%20number%20/README.md) |
