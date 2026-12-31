@@ -24,3 +24,13 @@ Date: 2025-07-29
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+-- MySQL with word boundaries (may not work as expected)
+SELECT product_id, name
+FROM Products
+WHERE name REGEXP '[[:<:]][0-9]{3}[[:>:]]'
+ORDER BY product_id;
+```
