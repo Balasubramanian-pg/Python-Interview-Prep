@@ -462,7 +462,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [StrataScratch Question ID: 10322 - Finding User Purchases](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/10322.%20Finding%20User%20Purchases/README.md)
 - [StrataScratch Question ID: 10351 - Activity Rank](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/10351.%20Activity%20Rank/README.md)
 - [StrataScratch Question ID: 10553 - Finding Purchases](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/10553.%20Finding%20Purchases/README.md)
-- [StrataScratch Question ID: 2032 - Signups By Billing Cycle](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/2032%20signups%20by%20billing%20cycle/README.md)
+- [StrataScratch Question ID: 2032 - Signups By Billing Cycle](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/2032.%20Signups%20By%20Billing%20Cycle/README.md)
 - [StrataScratch Question ID: 2039 - Products Report Summary](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/2039%20products%20report%20summary/README.md)
 - [StrataScratch Question ID: 2051 - Monthly Active Users](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/2051%20monthly%20active%20users/README.md)
 - [StrataScratch Question ID: 2097 - Premium Accounts](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/2097%20premium%20accounts/README.md)
