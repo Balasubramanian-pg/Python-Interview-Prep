@@ -20,3 +20,16 @@ Let's build the solution incrementally:
 ### Approach
 
 The reference SQL query filters and projects the required columns directly from the source table(s).
+
+### Reference SQL Solution
+
+```sql
+SELECT order_id, customer_id, order_type
+FROM Orders
+WHERE order_type = 0
+   OR (order_type = 1 AND customer_id NOT IN (
+       SELECT customer_id
+       FROM Orders
+       WHERE order_type = 0
+   ));
+```
