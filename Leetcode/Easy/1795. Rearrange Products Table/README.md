@@ -51,3 +51,7 @@ WHERE
 ORDER BY
     product_id, store;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
