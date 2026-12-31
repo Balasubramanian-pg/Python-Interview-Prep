@@ -208,7 +208,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1853. Convert Date Format](Leetcode/Easy/1853.%20Convert%20Date%20Format/README.md)
 - [1873. Calculate Special Bonus](Leetcode/Easy/1873.%20Calculate%20Special%20Bonus/README.md)
 - [1890. The Latest Login In 2020](Leetcode/Easy/1890.%20The%20Latest%20Login%20in%202020/README.md)
-- [1939. Users That Actively Request Confirmation Messages](Leetcode/Easy/1939.%20Users%20That%20Actively%20Request%20Confirmation%20Messages.md)
+- [1939. Users That Actively Request Confirmation Messages](Leetcode/Easy/1939.%20Users%20That%20Actively%20Request%20Confirmation%20Messages/README.md)
 - [196. Delete Duplicate Emails](Leetcode/Easy/196.%20Delete%20Duplicate%20Emails.md)
 - [1965. Employees With Missing Information](Leetcode/Easy/1965.%20Employees%20With%20Missing%20Information.md)
 - [197. Rising Temperature](Leetcode/Easy/197.%20Rising%20Temperature.md)
