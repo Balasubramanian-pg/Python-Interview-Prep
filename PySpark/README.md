@@ -81,7 +81,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2102]` **Flags Per Video**](002%20Medium/2102%20flags%20per%20video/README.md) — *Medium* (Aggregations & Grouping)
 - [`[2104]` **User With Most Approved Flags**](002%20Medium/2104%20user%20with%20most%20approved%20flags/README.md) — *Medium* (Joins & Relational Data)
 - [`[2125]` **Process A Refund**](002%20Medium/2125%20process%20a%20refund/README.md) — *Medium* (Joins & Relational Data)
-- [`[2126]` **Account Registrations**](002%20Medium/2126%20account%20registrations.md) — *Medium* (Aggregations & Grouping)
+- [`[2126]` **Account Registrations**](002%20Medium/2126%20account%20registrations/README.md) — *Medium* (Aggregations & Grouping)
 - [`[2150]` **Customers Who Purchased The Same Product**](002%20Medium/2150%20customers%20who%20purchased%20the%20same%20product.md) — *Medium* (Joins & Relational Data)
 - [`[2160]` **Oregon's Prior Month's Sales**](001%20Easy/2160%20oregon%20s%20prior%20month%20s%20sales/README.md) — *Easy* (Joins & Relational Data)
 - [`[9610]` **Find Students At Median Writing**](002%20Medium/9610%20find%20students%20at%20median%20writing.md) — *Medium* (Date & Time Analytics)
@@ -278,7 +278,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2051]` **Monthly Active Users**](002%20Medium/2051%20monthly%20active%20users/README.md) — *Medium* (Tech Industry)
 - [`[2072]` **Active Users Per Platform**](001%20Easy/2072%20active%20users%20per%20platform/README.md) — *Easy* (Tech Industry)
 - [`[2102]` **Flags Per Video**](002%20Medium/2102%20flags%20per%20video/README.md) — *Medium* (Tech Industry)
-- [`[2126]` **Account Registrations**](002%20Medium/2126%20account%20registrations.md) — *Medium* (Tech Industry)
+- [`[2126]` **Account Registrations**](002%20Medium/2126%20account%20registrations/README.md) — *Medium* (Tech Industry)
 - [`[9613]` **Find The Date With The Highest Opening Stock Price**](002%20Medium/9613%20find%20the%20date%20with%20the%20highest%20opening%20stock%20price.md) — *Medium* (Tech Industry)
 - [`[9614]` **Find The Average Difference Between Booking And Check-in Dates**](001%20Easy/9614%20find%20the%20average%20difference%20between%20booking%20and%20ch/README.md) — *Easy* (Tech Industry)
 - [`[9615]` **Solo Apartment Search**](001%20Easy/9615%20solo%20apartment%20search/README.md) — *Easy* (Tech Industry)
@@ -435,7 +435,7 @@ Essential reading for senior data engineering technical rounds:
 | `2102` | **Flags Per Video** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/2102%20flags%20per%20video/README.md) |
 | `2104` | **User With Most Approved Flags** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2104%20user%20with%20most%20approved%20flags/README.md) |
 | `2125` | **Process A Refund** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2125%20process%20a%20refund/README.md) |
-| `2126` | **Account Registrations** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/2126%20account%20registrations.md) |
+| `2126` | **Account Registrations** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/2126%20account%20registrations/README.md) |
 | `2136` | **Customer Tracking** | 🔴 `Hard` | Amazon | Window Functions & Ranking | [View Solution](003%20Hard/2136%20customer%20tracking.md) |
 | `2150` | **Customers Who Purchased The Same Product** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2150%20customers%20who%20purchased%20the%20same%20product.md) |
 | `2160` | **Oregon's Prior Month's Sales** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/2160%20oregon%20s%20prior%20month%20s%20sales/README.md) |

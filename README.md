@@ -573,7 +573,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 2102 - Flags Per Video](PySpark/002%20Medium/2102%20flags%20per%20video/README.md)
 - [StrataScratch Question ID: 2104 - User With Most Approved Flags](PySpark/002%20Medium/2104%20user%20with%20most%20approved%20flags/README.md)
 - [StrataScratch Question ID: 2125 - Process A Refund](PySpark/002%20Medium/2125%20process%20a%20refund/README.md)
-- [StrataScratch Question ID: 2126 - Account Registrations](PySpark/002%20Medium/2126%20account%20registrations.md)
+- [StrataScratch Question ID: 2126 - Account Registrations](PySpark/002%20Medium/2126%20account%20registrations/README.md)
 - [StrataScratch Question ID: 2150 - Customers Who Purchased The Same Product](PySpark/002%20Medium/2150%20customers%20who%20purchased%20the%20same%20product.md)
 - [StrataScratch Question ID: 2163 - Sorting Movies By Duration Time](PySpark/002%20Medium/2163%20sorting%20movies%20by%20duration%20time.md)
 - [StrataScratch Question ID: 9610 - Find Students At Median Writing](PySpark/002%20Medium/9610%20find%20students%20at%20median%20writing.md)
