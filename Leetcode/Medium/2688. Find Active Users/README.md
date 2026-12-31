@@ -20,3 +20,19 @@ Return distinct `user_id` values in any order.
 ### Approach
 
 Use `LAG(created_at)` partitioned by `user_id` ordered by `created_at` and filter for users with consecutive purchases `<= 7` days apart.
+
+### Reference SQL Solution
+
+```sql
+WITH Ordered AS (
+    SELECT
+        user_id,
+        created_at,
+        LAG(created_at) OVER (PARTITION BY user_id ORDER BY created_at) AS prev_date
+    FROM Users
+)
+SELECT DISTINCT user_id
+FROM Ordered
+WHERE prev_date IS NOT NULL
+  AND DATEDIFF(created_at, prev_date) <= 7;
+```
