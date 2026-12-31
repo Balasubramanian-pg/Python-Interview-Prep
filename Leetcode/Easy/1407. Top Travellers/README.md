@@ -31,3 +31,8 @@ ORDER BY
     travelled_distance DESC,
     name ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
+- Confirm tie-breaker sort columns and directions match the specification.
