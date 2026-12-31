@@ -29,3 +29,8 @@ JOIN Confirmations c2 ON c1.user_id = c2.user_id
 WHERE c1.time_stamp < c2.time_stamp
   AND TIMESTAMPDIFF(SECOND, c1.time_stamp, c2.time_stamp) <= 24*60*60
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
