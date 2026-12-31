@@ -18,4 +18,6 @@ Return `Department`, `Employee`, and `Salary` in any order.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Use `DENSE_RANK()` partitioned by `departmentId` ordered by `salary DESC` so tied salaries share a rank, then keep `rn <= 3`.
