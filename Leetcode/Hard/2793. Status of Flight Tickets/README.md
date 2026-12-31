@@ -20,3 +20,27 @@ Table: `Flights`
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, table joins to combine related entities, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH PassengerFlightDetails AS (
+    SELECT
+        p.passenger_id,
+        p.flight_id,
+        p.booking_time,
+        f.capacity
+    FROM Passengers p
+    JOIN Flights f ON p.flight_id = f.flight_id
+)
+SELECT
+    passenger_id,
+    flight_id, -- Keep for clarity, not in final output
+    booking_time, -- Keep for clarity
+    capacity, -- Keep for clarity
+    -- Assign a rank to each passenger within their flight based on booking time
+    ROW_NUMBER() OVER(PARTITION BY flight_id ORDER BY booking_time ASC) as booking_rank
+FROM PassengerFlightDetails;
+-- This calculates the booking rank for each passenger on their specific flight.
+-- Rank 1 is the earliest booking, Rank 2 is the second earliest, etc.
+```
