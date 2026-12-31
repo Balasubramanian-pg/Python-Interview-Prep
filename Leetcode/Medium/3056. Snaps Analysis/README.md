@@ -39,3 +39,7 @@ FROM (
     GROUP BY age_bucket
 ) AS t
 ```
+
+### Edge Cases & Review Notes
+
+- Check rounding precision and guard against division by zero on empty groups.
