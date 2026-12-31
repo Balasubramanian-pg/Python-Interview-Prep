@@ -283,7 +283,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1045. Customers Who Bought All Products](Leetcode/Medium/1045.%20Customers%20Who%20Bought%20All%20Products/README.md)
 - [1070. Product Sales Analysis Iii](Leetcode/Medium/1070.%20Product%20Sales%20Analysis%20III/README.md)
 - [1077. Project Employees Iii](Leetcode/Medium/1077.%20Project%20Employees%20III/README.md)
-- [1098. Unpopular Books](Leetcode/Medium/1098.%20Unpopular%20Books.md)
+- [1098. Unpopular Books](Leetcode/Medium/1098.%20Unpopular%20Books/README.md)
 - [1107. New Users Daily Count](Leetcode/Medium/1107.%20New%20Users%20Daily%20Count.md)
 - [1112. Highest Grade For Each Student](Leetcode/Medium/1112.%20Highest%20Grade%20For%20Each%20Student.md)
 - [1126. Active Businesses](Leetcode/Medium/1126.%20Active%20Businesses.md)
