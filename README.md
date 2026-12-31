@@ -461,7 +461,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2752. Customers With Maximum Number Of Transactions On Consecutive Days](Leetcode/Hard/2752.%20Customers%20with%20Maximum%20Number%20of%20Transactions%20on%20Consecutive%20Days/README.md)
 - [2793. Status Of Flight Tickets](Leetcode/Hard/2793.%20Status%20of%20Flight%20Tickets/README.md)
 - [2991. Top Three Wineries](Leetcode/Hard/2991.%20Top%20Three%20Wineries/README.md)
-- [2994. Friday Purchases Ii](Leetcode/Hard/2994.%20Friday%20Purchases%20II.md)
+- [2994. Friday Purchases Ii](Leetcode/Hard/2994.%20Friday%20Purchases%20II/README.md)
 - [2995. Viewers Turned Streamers](Leetcode/Hard/2995.%20Viewers%20Turned%20Streamers.md)
 - [3052. Maximize Items](Leetcode/Hard/3052.%20Maximize%20Items.md)
 - [3057. Employees Project Allocation](Leetcode/Hard/3057.%20Employees%20Project%20Allocation.md)
