@@ -178,7 +178,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1484. Group Sold Products By The Date](Leetcode/Easy/1484.%20Group%20Sold%20Products%20By%20The%20Date/README.md)
 - [1495. Friendly Movies Streamed Last Month](Leetcode/Easy/1495.%20Friendly%20Movies%20Streamed%20Last%20Month/README.md)
 - [1517. Find Users With Valid E Mails](Leetcode/Easy/1517.%20Find%20Users%20With%20Valid%20E-Mails/README.md)
-- [1527. Patients With A Condition](Leetcode/Easy/1527.%20Patients%20With%20a%20Condition.md)
+- [1527. Patients With A Condition](Leetcode/Easy/1527.%20Patients%20With%20a%20Condition/README.md)
 - [1543. Fix Product Name Format](Leetcode/Easy/1543.%20Fix%20Product%20Name%20Format.md)
 - [1565. Unique Orders And Customers Per Month](Leetcode/Easy/1565.%20Unique%20Orders%20and%20Customers%20Per%20Month.md)
 - [1571. Warehouse Manager](Leetcode/Easy/1571.%20Warehouse%20Manager.md)
