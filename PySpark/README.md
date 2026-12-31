@@ -187,7 +187,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2057]` **Weight For First Shipment**](003%20Hard/2057%20weight%20for%20first%20shipment/README.md) — *Hard* (Date & Time Analytics)
 - [`[2136]` **Customer Tracking**](003%20Hard/2136%20customer%20tracking/README.md) — *Hard* (Window Functions & Ranking)
 - [`[10322]` **Finding User Purchases**](002%20Medium/10322.%20Finding%20User%20Purchases/README.md) — *Medium* (Window Functions & Ranking)
-- [`[10553]` **Finding Purchases**](002%20Medium/10553%20finding%20purchases/README.md) — *Medium* (Window Functions & Ranking)
+- [`[10553]` **Finding Purchases**](002%20Medium/10553.%20Finding%20Purchases/README.md) — *Medium* (Window Functions & Ranking)
 
 ### Lyft (3 Questions)
 - [`[2079]` **City With Most Customers**](003%20Hard/2079%20city%20with%20most%20customers/README.md) — *Hard* (Filtering & Conditional Logic)
@@ -357,7 +357,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10351]` **Activity Rank**](002%20Medium/10351.%20Activity%20Rank/README.md) — *Medium* (Google)
 - [`[10352]` **Users By Average Session Time**](003%20Hard/10352%20users%20by%20average%20session%20time/README.md) — *Hard* (Meta / Facebook)
 - [`[10548]` **Top Actor Ratings By Genre**](003%20Hard/10548%20top%20actor%20ratings%20by%20genre/README.md) — *Hard* (Meta / Facebook)
-- [`[10553]` **Finding Purchases**](002%20Medium/10553%20finding%20purchases/README.md) — *Medium* (Amazon)
+- [`[10553]` **Finding Purchases**](002%20Medium/10553.%20Finding%20Purchases/README.md) — *Medium* (Amazon)
 
 ### Date & Time Analytics (17 Questions)
 - [`[2018]` **Inactive Free Users**](003%20Hard/2018%20inactive%20free%20users/README.md) — *Hard* (Tech Industry)
@@ -534,7 +534,7 @@ Essential reading for senior data engineering technical rounds:
 | `10353` | **Workers With The Highest Salaries** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/10353.%20Workers%20With%20The%20Highest%20Salaries/README.md) |
 | `10354` | **Most Profitable Companies** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/10354%20most%20profitable%20companies/README.md) |
 | `10548` | **Top Actor Ratings By Genre** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10548%20top%20actor%20ratings%20by%20genre/README.md) |
-| `10553` | **Finding Purchases** | 🟡 `Medium` | Amazon | Window Functions & Ranking | [View Solution](002%20Medium/10553%20finding%20purchases/README.md) |
+| `10553` | **Finding Purchases** | 🟡 `Medium` | Amazon | Window Functions & Ranking | [View Solution](002%20Medium/10553.%20Finding%20Purchases/README.md) |
 
 ---
 
