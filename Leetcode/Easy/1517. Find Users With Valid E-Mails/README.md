@@ -33,3 +33,8 @@ FROM Users
 WHERE SUBSTRING_INDEX(mail, '@', -1) = 'leetcode.com'
 AND SUBSTRING_INDEX(mail, '@', 1) REGEXP '^[A-Za-z][A-Za-z0-9_.-]*$';
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
