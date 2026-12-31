@@ -37,3 +37,8 @@ JOIN (
     SELECT user2_id AS user_id, user1_id AS friend_id FROM Friendship
 ) c ON a.user2_id = c.user_id AND b.friend_id = c.friend_id
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
