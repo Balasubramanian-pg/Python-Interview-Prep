@@ -31,3 +31,8 @@ FROM Bikes
 GROUP BY bike_number
 ORDER BY end_time DESC;
 ```
+
+### Edge Cases & Review Notes
+
+- Sort by `end_time` in descending order (most recently used bikes first).
+- Ensure each `bike_number` appears once.
