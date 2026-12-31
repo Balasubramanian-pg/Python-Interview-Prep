@@ -191,7 +191,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1667. Fix Names In A Table](Leetcode/Easy/1667.%20Fix%20Names%20in%20a%20Table/README.md)
 - [1677. Product'S Worth Over Invoices](Leetcode/Easy/1677.%20Product%27s%20Worth%20Over%20Invoices/README.md)
 - [1683. Invalid Tweets](Leetcode/Easy/1683.%20Invalid%20Tweets/README.md)
-- [1693. Daily Leads And Partners](Leetcode/Easy/1693.%20Daily%20Leads%20and%20Partners.md)
+- [1693. Daily Leads And Partners](Leetcode/Easy/1693.%20Daily%20Leads%20and%20Partners/README.md)
 - [1729. Find Followers Count](Leetcode/Easy/1729.%20Find%20Followers%20Count.md)
 - [1731. The Number Of Employees Which Report To Each Employee](Leetcode/Easy/1731.%20The%20Number%20of%20Employees%20Which%20Report%20to%20Each%20Employee.md)
 - [1741. Find Total Time Spent By Each Employee](Leetcode/Easy/1741.%20Find%20Total%20Time%20Spent%20by%20Each%20Employee.md)
