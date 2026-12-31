@@ -597,7 +597,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 
 - [StrataScratch Question ID: 10026 - Aroma-based Winery Search.](PySpark/003%20Hard/10026%20aroma%20based%20winery%20search/README.md)
 - [StrataScratch Question ID: 10042 - Top 3 Wineries In The World](PySpark/003%20Hard/10042%20top%203%20wineries%20in%20the%20world/README.md)
-- [StrataScratch Question ID: 10046 - Top 5 States With 5 Star Businesses](PySpark/003%20Hard/10046%20top%205%20states%20with%205%20star%20businesses.md)
+- [StrataScratch Question ID: 10046 - Top 5 States With 5 Star Businesses](PySpark/003%20Hard/10046%20top%205%20states%20with%205%20star%20businesses/README.md)
 - [StrataScratch Question ID: 10148 - Find The Top 5 Cities With The Most 5 Star Businesses](PySpark/003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines.md)
 - [StrataScratch Question ID: 10171 - Find The Genre Of The Person With The Most Number Of Oscar Winnings](PySpark/003%20Hard/10171%20find%20the%20genre%20of%20the%20person%20with%20the%20most%20number%20.md)
 - [StrataScratch Question ID: 10172 - Best Selling Item](PySpark/003%20Hard/10172%20best%20selling%20item.md)
