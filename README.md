@@ -408,7 +408,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [3626. Find Stores With Inventory Imbalance](Leetcode/Medium/3626.%20Find%20Stores%20with%20Inventory%20Imbalance/README.md)
 - [534. Game Play Analysis Iii](Leetcode/Medium/534.%20Game%20Play%20Analysis%20III/README.md)
 - [550. Game Play Analysis Iv](Leetcode/Medium/550.%20Game%20Play%20Analysis%20IV/README.md)
-- [570. Managers With At Least 5 Direct Reports](Leetcode/Medium/570.%20Managers%20with%20at%20Least%205%20Direct%20Reports.md)
+- [570. Managers With At Least 5 Direct Reports](Leetcode/Medium/570.%20Managers%20with%20at%20Least%205%20Direct%20Reports/README.md)
 - [574. Winning Candidate](Leetcode/Medium/574.%20Winning%20Candidate.md)
 - [578. Get Highest Answer Rate Question](Leetcode/Medium/578.%20Get%20Highest%20Answer%20Rate%20Question.md)
 - [580. Count Student Number In Departments](Leetcode/Medium/580.%20Count%20Student%20Number%20in%20Departments.md)
