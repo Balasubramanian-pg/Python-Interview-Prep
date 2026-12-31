@@ -23,3 +23,16 @@ Table: `SurveyLog`
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+        question_id AS survey_log
+    FROM SurveyLog
+    GROUP BY question_id
+    ORDER BY
+        SUM(action = 'answer') / SUM(action = 'show') DESC,
+        question_id
+    LIMIT 1;
+```
