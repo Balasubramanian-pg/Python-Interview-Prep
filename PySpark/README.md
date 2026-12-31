@@ -84,7 +84,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2126]` **Account Registrations**](002%20Medium/2126%20account%20registrations/README.md) — *Medium* (Aggregations & Grouping)
 - [`[2150]` **Customers Who Purchased The Same Product**](002%20Medium/2150%20customers%20who%20purchased%20the%20same%20product/README.md) — *Medium* (Joins & Relational Data)
 - [`[2160]` **Oregon's Prior Month's Sales**](001%20Easy/2160%20oregon%20s%20prior%20month%20s%20sales/README.md) — *Easy* (Joins & Relational Data)
-- [`[9610]` **Find Students At Median Writing**](002%20Medium/9610%20find%20students%20at%20median%20writing.md) — *Medium* (Date & Time Analytics)
+- [`[9610]` **Find Students At Median Writing**](002%20Medium/9610%20find%20students%20at%20median%20writing/README.md) — *Medium* (Date & Time Analytics)
 - [`[9613]` **Find The Date With The Highest Opening Stock Price**](002%20Medium/9613%20find%20the%20date%20with%20the%20highest%20opening%20stock%20price.md) — *Medium* (Aggregations & Grouping)
 - [`[9614]` **Find The Average Difference Between Booking And Check-in Dates**](001%20Easy/9614%20find%20the%20average%20difference%20between%20booking%20and%20ch/README.md) — *Easy* (Aggregations & Grouping)
 - [`[9615]` **Solo Apartment Search**](001%20Easy/9615%20solo%20apartment%20search/README.md) — *Easy* (Aggregations & Grouping)
@@ -366,7 +366,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2059]` **Player With Longest Streak**](003%20Hard/2059%20player%20with%20longest%20streak.md) — *Hard* (Tech Industry)
 - [`[2063]` **Change Of Currency Exchange Rates**](003%20Hard/2063%20change%20of%20currency%20exchange%20rates.md) — *Hard* (Salesforce)
 - [`[2163]` **Sorting Movies By Duration Time**](002%20Medium/2163%20sorting%20movies%20by%20duration%20time/README.md) — *Medium* (Netflix)
-- [`[9610]` **Find Students At Median Writing**](002%20Medium/9610%20find%20students%20at%20median%20writing.md) — *Medium* (Tech Industry)
+- [`[9610]` **Find Students At Median Writing**](002%20Medium/9610%20find%20students%20at%20median%20writing/README.md) — *Medium* (Tech Industry)
 - [`[9624]` **Accommodates-to-bed Ratio**](003%20Hard/9624%20accommodates%20to%20bed%20ratio.md) — *Hard* (Airbnb)
 - [`[9628]` **Reviews Bins On Reviews Number**](003%20Hard/9628%20reviews%20bins%20on%20reviews%20number.md) — *Hard* (Airbnb)
 - [`[9650]` **Top 10 Songs 2010**](002%20Medium/9650%20top%2010%20songs%202010.md) — *Medium* (Tech Industry)
@@ -440,7 +440,7 @@ Essential reading for senior data engineering technical rounds:
 | `2150` | **Customers Who Purchased The Same Product** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2150%20customers%20who%20purchased%20the%20same%20product/README.md) |
 | `2160` | **Oregon's Prior Month's Sales** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/2160%20oregon%20s%20prior%20month%20s%20sales/README.md) |
 | `2163` | **Sorting Movies By Duration Time** | 🟡 `Medium` | Netflix | Date & Time Analytics | [View Solution](002%20Medium/2163%20sorting%20movies%20by%20duration%20time/README.md) |
-| `9610` | **Find Students At Median Writing** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](002%20Medium/9610%20find%20students%20at%20median%20writing.md) |
+| `9610` | **Find Students At Median Writing** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](002%20Medium/9610%20find%20students%20at%20median%20writing/README.md) |
 | `9613` | **Find The Date With The Highest Opening Stock Price** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9613%20find%20the%20date%20with%20the%20highest%20opening%20stock%20price.md) |
 | `9614` | **Find The Average Difference Between Booking And Check-in Dates** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9614%20find%20the%20average%20difference%20between%20booking%20and%20ch/README.md) |
 | `9615` | **Solo Apartment Search** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9615%20solo%20apartment%20search/README.md) |
