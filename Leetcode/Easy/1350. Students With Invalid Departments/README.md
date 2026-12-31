@@ -14,3 +14,13 @@ We need to identify students who are enrolled in departments that don't exist in
 ### Approach
 
 The reference SQL query solves this problem using outer joins to preserve unmatched rows.
+
+### Reference SQL Solution
+
+```sql
+SELECT s.id, s.name
+FROM
+    Students AS s
+    LEFT JOIN Departments AS d ON s.department_id = d.id
+WHERE d.id IS NULL;
+```
