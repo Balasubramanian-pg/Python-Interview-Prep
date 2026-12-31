@@ -34,3 +34,8 @@ FROM Delivery
 GROUP BY order_date
 ORDER BY order_date ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Ensure `order_date` is sorted in ascending order.
+- Round after multiplying by `100.0`.
