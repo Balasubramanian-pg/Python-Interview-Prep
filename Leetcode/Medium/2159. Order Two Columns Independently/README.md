@@ -21,3 +21,27 @@ The key insight here is that we need to order the two columns independently, not
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, table joins to combine related entities, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH FirstColOrdered AS (
+    SELECT
+        first_col,
+        ROW_NUMBER() OVER (ORDER BY first_col ASC) AS row_num
+    FROM Data
+),
+SecondColOrdered AS (
+    SELECT
+        second_col,
+        ROW_NUMBER() OVER (ORDER BY second_col DESC) AS row_num
+    FROM Data
+)
+SELECT
+    FirstColOrdered.first_col,
+    SecondColOrdered.second_col
+FROM
+    FirstColOrdered
+JOIN
+    SecondColOrdered ON FirstColOrdered.row_num = SecondColOrdered.row_num;
+```
