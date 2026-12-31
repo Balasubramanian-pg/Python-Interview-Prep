@@ -43,3 +43,8 @@ FROM CityAverages ca
 WHERE ca.city_average_price > (SELECT national_average_price FROM NationalAverage);
 -- This combines the city averages and the national average, and filters to keep only cities where the city average is higher.
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
