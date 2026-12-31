@@ -30,3 +30,7 @@ SELECT
 FROM Problems
 WHERE (likes * 100.0) / (likes + dislikes) < 60
 ```
+
+### Edge Cases & Review Notes
+
+- Check rounding precision and guard against division by zero on empty groups.
