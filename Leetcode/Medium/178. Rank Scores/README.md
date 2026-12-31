@@ -46,3 +46,15 @@ The result should be a table ordered by `score` in descending order.
 ### Approach
 
 The reference SQL query solves this problem using window functions for ranking or row-to-row comparisons, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    score,
+    DENSE_RANK() OVER (ORDER BY score DESC) AS rank
+FROM
+    Scores
+ORDER BY
+    score DESC;
+```
