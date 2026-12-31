@@ -24,3 +24,19 @@ Date: 2025-07-29
 ### Approach
 
 The reference SQL query solves this problem using `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT 
+    book_id, 
+    title, 
+    author, 
+    published_year
+FROM books b
+WHERE NOT EXISTS (
+    SELECT 1 FROM books 
+    WHERE book_id = b.book_id AND rating IS NOT NULL
+)
+ORDER BY book_id;
+```
