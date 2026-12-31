@@ -20,3 +20,29 @@ Return `id`, `visit_date`, and `people`, ordered by `visit_date ASC`.
 ### Approach
 
 Filter rows with `people >= 100`, apply the gaps-and-islands trick (`id - ROW_NUMBER()`), and keep islands with at least 3 rows.
+
+### Reference SQL Solution
+
+```sql
+WITH Filtered AS (
+    SELECT
+        id,
+        visit_date,
+        people,
+        id - ROW_NUMBER() OVER (ORDER BY id) AS grp
+    FROM Stadium
+    WHERE people >= 100
+),
+Counts AS (
+    SELECT
+        id,
+        visit_date,
+        people,
+        COUNT(*) OVER (PARTITION BY grp) AS grp_cnt
+    FROM Filtered
+)
+SELECT id, visit_date, people
+FROM Counts
+WHERE grp_cnt >= 3
+ORDER BY visit_date ASC;
+```
