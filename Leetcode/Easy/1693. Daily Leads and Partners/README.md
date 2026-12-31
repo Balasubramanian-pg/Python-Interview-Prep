@@ -2,3 +2,19 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 1693. Daily Leads and Partners
+
+## Problem
+
+For each `date_id` and `make_name`, count the number of **distinct `lead_id`s** and **distinct `partner_id`s**.
+
+**Table:**
+- **`DailySales`**: `date_id` (`date`), `make_name` (`varchar`), `lead_id` (`int`), `partner_id` (`int`)
+
+**Output:**
+Return `date_id`, `make_name`, `unique_leads`, and `unique_partners` in any order.
+
+## Solution
+
+*Solution coming soon.*
