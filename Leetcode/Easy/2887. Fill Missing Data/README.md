@@ -11,4 +11,6 @@ Given a pandas `DataFrame` named `products` with columns `name`, `quantity`, and
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Use `fillna(0)` on the `quantity` column to replace missing entries with `0`.
