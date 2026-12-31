@@ -23,3 +23,19 @@ Let's break this down into steps:
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, table joins to combine related entities, `GROUP BY` aggregation, `HAVING` to filter aggregated groups, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH TeamSalaries AS (
+    SELECT salary,
+           DENSE_RANK() OVER (ORDER BY salary) AS team_id
+    FROM Employees
+    GROUP BY salary
+    HAVING COUNT(*) >= 2
+)
+SELECT e.employee_id, e.name, e.salary, t.team_id
+FROM Employees e
+JOIN TeamSalaries t ON e.salary = t.salary
+ORDER BY t.team_id, e.employee_id
+```
