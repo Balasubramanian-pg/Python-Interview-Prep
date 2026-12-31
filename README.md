@@ -410,7 +410,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [550. Game Play Analysis Iv](Leetcode/Medium/550.%20Game%20Play%20Analysis%20IV/README.md)
 - [570. Managers With At Least 5 Direct Reports](Leetcode/Medium/570.%20Managers%20with%20at%20Least%205%20Direct%20Reports/README.md)
 - [574. Winning Candidate](Leetcode/Medium/574.%20Winning%20Candidate/README.md)
-- [578. Get Highest Answer Rate Question](Leetcode/Medium/578.%20Get%20Highest%20Answer%20Rate%20Question.md)
+- [578. Get Highest Answer Rate Question](Leetcode/Medium/578.%20Get%20Highest%20Answer%20Rate%20Question/README.md)
 - [580. Count Student Number In Departments](Leetcode/Medium/580.%20Count%20Student%20Number%20in%20Departments.md)
 - [585. Investments In 2016](Leetcode/Medium/585.%20Investments%20in%202016.md)
 - [602. Friend Requests Ii. Friend Requests Ii](Leetcode/Medium/602.%20Friend%20Requests%20II.%20Friend%20Requests%20II.md)
