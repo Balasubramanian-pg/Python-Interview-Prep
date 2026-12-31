@@ -24,3 +24,12 @@ Date: 2025-07-29
 ### Approach
 
 The reference SQL query filters and projects the required columns directly from the source table(s).
+
+### Reference SQL Solution
+
+```sql
+SELECT user_id, name, mail
+FROM Users
+WHERE SUBSTRING_INDEX(mail, '@', -1) = 'leetcode.com'
+AND SUBSTRING_INDEX(mail, '@', 1) REGEXP '^[A-Za-z][A-Za-z0-9_.-]*$';
+```
