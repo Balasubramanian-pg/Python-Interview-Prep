@@ -212,7 +212,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [196. Delete Duplicate Emails](Leetcode/Easy/196.%20Delete%20Duplicate%20Emails/README.md)
 - [1965. Employees With Missing Information](Leetcode/Easy/1965.%20Employees%20With%20Missing%20Information/README.md)
 - [197. Rising Temperature](Leetcode/Easy/197.%20Rising%20Temperature/README.md)
-- [1978. Employees Whose Manager Left The Company](Leetcode/Easy/1978.%20Employees%20Whose%20Manager%20Left%20the%20Company.md)
+- [1978. Employees Whose Manager Left The Company](Leetcode/Easy/1978.%20Employees%20Whose%20Manager%20Left%20the%20Company/README.md)
 - [2026. Low Quality Problems](Leetcode/Easy/2026.%20Low-Quality%20Problems.md)
 - [2072. The Winner University](Leetcode/Easy/2072.%20The%20Winner%20University.md)
 - [2082. The Number Of Rich Customers](Leetcode/Easy/2082.%20The%20Number%20of%20Rich%20Customers.md)
