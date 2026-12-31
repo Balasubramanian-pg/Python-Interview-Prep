@@ -99,3 +99,8 @@ SELECT
         2
     ) AS fraction;
 ```
+
+### Edge Cases & Review Notes
+
+- Use `COUNT(DISTINCT ...)` carefully when source tables can contain duplicate rows.
+- Check rounding precision and guard against division by zero on empty groups.
