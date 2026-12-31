@@ -31,3 +31,7 @@ SELECT
         2
     ) AS immediate_percentage;
 ```
+
+### Edge Cases & Review Notes
+
+- Check rounding precision and guard against division by zero on empty groups.
