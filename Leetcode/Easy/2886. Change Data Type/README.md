@@ -11,4 +11,6 @@ Given a pandas `DataFrame` named `students` with columns `student_id`, `name`, `
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Cast the `grade` column to integer using `.astype(int)`.
