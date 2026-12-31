@@ -190,7 +190,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [3570. Find Books With No Available Copies](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/3570.%20Find%20Books%20with%20No%20Available%20Copies/README.md)
 - [511. Game Play Analysis I](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/511.%20Game%20Play%20Analysis%20I/README.md)
 - [512. Game Play Analysis Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/512.%20Game%20Play%20Analysis%20II/README.md)
-- [577. Employee Bonus](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/577.%20Employee%20Bonus.md)
+- [577. Employee Bonus](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/577.%20Employee%20Bonus/README.md)
 - [584. Find Customer Referee](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/584.%20Find%20Customer%20Referee.md)
 - [586. Customer Placing The Largest Number Of Orders](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/586.%20Customer%20Placing%20the%20Largest%20Number%20of%20Orders.md)
 - [595. Big Countries](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/595.%20Big%20Countries.md)
