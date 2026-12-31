@@ -14,3 +14,18 @@ To solve this problem, I need to calculate what percentage of total users regist
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `DISTINCT` to eliminate duplicates, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    r.contest_id,
+    ROUND(COUNT(DISTINCT r.user_id) * 100.0 / (SELECT COUNT(DISTINCT user_id) FROM Users), 2) AS percentage
+FROM
+    Register r
+GROUP BY
+    r.contest_id
+ORDER BY
+    percentage DESC,
+    r.contest_id ASC;
+```
