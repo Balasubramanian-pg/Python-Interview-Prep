@@ -29,3 +29,8 @@ SELECT
 FROM Elements e1
 INNER JOIN Elements e2 ON e1.type = 'Metal' AND e2.type = 'Nonmetal';
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
