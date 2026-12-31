@@ -61,3 +61,9 @@ LEFT JOIN friendship_both_ways f ON
     pr.recommended_id = f.user2_id
 WHERE f.user1_id IS NULL
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
+- Use `COUNT(DISTINCT ...)` carefully when source tables can contain duplicate rows.
+- Keep row-level filters in `WHERE` and group-level filters in `HAVING`.
