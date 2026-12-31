@@ -21,3 +21,28 @@ This is a more advanced SQL problem that requires dynamic SQL since we need to c
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `CASE WHEN` conditional logic, `DISTINCT` to eliminate duplicates, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+CREATE PROCEDURE PivotProducts()
+BEGIN
+    -- Create a variable to hold our dynamic SQL statement
+    SET @sql = NULL;
+
+    -- Build the column list dynamically from the stores in the table
+    SELECT GROUP_CONCAT(DISTINCT
+           CONCAT('MAX(CASE WHEN store = ''', store, ''' THEN price ELSE NULL END) AS `', store, '`')
+           ORDER BY store)
+    INTO @sql
+    FROM Products;
+
+    -- Complete the SQL statement
+    SET @sql = CONCAT('SELECT product_id, ', @sql, ' FROM Products GROUP BY product_id');
+
+    -- Prepare and execute the statement
+    PREPARE stmt FROM @sql;
+    EXECUTE stmt;
+    DEALLOCATE PREPARE stmt;
+END
+```
