@@ -23,3 +23,8 @@ import pandas as pd
 def selectData(students: pd.DataFrame) -> pd.DataFrame:
     return students.loc[students['student_id'] == 101, ['name', 'age']]
 ```
+
+### Edge Cases & Review Notes
+
+- Using `.loc` avoids `SettingWithCopyWarning`.
+- Returns an empty DataFrame with both columns if `student_id == 101` is absent.
