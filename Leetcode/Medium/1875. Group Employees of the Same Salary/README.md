@@ -39,3 +39,9 @@ FROM Employees e
 JOIN TeamSalaries t ON e.salary = t.salary
 ORDER BY t.team_id, e.employee_id
 ```
+
+### Edge Cases & Review Notes
+
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Keep row-level filters in `WHERE` and group-level filters in `HAVING`.
+- Confirm tie-breaker sort columns and directions match the specification.
