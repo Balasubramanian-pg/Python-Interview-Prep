@@ -20,4 +20,6 @@ Table: `Employee`
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using `GROUP BY` aggregation, `ORDER BY` to match required output ordering.
