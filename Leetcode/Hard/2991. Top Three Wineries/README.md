@@ -18,3 +18,32 @@ Table: `Wineries`
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, `GROUP BY` aggregation, `CASE WHEN` conditional logic, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH WineryTotalPoints AS (
+    SELECT
+        country,
+        winery,
+        SUM(points) AS total_points
+    FROM Wineries
+    GROUP BY country, winery
+),
+RankedWineries AS (
+    SELECT
+        country,
+        winery,
+        total_points,
+        ROW_NUMBER() OVER(PARTITION BY country ORDER BY total_points DESC, winery ASC) as rnk
+    FROM WineryTotalPoints
+)
+SELECT
+    country,
+    MAX(CASE WHEN rnk = 1 THEN CONCAT(winery, ' (', total_points, ')') END) AS top_winery,
+    COALESCE(MAX(CASE WHEN rnk = 2 THEN CONCAT(winery, ' (', total_points, ')') END), 'No second winery') AS second_winery,
+    COALESCE(MAX(CASE WHEN rnk = 3 THEN CONCAT(winery, ' (', total_points, ')') END), 'No third winery') AS third_winery
+FROM RankedWineries
+GROUP BY country
+ORDER BY country ASC;
+```
