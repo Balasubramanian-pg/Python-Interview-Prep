@@ -65,3 +65,9 @@ FROM RankedCandidates
 WHERE vote_rank = 1
 ORDER BY candidate ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Check rounding precision and guard against division by zero on empty groups.
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Confirm tie-breaker sort columns and directions match the specification.
