@@ -17,4 +17,6 @@ Return `order_date` and `immediate_percentage`, ordered by `order_date ASC`.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Group `Delivery` by `order_date`, compute the immediate order share with conditional `AVG`, multiply by `100`, round to 2 decimals, and sort ascending.
