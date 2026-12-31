@@ -162,7 +162,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9642]` **Find The Number Of Unique Properties**](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[10073]` **Favorite Host Nationality**](002%20Medium/10073.%20Favorite%20Host%20Nationality/README.md) — *Medium* (Data Transformation & Analytics)
 - [`[10078]` **Matching Similar Hosts And Guests**](002%20Medium/10078.%20Matching%20Similar%20Hosts%20And%20Guests/README.md) — *Medium* (Joins & Relational Data)
-- [`[10159]` **Ranking Most Active Guests**](002%20Medium/10159%20ranking%20most%20active%20guests/README.md) — *Medium* (Window Functions & Ranking)
+- [`[10159]` **Ranking Most Active Guests**](002%20Medium/10159.%20Ranking%20Most%20Active%20Guests/README.md) — *Medium* (Window Functions & Ranking)
 
 ### Salesforce (8 Questions)
 - [`[2052]` **User Growth Rate**](003%20Hard/2052%20user%20growth%20rate/README.md) — *Hard* (Data Transformation & Analytics)
@@ -348,7 +348,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10046]` **Top 5 States With 5 Star Businesses**](003%20Hard/10046%20top%205%20states%20with%205%20star%20businesses/README.md) — *Hard* (Meta / Facebook)
 - [`[10090]` **Find The Percentage Of Shipable Orders**](002%20Medium/10090.%20Find%20The%20Percentage%20Of%20Shipable%20Orders/README.md) — *Medium* (City of Los Angeles)
 - [`[10148]` **Find The Top 5 Cities With The Most 5 Star Businesses**](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines/README.md) — *Hard* (Tech Industry)
-- [`[10159]` **Ranking Most Active Guests**](002%20Medium/10159%20ranking%20most%20active%20guests/README.md) — *Medium* (Airbnb)
+- [`[10159]` **Ranking Most Active Guests**](002%20Medium/10159.%20Ranking%20Most%20Active%20Guests/README.md) — *Medium* (Airbnb)
 - [`[10161]` **Ranking Hosts By Beds**](002%20Medium/10161%20ranking%20hosts%20by%20beds/README.md) — *Medium* (Tech Industry)
 - [`[10299]` **Finding Updated Records**](001%20Easy/10299.%20Finding%20Updated%20Records/README.md) — *Easy* (Microsoft)
 - [`[10303]` **Top Percentile Fraud**](003%20Hard/10303%20top%20percentile%20fraud/README.md) — *Hard* (Tech Industry)
@@ -500,7 +500,7 @@ Essential reading for senior data engineering technical rounds:
 | `10134` | **Spam Posts** | 🟡 `Medium` | Meta / Facebook | Data Transformation & Analytics | [View Solution](002%20Medium/10134.%20Spam%20Posts/README.md) |
 | `10142` | **No Order Customers** | 🟡 `Medium` | City of Los Angeles | Joins & Relational Data | [View Solution](002%20Medium/10142.%20No%20Order%20Customers/README.md) |
 | `10148` | **Find The Top 5 Cities With The Most 5 Star Businesses** | 🔴 `Hard` | Tech Industry | Window Functions & Ranking | [View Solution](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines/README.md) |
-| `10159` | **Ranking Most Active Guests** | 🟡 `Medium` | Airbnb | Window Functions & Ranking | [View Solution](002%20Medium/10159%20ranking%20most%20active%20guests/README.md) |
+| `10159` | **Ranking Most Active Guests** | 🟡 `Medium` | Airbnb | Window Functions & Ranking | [View Solution](002%20Medium/10159.%20Ranking%20Most%20Active%20Guests/README.md) |
 | `10161` | **Ranking Hosts By Beds** | 🟡 `Medium` | Tech Industry | Window Functions & Ranking | [View Solution](002%20Medium/10161%20ranking%20hosts%20by%20beds/README.md) |
 | `10164` | **Total Adwords Earnings** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10164.%20Total%20Adwords%20Earnings/README.md) |
 | `10167` | **Total Number Of Housing Units** | 🟢 `Easy` | Tech Industry | Date & Time Analytics | [View Solution](001%20Easy/10167.%20Total%20Number%20Of%20Housing%20Units/README.md) |
