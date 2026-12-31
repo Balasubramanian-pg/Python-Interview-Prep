@@ -484,7 +484,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [3617. Find Students With Study Spiral Pattern](Leetcode/Hard/3617.%20Find%20Students%20with%20Study%20Spiral%20Pattern/README.md)
 - [569. Median Employee Salary](Leetcode/Hard/569.%20Median%20Employee%20Salary/README.md)
 - [571. Find Median Given Frequency Of Numbers](Leetcode/Hard/571.%20Find%20Median%20Given%20Frequency%20of%20Numbers/README.md)
-- [579. Find Cumulative Salary Of An Employee](Leetcode/Hard/579.%20Find%20Cumulative%20Salary%20of%20an%20Employee.md)
+- [579. Find Cumulative Salary Of An Employee](Leetcode/Hard/579.%20Find%20Cumulative%20Salary%20of%20an%20Employee/README.md)
 - [601. Human Traffic Of Stadium](Leetcode/Hard/601.%20Human%20Traffic%20of%20Stadium.md)
 - [618. Students Report By Geography](Leetcode/Hard/618.%20Students%20Report%20By%20Geography.md)
 
