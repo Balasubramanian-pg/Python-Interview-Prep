@@ -311,7 +311,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1454. Active Users](Leetcode/Medium/1454.%20Active%20Users/README.md)
 - [1459. Rectangles Area](Leetcode/Medium/1459.%20Rectangles%20Area/README.md)
 - [1468. Calculate Salaries](Leetcode/Medium/1468.%20Calculate%20Salaries/README.md)
-- [1501. Countries You Can Safely Invest In](Leetcode/Medium/1501.%20Countries%20You%20Can%20Safely%20Invest%20In.md)
+- [1501. Countries You Can Safely Invest In](Leetcode/Medium/1501.%20Countries%20You%20Can%20Safely%20Invest%20In/README.md)
 - [1532. The Most Recent Three Orders](Leetcode/Medium/1532.%20The%20Most%20Recent%20Three%20Orders.md)
 - [1549. The Most Recent Orders For Each Product](Leetcode/Medium/1549.%20The%20Most%20Recent%20Orders%20for%20Each%20Product.md)
 - [1555. Bank Account Summary](Leetcode/Medium/1555.%20Bank%20Account%20Summary.md)
