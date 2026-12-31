@@ -96,7 +96,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9712]` **Find The First And Last Times The Maximum Score Was Awarded**](002%20Medium/9712%20find%20the%20first%20and%20last%20times%20the%20maximum%20score%20wa/README.md) — *Medium* (Aggregations & Grouping)
 - [`[9762]` **Find The Day Of The Week That Most People Check In**](002%20Medium/9762%20find%20the%20day%20of%20the%20week%20that%20most%20people%20check%20in/README.md) — *Medium* (Aggregations & Grouping)
 - [`[9782]` **Customer Revenue In March**](002%20Medium/9782%20customer%20revenue%20in%20march/README.md) — *Medium* (Aggregations & Grouping)
-- [`[9845]` **April Admin Employees**](001%20Easy/9845%20april%20admin%20employees/README.md) — *Easy* (Joins & Relational Data)
+- [`[9845]` **April Admin Employees**](001%20Easy/9845.%20April%20Admin%20Employees/README.md) — *Easy* (Joins & Relational Data)
 - [`[9847]` **Workers By Department Since April**](001%20Easy/9847%20workers%20by%20department%20since%20april/README.md) — *Easy* (Joins & Relational Data)
 - [`[9870]` **Highest Salary**](002%20Medium/9870%20highest%20salary/README.md) — *Medium* (Aggregations & Grouping)
 - [`[9881]` **Titanic Survivors And Non-survivors**](002%20Medium/9881%20titanic%20survivors%20and%20non%20survivors/README.md) — *Medium* (Joins & Relational Data)
@@ -248,7 +248,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2160]` **Oregon's Prior Month's Sales**](001%20Easy/2160.%20Oregon%20S%20Prior%20Month%20S%20Sales/README.md) — *Easy* (Tech Industry)
 - [`[9669]` **Count The Number Of Speakers Per Each Language**](001%20Easy/9669.%20Count%20The%20Number%20Of%20Speakers%20Per%20Each%20Language/README.md) — *Easy* (Tech Industry)
 - [`[9781]` **Processed Ticket Rate By Type**](002%20Medium/9781%20processed%20ticket%20rate%20by%20type/README.md) — *Medium* (Meta / Facebook)
-- [`[9845]` **April Admin Employees**](001%20Easy/9845%20april%20admin%20employees/README.md) — *Easy* (Tech Industry)
+- [`[9845]` **April Admin Employees**](001%20Easy/9845.%20April%20Admin%20Employees/README.md) — *Easy* (Tech Industry)
 - [`[9847]` **Workers By Department Since April**](001%20Easy/9847%20workers%20by%20department%20since%20april/README.md) — *Easy* (Tech Industry)
 - [`[9881]` **Titanic Survivors And Non-survivors**](002%20Medium/9881%20titanic%20survivors%20and%20non%20survivors/README.md) — *Medium* (Tech Industry)
 - [`[9897]` **Highest Salary In Department**](003%20Hard/9897%20highest%20salary%20in%20department/README.md) — *Hard* (Tech Industry)
@@ -465,7 +465,7 @@ Essential reading for senior data engineering technical rounds:
 | `9817` | **Count Occurrences Of Words In Drafts** | 🟡 `Medium` | Google | Date & Time Analytics | [View Solution](002%20Medium/9817%20count%20occurrences%20of%20words%20in%20drafts/README.md) |
 | `9818` | **File Contents Shuffle** | 🔴 `Hard` | Google | Data Transformation & Analytics | [View Solution](003%20Hard/9818%20file%20contents%20shuffle/README.md) |
 | `9823` | **Common Letters** | 🔴 `Hard` | Google | Data Transformation & Analytics | [View Solution](003%20Hard/9823%20common%20letters/README.md) |
-| `9845` | **April Admin Employees** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9845%20april%20admin%20employees/README.md) |
+| `9845` | **April Admin Employees** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9845.%20April%20Admin%20Employees/README.md) |
 | `9847` | **Workers By Department Since April** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9847%20workers%20by%20department%20since%20april/README.md) |
 | `9870` | **Highest Salary** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9870%20highest%20salary/README.md) |
 | `9881` | **Titanic Survivors And Non-survivors** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/9881%20titanic%20survivors%20and%20non%20survivors/README.md) |

@@ -529,7 +529,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 9653 - Macbookpro User Event Count](PySpark/001%20Easy/9653.%20Macbookpro%20User%20Event%20Count/README.md)
 - [StrataScratch Question ID: 9669 - Count The Number Of Speakers Per Each Language](PySpark/001%20Easy/9669.%20Count%20The%20Number%20Of%20Speakers%20Per%20Each%20Language/README.md)
 - [StrataScratch Question ID: 9672 - Count The Unique Origin Airports](PySpark/001%20Easy/9672.%20Count%20The%20Unique%20Origin%20Airports/README.md)
-- [StrataScratch Question ID: 9845 - April Admin Employees](PySpark/001%20Easy/9845%20april%20admin%20employees/README.md)
+- [StrataScratch Question ID: 9845 - April Admin Employees](PySpark/001%20Easy/9845.%20April%20Admin%20Employees/README.md)
 - [StrataScratch Question ID: 9847 - Workers By Department Since April](PySpark/001%20Easy/9847%20workers%20by%20department%20since%20april/README.md)
 - [StrataScratch Question ID: 9895 - Duplicate Emails](PySpark/001%20Easy/9895%20duplicate%20emails/README.md)
 - [StrataScratch Question ID: 9905 - Highest Target Under Manager](PySpark/001%20Easy/9905%20highest%20target%20under%20manager/README.md)
