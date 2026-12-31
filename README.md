@@ -609,7 +609,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 10303 - Top Percentile Fraud](PySpark/003%20Hard/10303.%20Top%20Percentile%20Fraud/README.md)
 - [StrataScratch Question ID: 10304 - Risky Projects](PySpark/003%20Hard/10304.%20Risky%20Projects/README.md)
 - [StrataScratch Question ID: 10310 - Class Performance](PySpark/003%20Hard/10310.%20Class%20Performance/README.md)
-- [StrataScratch Question ID: 10319 - Monthly Percentage Difference](PySpark/003%20Hard/10319%20monthly%20percentage%20difference/README.md)
+- [StrataScratch Question ID: 10319 - Monthly Percentage Difference](PySpark/003%20Hard/10319.%20Monthly%20Percentage%20Difference/README.md)
 - [StrataScratch Question ID: 10324 - Distances Traveled](PySpark/003%20Hard/10324%20distances%20traveled/README.md)
 - [StrataScratch Question ID: 10352 - Users By Average Session Time](PySpark/003%20Hard/10352%20users%20by%20average%20session%20time/README.md)
 - [StrataScratch Question ID: 10354 - Most Profitable Companies](PySpark/003%20Hard/10354%20most%20profitable%20companies/README.md)
