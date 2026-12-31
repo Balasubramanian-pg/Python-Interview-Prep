@@ -17,4 +17,6 @@ Table: `Products`
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using outer joins to preserve unmatched rows, `CASE WHEN` conditional logic, `ORDER BY` to match required output ordering.
