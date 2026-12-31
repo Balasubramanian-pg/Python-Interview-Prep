@@ -106,7 +106,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9900]` **Median Salary**](003%20Hard/9900%20median%20salary.md) — *Hard* (Data Transformation & Analytics)
 - [`[9908]` **Customer Orders And Details**](003%20Hard/9908%20customer%20orders%20and%20details.md) — *Hard* (Data Transformation & Analytics)
 - [`[9909]` **Highest Number Of Orders**](002%20Medium/9909%20highest%20number%20of%20orders.md) — *Medium* (Joins & Relational Data)
-- [`[9913]` **Order Details**](001%20Easy/9913%20order%20details.md) — *Easy* (Joins & Relational Data)
+- [`[9913]` **Order Details**](001%20Easy/9913%20order%20details/README.md) — *Easy* (Joins & Relational Data)
 - [`[9915]` **Highest Cost Orders**](001%20Easy/9915%20highest%20cost%20orders.md) — *Easy* (Joins & Relational Data)
 - [`[9924]` **Email Preference Missing**](001%20Easy/9924%20email%20preference%20missing.md) — *Easy* (Aggregations & Grouping)
 - [`[10005]` **Hour Of Highest Gas Expense**](001%20Easy/10005%20hour%20of%20highest%20gas%20expense/README.md) — *Easy* (Aggregations & Grouping)
@@ -253,7 +253,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9881]` **Titanic Survivors And Non-survivors**](002%20Medium/9881%20titanic%20survivors%20and%20non%20survivors.md) — *Medium* (Tech Industry)
 - [`[9897]` **Highest Salary In Department**](003%20Hard/9897%20highest%20salary%20in%20department.md) — *Hard* (Tech Industry)
 - [`[9909]` **Highest Number Of Orders**](002%20Medium/9909%20highest%20number%20of%20orders.md) — *Medium* (Tech Industry)
-- [`[9913]` **Order Details**](001%20Easy/9913%20order%20details.md) — *Easy* (Tech Industry)
+- [`[9913]` **Order Details**](001%20Easy/9913%20order%20details/README.md) — *Easy* (Tech Industry)
 - [`[9915]` **Highest Cost Orders**](001%20Easy/9915%20highest%20cost%20orders.md) — *Easy* (Tech Industry)
 - [`[10065]` **Find Whether The Number Of Seniors Works At Meta Facebook**](002%20Medium/10065%20find%20whether%20the%20number%20of%20seniors%20works%20at%20meta%20f.md) — *Medium* (Meta / Facebook)
 - [`[10077]` **Income By Title And Gender**](002%20Medium/10077%20income%20by%20title%20and%20gender.md) — *Medium* (Salesforce)
@@ -476,7 +476,7 @@ Essential reading for senior data engineering technical rounds:
 | `9905` | **Highest Target Under Manager** | 🟢 `Easy` | Salesforce | Aggregations & Grouping | [View Solution](001%20Easy/9905%20highest%20target%20under%20manager/README.md) |
 | `9908` | **Customer Orders And Details** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/9908%20customer%20orders%20and%20details.md) |
 | `9909` | **Highest Number Of Orders** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/9909%20highest%20number%20of%20orders.md) |
-| `9913` | **Order Details** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9913%20order%20details.md) |
+| `9913` | **Order Details** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9913%20order%20details/README.md) |
 | `9915` | **Highest Cost Orders** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9915%20highest%20cost%20orders.md) |
 | `9924` | **Email Preference Missing** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9924%20email%20preference%20missing.md) |
 | `9942` | **Largest Olympics** | 🔴 `Hard` | ESPN | Aggregations & Grouping | [View Solution](003%20Hard/9942%20largest%20olympics.md) |

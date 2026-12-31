@@ -533,7 +533,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 9847 - Workers By Department Since April](PySpark/001%20Easy/9847%20workers%20by%20department%20since%20april/README.md)
 - [StrataScratch Question ID: 9895 - Duplicate Emails](PySpark/001%20Easy/9895%20duplicate%20emails/README.md)
 - [StrataScratch Question ID: 9905 - Highest Target Under Manager](PySpark/001%20Easy/9905%20highest%20target%20under%20manager/README.md)
-- [StrataScratch Question ID: 9913 - Order Details](PySpark/001%20Easy/9913%20order%20details.md)
+- [StrataScratch Question ID: 9913 - Order Details](PySpark/001%20Easy/9913%20order%20details/README.md)
 - [StrataScratch Question ID: 9915 - Highest Cost Orders](PySpark/001%20Easy/9915%20highest%20cost%20orders.md)
 - [StrataScratch Question ID: 9924 - Email Preference Missing](PySpark/001%20Easy/9924%20email%20preference%20missing.md)
 
