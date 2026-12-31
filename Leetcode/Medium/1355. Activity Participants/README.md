@@ -36,3 +36,8 @@ SELECT activity
 FROM RankedActivities
 WHERE rank_asc > 1 AND rank_desc > 1;
 ```
+
+### Edge Cases & Review Notes
+
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Confirm tie-breaker sort columns and directions match the specification.
