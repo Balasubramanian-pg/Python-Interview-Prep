@@ -19,3 +19,41 @@ The goal is to find the player with the highest total score in each group. If th
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, outer joins to preserve unmatched rows, `GROUP BY` aggregation, `CASE WHEN` conditional logic, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH PlayerScores AS (
+    SELECT
+        p.player_id,
+        p.group_id,
+        SUM(
+            CASE
+                WHEN m.first_player = p.player_id THEN m.first_score
+                WHEN m.second_player = p.player_id THEN m.second_score
+                ELSE 0
+            END
+        ) AS total_score
+    FROM
+        Players p
+    LEFT JOIN
+        Matches m ON p.player_id = m.first_player OR p.player_id = m.second_player
+    GROUP BY
+        p.player_id, p.group_id
+)
+
+SELECT
+    group_id,
+    player_id
+FROM (
+    SELECT
+        group_id,
+        player_id,
+        total_score,
+        RANK() OVER (PARTITION BY group_id ORDER BY total_score DESC, player_id ASC) as player_rank
+    FROM
+        PlayerScores
+) RankedPlayers
+WHERE
+    player_rank = 1;
+```
