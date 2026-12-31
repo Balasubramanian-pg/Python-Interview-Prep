@@ -14,3 +14,17 @@ To solve this problem, I need to identify the most recent login timestamp for ea
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    user_id,
+    MAX(time_stamp) AS last_stamp
+FROM
+    Logins
+WHERE
+    YEAR(time_stamp) = 2020
+GROUP BY
+    user_id;
+```
