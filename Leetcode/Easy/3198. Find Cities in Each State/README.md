@@ -37,3 +37,7 @@ JOIN states USING (state)
 GROUP BY state
 ORDER BY state;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
