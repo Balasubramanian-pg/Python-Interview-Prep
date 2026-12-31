@@ -82,7 +82,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2104]` **User With Most Approved Flags**](002%20Medium/2104.%20User%20With%20Most%20Approved%20Flags/README.md) — *Medium* (Joins & Relational Data)
 - [`[2125]` **Process A Refund**](002%20Medium/2125.%20Process%20A%20Refund/README.md) — *Medium* (Joins & Relational Data)
 - [`[2126]` **Account Registrations**](002%20Medium/2126.%20Account%20Registrations/README.md) — *Medium* (Aggregations & Grouping)
-- [`[2150]` **Customers Who Purchased The Same Product**](002%20Medium/2150%20customers%20who%20purchased%20the%20same%20product/README.md) — *Medium* (Joins & Relational Data)
+- [`[2150]` **Customers Who Purchased The Same Product**](002%20Medium/2150.%20Customers%20Who%20Purchased%20The%20Same%20Product/README.md) — *Medium* (Joins & Relational Data)
 - [`[2160]` **Oregon's Prior Month's Sales**](001%20Easy/2160.%20Oregon%20S%20Prior%20Month%20S%20Sales/README.md) — *Easy* (Joins & Relational Data)
 - [`[9610]` **Find Students At Median Writing**](002%20Medium/9610%20find%20students%20at%20median%20writing/README.md) — *Medium* (Date & Time Analytics)
 - [`[9613]` **Find The Date With The Highest Opening Stock Price**](002%20Medium/9613%20find%20the%20date%20with%20the%20highest%20opening%20stock%20price/README.md) — *Medium* (Aggregations & Grouping)
@@ -244,7 +244,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2099]` **Election Results**](002%20Medium/2099.%20Election%20Results/README.md) — *Medium* (Tech Industry)
 - [`[2104]` **User With Most Approved Flags**](002%20Medium/2104.%20User%20With%20Most%20Approved%20Flags/README.md) — *Medium* (Tech Industry)
 - [`[2125]` **Process A Refund**](002%20Medium/2125.%20Process%20A%20Refund/README.md) — *Medium* (Tech Industry)
-- [`[2150]` **Customers Who Purchased The Same Product**](002%20Medium/2150%20customers%20who%20purchased%20the%20same%20product/README.md) — *Medium* (Tech Industry)
+- [`[2150]` **Customers Who Purchased The Same Product**](002%20Medium/2150.%20Customers%20Who%20Purchased%20The%20Same%20Product/README.md) — *Medium* (Tech Industry)
 - [`[2160]` **Oregon's Prior Month's Sales**](001%20Easy/2160.%20Oregon%20S%20Prior%20Month%20S%20Sales/README.md) — *Easy* (Tech Industry)
 - [`[9669]` **Count The Number Of Speakers Per Each Language**](001%20Easy/9669.%20Count%20The%20Number%20Of%20Speakers%20Per%20Each%20Language/README.md) — *Easy* (Tech Industry)
 - [`[9781]` **Processed Ticket Rate By Type**](002%20Medium/9781%20processed%20ticket%20rate%20by%20type/README.md) — *Medium* (Meta / Facebook)
@@ -437,7 +437,7 @@ Essential reading for senior data engineering technical rounds:
 | `2125` | **Process A Refund** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2125.%20Process%20A%20Refund/README.md) |
 | `2126` | **Account Registrations** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/2126.%20Account%20Registrations/README.md) |
 | `2136` | **Customer Tracking** | 🔴 `Hard` | Amazon | Window Functions & Ranking | [View Solution](003%20Hard/2136%20customer%20tracking/README.md) |
-| `2150` | **Customers Who Purchased The Same Product** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2150%20customers%20who%20purchased%20the%20same%20product/README.md) |
+| `2150` | **Customers Who Purchased The Same Product** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2150.%20Customers%20Who%20Purchased%20The%20Same%20Product/README.md) |
 | `2160` | **Oregon's Prior Month's Sales** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/2160.%20Oregon%20S%20Prior%20Month%20S%20Sales/README.md) |
 | `2163` | **Sorting Movies By Duration Time** | 🟡 `Medium` | Netflix | Date & Time Analytics | [View Solution](002%20Medium/2163%20sorting%20movies%20by%20duration%20time/README.md) |
 | `9610` | **Find Students At Median Writing** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](002%20Medium/9610%20find%20students%20at%20median%20writing/README.md) |
