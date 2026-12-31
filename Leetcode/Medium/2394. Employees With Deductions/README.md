@@ -21,3 +21,13 @@ Table: `Employees`
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results.
+
+### Reference SQL Solution
+
+```sql
+-- We need to identify employees who did not work their required hours in October 2022
+-- For each employee, we need to calculate total working time across all sessions
+-- Session time is calculated in minutes and rounded up (ceiling function)
+-- Then convert minutes to hours and compare with needed_hours
+-- Return employee_ids of those who did not meet their needed hours
+```
