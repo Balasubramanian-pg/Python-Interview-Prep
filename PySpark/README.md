@@ -143,7 +143,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10049]` **Reviews Of Categories**](002%20Medium/10049.%20Reviews%20Of%20Categories/README.md) — *Medium* (Aggregations & Grouping)
 - [`[10061]` **Popularity Of Hack**](001%20Easy/10061.%20Popularity%20Of%20Hack/README.md) — *Easy* (Date & Time Analytics)
 - [`[10065]` **Find Whether The Number Of Seniors Works At Meta Facebook**](002%20Medium/10065.%20Find%20Whether%20The%20Number%20Of%20Seniors%20Works%20At%20Meta%20F/README.md) — *Medium* (Joins & Relational Data)
-- [`[10087]` **Find All Posts Which Were Reacted To With A Heart**](002%20Medium/10087%20find%20all%20posts%20which%20were%20reacted%20to%20with%20a%20heart/README.md) — *Medium* (Joins & Relational Data)
+- [`[10087]` **Find All Posts Which Were Reacted To With A Heart**](002%20Medium/10087.%20Find%20All%20Posts%20Which%20Were%20Reacted%20To%20With%20A%20Heart/README.md) — *Medium* (Joins & Relational Data)
 - [`[10134]` **Spam Posts**](002%20Medium/10134%20spam%20posts/README.md) — *Medium* (Data Transformation & Analytics)
 - [`[10284]` **Popularity Percentage**](003%20Hard/10284%20popularity%20percentage/README.md) — *Hard* (Aggregations & Grouping)
 - [`[10285]` **Acceptance Rate By Date**](002%20Medium/10285%20acceptance%20rate%20by%20date/README.md) — *Medium* (Joins & Relational Data)
@@ -258,7 +258,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10065]` **Find Whether The Number Of Seniors Works At Meta Facebook**](002%20Medium/10065.%20Find%20Whether%20The%20Number%20Of%20Seniors%20Works%20At%20Meta%20F/README.md) — *Medium* (Meta / Facebook)
 - [`[10077]` **Income By Title And Gender**](002%20Medium/10077.%20Income%20By%20Title%20And%20Gender/README.md) — *Medium* (Salesforce)
 - [`[10078]` **Matching Similar Hosts And Guests**](002%20Medium/10078.%20Matching%20Similar%20Hosts%20And%20Guests/README.md) — *Medium* (Airbnb)
-- [`[10087]` **Find All Posts Which Were Reacted To With A Heart**](002%20Medium/10087%20find%20all%20posts%20which%20were%20reacted%20to%20with%20a%20heart/README.md) — *Medium* (Meta / Facebook)
+- [`[10087]` **Find All Posts Which Were Reacted To With A Heart**](002%20Medium/10087.%20Find%20All%20Posts%20Which%20Were%20Reacted%20To%20With%20A%20Heart/README.md) — *Medium* (Meta / Facebook)
 - [`[10142]` **No Order Customers**](002%20Medium/10142%20no%20order%20customers/README.md) — *Medium* (City of Los Angeles)
 - [`[10171]` **Find The Genre Of The Person With The Most Number Of Oscar Winnings**](003%20Hard/10171%20find%20the%20genre%20of%20the%20person%20with%20the%20most%20number%20/README.md) — *Hard* (Netflix)
 - [`[10172]` **Best Selling Item**](003%20Hard/10172%20best%20selling%20item/README.md) — *Hard* (Tech Industry)
@@ -494,7 +494,7 @@ Essential reading for senior data engineering technical rounds:
 | `10073` | **Favorite Host Nationality** | 🟡 `Medium` | Airbnb | Data Transformation & Analytics | [View Solution](002%20Medium/10073.%20Favorite%20Host%20Nationality/README.md) |
 | `10077` | **Income By Title And Gender** | 🟡 `Medium` | Salesforce | Joins & Relational Data | [View Solution](002%20Medium/10077.%20Income%20By%20Title%20And%20Gender/README.md) |
 | `10078` | **Matching Similar Hosts And Guests** | 🟡 `Medium` | Airbnb | Joins & Relational Data | [View Solution](002%20Medium/10078.%20Matching%20Similar%20Hosts%20And%20Guests/README.md) |
-| `10087` | **Find All Posts Which Were Reacted To With A Heart** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/10087%20find%20all%20posts%20which%20were%20reacted%20to%20with%20a%20heart/README.md) |
+| `10087` | **Find All Posts Which Were Reacted To With A Heart** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/10087.%20Find%20All%20Posts%20Which%20Were%20Reacted%20To%20With%20A%20Heart/README.md) |
 | `10090` | **Find The Percentage Of Shipable Orders** | 🟡 `Medium` | City of Los Angeles | Window Functions & Ranking | [View Solution](002%20Medium/10090%20find%20the%20percentage%20of%20shipable%20orders/README.md) |
 | `10128` | **Abigail Breslin Nominations** | 🟢 `Easy` | Tech Industry | Date & Time Analytics | [View Solution](001%20Easy/10128.%20Abigail%20Breslin%20Nominations/README.md) |
 | `10134` | **Spam Posts** | 🟡 `Medium` | Meta / Facebook | Data Transformation & Analytics | [View Solution](002%20Medium/10134%20spam%20posts/README.md) |

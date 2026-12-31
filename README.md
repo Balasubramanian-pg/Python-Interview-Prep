@@ -549,7 +549,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 10073 - Favorite Host Nationality](PySpark/002%20Medium/10073.%20Favorite%20Host%20Nationality/README.md)
 - [StrataScratch Question ID: 10077 - Income By Title And Gender](PySpark/002%20Medium/10077.%20Income%20By%20Title%20And%20Gender/README.md)
 - [StrataScratch Question ID: 10078 - Matching Similar Hosts And Guests](PySpark/002%20Medium/10078.%20Matching%20Similar%20Hosts%20And%20Guests/README.md)
-- [StrataScratch Question ID: 10087 - Find All Posts Which Were Reacted To With A Heart](PySpark/002%20Medium/10087%20find%20all%20posts%20which%20were%20reacted%20to%20with%20a%20heart/README.md)
+- [StrataScratch Question ID: 10087 - Find All Posts Which Were Reacted To With A Heart](PySpark/002%20Medium/10087.%20Find%20All%20Posts%20Which%20Were%20Reacted%20To%20With%20A%20Heart/README.md)
 - [StrataScratch Question ID: 10090 - Find The Percentage Of Shipable Orders](PySpark/002%20Medium/10090%20find%20the%20percentage%20of%20shipable%20orders/README.md)
 - [StrataScratch Question ID: 10134 - Spam Posts](PySpark/002%20Medium/10134%20spam%20posts/README.md)
 - [StrataScratch Question ID: 10142 - No Order Customers](PySpark/002%20Medium/10142%20no%20order%20customers/README.md)
