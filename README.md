@@ -243,7 +243,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2888. Reshape Data](Leetcode/Easy/2888.%20Reshape%20Data/README.md)
 - [2889. Reshape Data](Leetcode/Easy/2889.%20Reshape%20Data/README.md)
 - [2890. Reshape Data](Leetcode/Easy/2890.%20Reshape%20Data/README.md)
-- [2891. Method Chaining](Leetcode/Easy/2891.%20Method%20Chaining.md)
+- [2891. Method Chaining](Leetcode/Easy/2891.%20Method%20Chaining/README.md)
 - [2985. Calculate Compressed Mean](Leetcode/Easy/2985.%20Calculate%20Compressed%20Mean.md)
 - [2987. Find Expensive Cities](Leetcode/Easy/2987.%20Find%20Expensive%20Cities.md)
 - [2990. Loan Types](Leetcode/Easy/2990.%20Loan%20Types.md)
