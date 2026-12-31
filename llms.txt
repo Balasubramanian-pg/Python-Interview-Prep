@@ -436,7 +436,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [StrataScratch Question ID: 9847 - Workers By Department Since April](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/9847.%20Workers%20By%20Department%20Since%20April/README.md)
 - [StrataScratch Question ID: 9895 - Duplicate Emails](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/9895.%20Duplicate%20Emails/README.md)
 - [StrataScratch Question ID: 9905 - Highest Target Under Manager](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/9905.%20Highest%20Target%20Under%20Manager/README.md)
-- [StrataScratch Question ID: 9913 - Order Details](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/9913%20order%20details/README.md)
+- [StrataScratch Question ID: 9913 - Order Details](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/9913.%20Order%20Details/README.md)
 - [StrataScratch Question ID: 9915 - Highest Cost Orders](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/9915%20highest%20cost%20orders/README.md)
 - [StrataScratch Question ID: 9924 - Email Preference Missing](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/9924%20email%20preference%20missing/README.md)
 - [StrataScratch Question ID: 10049 - Reviews Of Categories](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/10049%20reviews%20of%20categories/README.md)
