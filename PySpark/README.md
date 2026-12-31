@@ -117,7 +117,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10148]` **Find The Top 5 Cities With The Most 5 Star Businesses**](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines/README.md) — *Hard* (Window Functions & Ranking)
 - [`[10161]` **Ranking Hosts By Beds**](002%20Medium/10161%20ranking%20hosts%20by%20beds/README.md) — *Medium* (Window Functions & Ranking)
 - [`[10164]` **Total Adwords Earnings**](001%20Easy/10164.%20Total%20Adwords%20Earnings/README.md) — *Easy* (Aggregations & Grouping)
-- [`[10167]` **Total Number Of Housing Units**](001%20Easy/10167%20total%20number%20of%20housing%20units/README.md) — *Easy* (Date & Time Analytics)
+- [`[10167]` **Total Number Of Housing Units**](001%20Easy/10167.%20Total%20Number%20Of%20Housing%20Units/README.md) — *Easy* (Date & Time Analytics)
 - [`[10170]` **Gende With Most Doctor Appointments**](001%20Easy/10170%20gende%20with%20most%20doctor%20appointments/README.md) — *Easy* (Aggregations & Grouping)
 - [`[10172]` **Best Selling Item**](003%20Hard/10172%20best%20selling%20item/README.md) — *Hard* (Joins & Relational Data)
 - [`[10176]` **Bikes Last Used**](001%20Easy/10176%20bikes%20last%20used/README.md) — *Easy* (Aggregations & Grouping)
@@ -374,7 +374,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10004]` **Find All Lyft Rides Which Happened On Rainy Days Before Noon**](001%20Easy/10004.%20Find%20All%20Lyft%20Rides%20Which%20Happened%20On%20Rainy%20Days%20B/README.md) — *Easy* (Lyft)
 - [`[10061]` **Popularity Of Hack**](001%20Easy/10061.%20Popularity%20Of%20Hack/README.md) — *Easy* (Meta / Facebook)
 - [`[10128]` **Abigail Breslin Nominations**](001%20Easy/10128.%20Abigail%20Breslin%20Nominations/README.md) — *Easy* (Tech Industry)
-- [`[10167]` **Total Number Of Housing Units**](001%20Easy/10167%20total%20number%20of%20housing%20units/README.md) — *Easy* (Tech Industry)
+- [`[10167]` **Total Number Of Housing Units**](001%20Easy/10167.%20Total%20Number%20Of%20Housing%20Units/README.md) — *Easy* (Tech Industry)
 - [`[10283]` **Find The Top-ranked Songs For The Past 30 Years.**](002%20Medium/10283%20find%20the%20top%20ranked%20songs%20for%20the%20past%2030%20years/README.md) — *Medium* (Tech Industry)
 - [`[10302]` **Distance Per Dollar**](003%20Hard/10302%20distance%20per%20dollar/README.md) — *Hard* (Uber)
 
@@ -503,7 +503,7 @@ Essential reading for senior data engineering technical rounds:
 | `10159` | **Ranking Most Active Guests** | 🟡 `Medium` | Airbnb | Window Functions & Ranking | [View Solution](002%20Medium/10159%20ranking%20most%20active%20guests/README.md) |
 | `10161` | **Ranking Hosts By Beds** | 🟡 `Medium` | Tech Industry | Window Functions & Ranking | [View Solution](002%20Medium/10161%20ranking%20hosts%20by%20beds/README.md) |
 | `10164` | **Total Adwords Earnings** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10164.%20Total%20Adwords%20Earnings/README.md) |
-| `10167` | **Total Number Of Housing Units** | 🟢 `Easy` | Tech Industry | Date & Time Analytics | [View Solution](001%20Easy/10167%20total%20number%20of%20housing%20units/README.md) |
+| `10167` | **Total Number Of Housing Units** | 🟢 `Easy` | Tech Industry | Date & Time Analytics | [View Solution](001%20Easy/10167.%20Total%20Number%20Of%20Housing%20Units/README.md) |
 | `10170` | **Gende With Most Doctor Appointments** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10170%20gende%20with%20most%20doctor%20appointments/README.md) |
 | `10171` | **Find The Genre Of The Person With The Most Number Of Oscar Winnings** | 🔴 `Hard` | Netflix | Joins & Relational Data | [View Solution](003%20Hard/10171%20find%20the%20genre%20of%20the%20person%20with%20the%20most%20number%20/README.md) |
 | `10172` | **Best Selling Item** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](003%20Hard/10172%20best%20selling%20item/README.md) |
