@@ -307,7 +307,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1393. Capital Gain Loss](Leetcode/Medium/1393.%20Capital%20Gain-Loss/README.md)
 - [1398. Customers Who Bought Products A And B But Not C](Leetcode/Medium/1398.%20Customers%20Who%20Bought%20Products%20A%20and%20B%20but%20Not%20C/README.md)
 - [1440. Evaluate Boolean Expression](Leetcode/Medium/1440.%20Evaluate%20Boolean%20Expression/README.md)
-- [1445. Apples & Oranges](Leetcode/Medium/1445.%20Apples%20%26%20Oranges.md)
+- [1445. Apples & Oranges](Leetcode/Medium/1445.%20Apples%20%26%20Oranges/README.md)
 - [1454. Active Users](Leetcode/Medium/1454.%20Active%20Users.md)
 - [1459. Rectangles Area](Leetcode/Medium/1459.%20Rectangles%20Area.md)
 - [1468. Calculate Salaries](Leetcode/Medium/1468.%20Calculate%20Salaries.md)
