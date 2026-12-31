@@ -15,4 +15,6 @@ To solve this problem, I need to calculate bonuses for employees based on two co
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using `CASE WHEN` conditional logic, `ORDER BY` to match required output ordering.
