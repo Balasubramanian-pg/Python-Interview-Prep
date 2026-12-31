@@ -436,7 +436,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1412. Find The Quiet Students In All Exams](Leetcode/Hard/1412.%20Find%20the%20Quiet%20Students%20in%20All%20Exams/README.md)
 - [1479. Sales By Day Of The Week](Leetcode/Hard/1479.%20Sales%20by%20Day%20of%20the%20Week/README.md)
 - [1635. Hopper Company Queries I](Leetcode/Hard/1635.%20Hopper%20Company%20Queries%20I/README.md)
-- [1645. Hopper Company Queries Ii](Leetcode/Hard/1645.%20Hopper%20Company%20Queries%20II.md)
+- [1645. Hopper Company Queries Ii](Leetcode/Hard/1645.%20Hopper%20Company%20Queries%20II/README.md)
 - [1651. Hopper Company Queries Iii](Leetcode/Hard/1651.%20Hopper%20Company%20Queries%20III.md)
 - [1767. Find The Subtasks That Did Not Execute](Leetcode/Hard/1767.%20Find%20the%20Subtasks%20That%20Did%20Not%20Execute.md)
 - [185. Department Top Three Salaries](Leetcode/Hard/185.%20Department%20Top%20Three%20Salaries.md)
