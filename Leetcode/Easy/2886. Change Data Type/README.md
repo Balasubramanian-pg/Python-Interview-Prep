@@ -24,3 +24,8 @@ def changeDatatype(students: pd.DataFrame) -> pd.DataFrame:
     students['grade'] = students['grade'].astype(int)
     return students
 ```
+
+### Edge Cases & Review Notes
+
+- Assumes `grade` has no `NaN` values (otherwise use nullable `'Int64'`).
+- Truncates toward zero when converting floats to `int`.
