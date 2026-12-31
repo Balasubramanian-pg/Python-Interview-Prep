@@ -154,7 +154,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10548]` **Top Actor Ratings By Genre**](003%20Hard/10548.%20Top%20Actor%20Ratings%20By%20Genre/README.md) — *Hard* (Window Functions & Ranking)
 
 ### Airbnb (9 Questions)
-- [`[9624]` **Accommodates-to-bed Ratio**](003%20Hard/9624%20accommodates%20to%20bed%20ratio/README.md) — *Hard* (Date & Time Analytics)
+- [`[9624]` **Accommodates-to-bed Ratio**](003%20Hard/9624.%20Accommodates%20To%20Bed%20Ratio/README.md) — *Hard* (Date & Time Analytics)
 - [`[9628]` **Reviews Bins On Reviews Number**](003%20Hard/9628%20reviews%20bins%20on%20reviews%20number/README.md) — *Hard* (Date & Time Analytics)
 - [`[9632]` **Host Popularity Rental Prices**](002%20Medium/9632.%20Host%20Popularity%20Rental%20Prices/README.md) — *Medium* (Aggregations & Grouping)
 - [`[9633]` **City With Most Amenities**](003%20Hard/9633%20city%20with%20most%20amenities/README.md) — *Hard* (Aggregations & Grouping)
@@ -367,7 +367,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2063]` **Change Of Currency Exchange Rates**](003%20Hard/2063.%20Change%20Of%20Currency%20Exchange%20Rates/README.md) — *Hard* (Salesforce)
 - [`[2163]` **Sorting Movies By Duration Time**](002%20Medium/2163.%20Sorting%20Movies%20By%20Duration%20Time/README.md) — *Medium* (Netflix)
 - [`[9610]` **Find Students At Median Writing**](002%20Medium/9610.%20Find%20Students%20At%20Median%20Writing/README.md) — *Medium* (Tech Industry)
-- [`[9624]` **Accommodates-to-bed Ratio**](003%20Hard/9624%20accommodates%20to%20bed%20ratio/README.md) — *Hard* (Airbnb)
+- [`[9624]` **Accommodates-to-bed Ratio**](003%20Hard/9624.%20Accommodates%20To%20Bed%20Ratio/README.md) — *Hard* (Airbnb)
 - [`[9628]` **Reviews Bins On Reviews Number**](003%20Hard/9628%20reviews%20bins%20on%20reviews%20number/README.md) — *Hard* (Airbnb)
 - [`[9650]` **Top 10 Songs 2010**](002%20Medium/9650.%20Top%2010%20Songs%202010/README.md) — *Medium* (Tech Industry)
 - [`[9817]` **Count Occurrences Of Words In Drafts**](002%20Medium/9817.%20Count%20Occurrences%20Of%20Words%20In%20Drafts/README.md) — *Medium* (Google)
@@ -444,7 +444,7 @@ Essential reading for senior data engineering technical rounds:
 | `9613` | **Find The Date With The Highest Opening Stock Price** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9613.%20Find%20The%20Date%20With%20The%20Highest%20Opening%20Stock%20Price/README.md) |
 | `9614` | **Find The Average Difference Between Booking And Check-in Dates** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9614.%20Find%20The%20Average%20Difference%20Between%20Booking%20And%20Ch/README.md) |
 | `9615` | **Solo Apartment Search** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9615.%20Solo%20Apartment%20Search/README.md) |
-| `9624` | **Accommodates-to-bed Ratio** | 🔴 `Hard` | Airbnb | Date & Time Analytics | [View Solution](003%20Hard/9624%20accommodates%20to%20bed%20ratio/README.md) |
+| `9624` | **Accommodates-to-bed Ratio** | 🔴 `Hard` | Airbnb | Date & Time Analytics | [View Solution](003%20Hard/9624.%20Accommodates%20To%20Bed%20Ratio/README.md) |
 | `9628` | **Reviews Bins On Reviews Number** | 🔴 `Hard` | Airbnb | Date & Time Analytics | [View Solution](003%20Hard/9628%20reviews%20bins%20on%20reviews%20number/README.md) |
 | `9632` | **Host Popularity Rental Prices** | 🟡 `Medium` | Airbnb | Aggregations & Grouping | [View Solution](002%20Medium/9632.%20Host%20Popularity%20Rental%20Prices/README.md) |
 | `9633` | **City With Most Amenities** | 🔴 `Hard` | Airbnb | Aggregations & Grouping | [View Solution](003%20Hard/9633%20city%20with%20most%20amenities/README.md) |
