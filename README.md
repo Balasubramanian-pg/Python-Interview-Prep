@@ -412,7 +412,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [574. Winning Candidate](Leetcode/Medium/574.%20Winning%20Candidate/README.md)
 - [578. Get Highest Answer Rate Question](Leetcode/Medium/578.%20Get%20Highest%20Answer%20Rate%20Question/README.md)
 - [580. Count Student Number In Departments](Leetcode/Medium/580.%20Count%20Student%20Number%20in%20Departments/README.md)
-- [585. Investments In 2016](Leetcode/Medium/585.%20Investments%20in%202016.md)
+- [585. Investments In 2016](Leetcode/Medium/585.%20Investments%20in%202016/README.md)
 - [602. Friend Requests Ii. Friend Requests Ii](Leetcode/Medium/602.%20Friend%20Requests%20II.%20Friend%20Requests%20II.md)
 - [602. Friend Requests Ii](Leetcode/Medium/602.%20Friend%20Requests%20II.md)
 - [608. Tree Node](Leetcode/Medium/608.%20Tree%20Node.md)
