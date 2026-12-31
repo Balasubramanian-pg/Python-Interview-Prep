@@ -16,4 +16,6 @@ We need to return the user IDs in ascending order.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using `DISTINCT` to eliminate duplicates, `ORDER BY` to match required output ordering.
