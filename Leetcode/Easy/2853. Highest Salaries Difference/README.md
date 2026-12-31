@@ -30,3 +30,8 @@ SELECT
 FROM Salaries;
 -- This calculates the difference between the two max salaries and takes the absolute value.
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
