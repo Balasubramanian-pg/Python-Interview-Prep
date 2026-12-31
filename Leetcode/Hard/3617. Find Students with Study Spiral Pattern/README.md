@@ -84,3 +84,8 @@ JOIN students st
   ON cc.student_id = st.student_id
 ORDER BY cc.cycle_length DESC, cc.total_study_hours DESC;
 ```
+
+### Edge Cases & Review Notes
+
+- Verify **both** gap constraints (`<= 2` days) and exact cyclic repetition (`subject[i] = subject[i - cycle_length]`).
+- Require `cycle_length >= 3` and at least `2` complete cycles (`total_sessions >= 2 * cycle_length`).
