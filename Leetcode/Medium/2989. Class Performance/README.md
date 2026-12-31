@@ -19,3 +19,14 @@ Table: `Scores`
 ### Approach
 
 The reference SQL query filters and projects the required columns directly from the source table(s).
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    -- Calculate the absolute difference between the highest and lowest total scores
+    ABS(MAX(assignment1 + assignment2 + assignment3) - MIN(assignment1 + assignment2 + assignment3)) AS difference_in_score
+FROM Scores;
+-- This calculates the difference between the maximum and minimum total scores and takes the absolute value.
+-- The result column is named as required.
+```
