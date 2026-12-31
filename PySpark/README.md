@@ -140,7 +140,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9781]` **Processed Ticket Rate By Type**](002%20Medium/9781%20processed%20ticket%20rate%20by%20type/README.md) — *Medium* (Joins & Relational Data)
 - [`[9791]` **Views Per Keyword**](003%20Hard/9791%20views%20per%20keyword/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[10046]` **Top 5 States With 5 Star Businesses**](003%20Hard/10046%20top%205%20states%20with%205%20star%20businesses/README.md) — *Hard* (Window Functions & Ranking)
-- [`[10049]` **Reviews Of Categories**](002%20Medium/10049%20reviews%20of%20categories/README.md) — *Medium* (Aggregations & Grouping)
+- [`[10049]` **Reviews Of Categories**](002%20Medium/10049.%20Reviews%20Of%20Categories/README.md) — *Medium* (Aggregations & Grouping)
 - [`[10061]` **Popularity Of Hack**](001%20Easy/10061.%20Popularity%20Of%20Hack/README.md) — *Easy* (Date & Time Analytics)
 - [`[10065]` **Find Whether The Number Of Seniors Works At Meta Facebook**](002%20Medium/10065%20find%20whether%20the%20number%20of%20seniors%20works%20at%20meta%20f/README.md) — *Medium* (Joins & Relational Data)
 - [`[10087]` **Find All Posts Which Were Reacted To With A Heart**](002%20Medium/10087%20find%20all%20posts%20which%20were%20reacted%20to%20with%20a%20heart/README.md) — *Medium* (Joins & Relational Data)
@@ -297,7 +297,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10005]` **Hour Of Highest Gas Expense**](001%20Easy/10005.%20Hour%20Of%20Highest%20Gas%20Expense/README.md) — *Easy* (Tech Industry)
 - [`[10006]` **Find The Averag Distance Traveled In Each Hour**](001%20Easy/10006.%20Find%20The%20Averag%20Distance%20Traveled%20In%20Each%20Hour/README.md) — *Easy* (Tech Industry)
 - [`[10026]` **Aroma-based Winery Search.**](003%20Hard/10026%20aroma%20based%20winery%20search/README.md) — *Hard* (Tech Industry)
-- [`[10049]` **Reviews Of Categories**](002%20Medium/10049%20reviews%20of%20categories/README.md) — *Medium* (Meta / Facebook)
+- [`[10049]` **Reviews Of Categories**](002%20Medium/10049.%20Reviews%20Of%20Categories/README.md) — *Medium* (Meta / Facebook)
 - [`[10164]` **Total Adwords Earnings**](001%20Easy/10164.%20Total%20Adwords%20Earnings/README.md) — *Easy* (Tech Industry)
 - [`[10170]` **Gende With Most Doctor Appointments**](001%20Easy/10170.%20Gende%20With%20Most%20Doctor%20Appointments/README.md) — *Easy* (Tech Industry)
 - [`[10176]` **Bikes Last Used**](001%20Easy/10176.%20Bikes%20Last%20Used/README.md) — *Easy* (Tech Industry)
@@ -486,7 +486,7 @@ Essential reading for senior data engineering technical rounds:
 | `10026` | **Aroma-based Winery Search.** | 🔴 `Hard` | Tech Industry | Aggregations & Grouping | [View Solution](003%20Hard/10026%20aroma%20based%20winery%20search/README.md) |
 | `10042` | **Top 3 Wineries In The World** | 🔴 `Hard` | Tech Industry | String & Text Processing | [View Solution](003%20Hard/10042%20top%203%20wineries%20in%20the%20world/README.md) |
 | `10046` | **Top 5 States With 5 Star Businesses** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10046%20top%205%20states%20with%205%20star%20businesses/README.md) |
-| `10049` | **Reviews Of Categories** | 🟡 `Medium` | Meta / Facebook | Aggregations & Grouping | [View Solution](002%20Medium/10049%20reviews%20of%20categories/README.md) |
+| `10049` | **Reviews Of Categories** | 🟡 `Medium` | Meta / Facebook | Aggregations & Grouping | [View Solution](002%20Medium/10049.%20Reviews%20Of%20Categories/README.md) |
 | `10060` | **Top Cool Votes** | 🟡 `Medium` | Yelp | Data Transformation & Analytics | [View Solution](002%20Medium/10060%20top%20cool%20votes/README.md) |
 | `10061` | **Popularity Of Hack** | 🟢 `Easy` | Meta / Facebook | Date & Time Analytics | [View Solution](001%20Easy/10061.%20Popularity%20Of%20Hack/README.md) |
 | `10065` | **Find Whether The Number Of Seniors Works At Meta Facebook** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/10065%20find%20whether%20the%20number%20of%20seniors%20works%20at%20meta%20f/README.md) |

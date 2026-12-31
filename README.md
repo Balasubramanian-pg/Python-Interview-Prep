@@ -542,7 +542,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 <details>
 <summary><strong>StrataScratch PySpark — Medium (47 guides)</strong></summary>
 
-- [StrataScratch Question ID: 10049 - Reviews Of Categories](PySpark/002%20Medium/10049%20reviews%20of%20categories/README.md)
+- [StrataScratch Question ID: 10049 - Reviews Of Categories](PySpark/002%20Medium/10049.%20Reviews%20Of%20Categories/README.md)
 - [StrataScratch Question ID: 10060 - Top Cool Votes](PySpark/002%20Medium/10060%20top%20cool%20votes/README.md)
 - [StrataScratch Question ID: 10065 - Find Whether The Number Of Seniors Works At Meta Facebook](PySpark/002%20Medium/10065%20find%20whether%20the%20number%20of%20seniors%20works%20at%20meta%20f/README.md)
 - [StrataScratch Question ID: 10068 - User Email Labels](PySpark/002%20Medium/10068%20user%20email%20labels/README.md)
