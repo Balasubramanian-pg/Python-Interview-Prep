@@ -17,4 +17,6 @@ Return `artist` and `occurrences`, ordered by `occurrences DESC`, `artist ASC`.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Group `Spotify` by `artist`, count rows as `occurrences`, and sort by `occurrences DESC, artist ASC`.
