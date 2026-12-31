@@ -56,3 +56,7 @@ GroupedIntervals AS (
 -- The GroupedIntervals CTE now has a group_id for each event.
 -- All events within the same hall and group_id belong to the same merged interval.
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
