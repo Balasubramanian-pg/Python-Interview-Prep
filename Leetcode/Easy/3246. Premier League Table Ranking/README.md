@@ -52,3 +52,8 @@ FROM
 ORDER BY
     points DESC, team_name ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Confirm tie-breaker sort columns and directions match the specification.
