@@ -44,3 +44,8 @@ JOIN Players p
   ON w.player_id = p.player_id
 GROUP BY p.player_id, p.player_name;
 ```
+
+### Edge Cases & Review Notes
+
+- Use `UNION ALL` (not `UNION`) so multiple titles won by the same player are all counted.
+- Inner join automatically excludes players with zero wins.
