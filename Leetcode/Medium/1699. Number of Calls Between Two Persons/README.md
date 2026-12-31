@@ -35,3 +35,8 @@ GROUP BY
     CASE WHEN from_id < to_id THEN from_id ELSE to_id END,
     CASE WHEN from_id < to_id THEN to_id ELSE from_id END;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
