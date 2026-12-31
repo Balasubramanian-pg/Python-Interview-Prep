@@ -87,3 +87,11 @@ JOIN
 ORDER BY
     ls.loyalty_score DESC, cm.customer_id ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
+- Use `COUNT(DISTINCT ...)` carefully when source tables can contain duplicate rows.
+- Check rounding precision and guard against division by zero on empty groups.
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Confirm tie-breaker sort columns and directions match the specification.
