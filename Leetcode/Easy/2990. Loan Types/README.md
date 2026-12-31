@@ -17,4 +17,6 @@ Table: `Loans`
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using `GROUP BY` aggregation, `HAVING` to filter aggregated groups, `CASE WHEN` conditional logic.
