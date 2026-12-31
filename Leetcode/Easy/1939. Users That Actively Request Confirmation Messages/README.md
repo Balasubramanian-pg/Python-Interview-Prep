@@ -19,3 +19,13 @@ This problem asks us to find users who requested confirmation messages twice wit
 ### Approach
 
 The reference SQL query solves this problem using table joins to combine related entities, `DISTINCT` to eliminate duplicates.
+
+### Reference SQL Solution
+
+```sql
+SELECT DISTINCT c1.user_id
+FROM Confirmations c1
+JOIN Confirmations c2 ON c1.user_id = c2.user_id
+WHERE c1.time_stamp < c2.time_stamp
+  AND TIMESTAMPDIFF(SECOND, c1.time_stamp, c2.time_stamp) <= 24*60*60
+```
