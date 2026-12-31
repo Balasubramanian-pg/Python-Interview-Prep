@@ -56,3 +56,8 @@ JOIN patients p
   ON fn.patient_id = p.patient_id
 ORDER BY recovery_time ASC, p.patient_name ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Ignore `'Negative'` tests that occur **before** the first positive test.
+- Ignore `'Inconclusive'` tests automatically by filtering on exact result strings.
