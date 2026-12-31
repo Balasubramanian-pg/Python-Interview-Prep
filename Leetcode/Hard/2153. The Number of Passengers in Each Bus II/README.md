@@ -24,3 +24,70 @@ Let's build the solution incrementally:
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, outer joins to preserve unmatched rows, `GROUP BY` aggregation, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH PassengerQueue AS (
+    -- Track which passengers are waiting and for which bus
+    SELECT
+        p.passenger_id,
+        p.arrival_time,
+        MIN(b.bus_id) AS first_available_bus,
+        ROW_NUMBER() OVER (ORDER BY p.arrival_time, p.passenger_id) AS queue_position
+    FROM
+        Passengers p
+    JOIN
+        Buses b ON p.arrival_time <= b.arrival_time
+    GROUP BY
+        p.passenger_id, p.arrival_time
+),
+BusPassengers AS (
+    -- For each bus, determine which passengers can board based on capacity
+    SELECT
+        b.bus_id,
+        b.arrival_time,
+        b.capacity,
+        pq.passenger_id,
+        pq.queue_position,
+        ROW_NUMBER() OVER (
+            PARTITION BY b.bus_id
+            ORDER BY pq.arrival_time, pq.passenger_id
+        ) AS boarding_order
+    FROM
+        Buses b
+    JOIN
+        PassengerQueue pq ON b.bus_id = pq.first_available_bus
+    WHERE
+        NOT EXISTS (
+            SELECT 1
+            FROM PassengerQueue pq2
+            JOIN Buses b2 ON pq2.first_available_bus = b2.bus_id
+            WHERE pq2.passenger_id = pq.passenger_id
+            AND b2.arrival_time < b.arrival_time
+        )
+),
+BoardedPassengers AS (
+    -- Only include passengers who can board (within capacity)
+    SELECT
+        bus_id,
+        passenger_id
+    FROM
+        BusPassengers
+    WHERE
+        boarding_order <= capacity
+)
+
+-- Count passengers per bus
+SELECT
+    b.bus_id,
+    COUNT(bp.passenger_id) AS passengers_cnt
+FROM
+    Buses b
+LEFT JOIN
+    BoardedPassengers bp ON b.bus_id = bp.bus_id
+GROUP BY
+    b.bus_id
+ORDER BY
+    b.bus_id;
+```
