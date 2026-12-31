@@ -463,7 +463,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2991. Top Three Wineries](Leetcode/Hard/2991.%20Top%20Three%20Wineries/README.md)
 - [2994. Friday Purchases Ii](Leetcode/Hard/2994.%20Friday%20Purchases%20II/README.md)
 - [2995. Viewers Turned Streamers](Leetcode/Hard/2995.%20Viewers%20Turned%20Streamers/README.md)
-- [3052. Maximize Items](Leetcode/Hard/3052.%20Maximize%20Items.md)
+- [3052. Maximize Items](Leetcode/Hard/3052.%20Maximize%20Items/README.md)
 - [3057. Employees Project Allocation](Leetcode/Hard/3057.%20Employees%20Project%20Allocation.md)
 - [3060. User Activities Within Time Bounds](Leetcode/Hard/3060.%20User%20Activities%20within%20Time%20Bounds.md)
 - [3061. Calculate Trapping Rain Water](Leetcode/Hard/3061.%20Calculate%20Trapping%20Rain%20Water.md)
