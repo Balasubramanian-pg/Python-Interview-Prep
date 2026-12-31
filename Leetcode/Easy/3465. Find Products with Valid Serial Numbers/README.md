@@ -2,3 +2,23 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 3465. Find Products with Valid Serial Numbers
+
+## Valid Serial Number Identification in Product Descriptions
+
+## Overview
+
+> [!NOTE]  
+> This problem requires identifying products containing valid serial numbers in their descriptions using precise pattern matching with regular expressions.
+
+## 1. Problem Description
+
+### 1.1 Table Structure
+
+> [!TIP]  
+> The products table contains product information including descriptions that may contain serial numbers.
+
+## Solution
+
+*Solution coming soon.*
