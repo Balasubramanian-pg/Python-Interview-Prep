@@ -74,7 +74,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2058]` **Total Shipment Weight**](001%20Easy/2058%20total%20shipment%20weight/README.md) — *Easy* (Window Functions & Ranking)
 - [`[2059]` **Player With Longest Streak**](003%20Hard/2059%20player%20with%20longest%20streak.md) — *Hard* (Date & Time Analytics)
 - [`[2060]` **Manager Of The Largest Department**](003%20Hard/2060%20manager%20of%20the%20largest%20department.md) — *Hard* (Data Transformation & Analytics)
-- [`[2072]` **Active Users Per Platform**](001%20Easy/2072%20active%20users%20per%20platform.md) — *Easy* (Aggregations & Grouping)
+- [`[2072]` **Active Users Per Platform**](001%20Easy/2072%20active%20users%20per%20platform/README.md) — *Easy* (Aggregations & Grouping)
 - [`[2075]` **Homework Results**](003%20Hard/2075%20homework%20results.md) — *Hard* (Data Transformation & Analytics)
 - [`[2097]` **Premium Accounts**](002%20Medium/2097%20premium%20accounts.md) — *Medium* (Joins & Relational Data)
 - [`[2099]` **Election Results**](002%20Medium/2099%20election%20results.md) — *Medium* (Joins & Relational Data)
@@ -276,7 +276,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2024]` **Unique Users Per Client Per Month**](001%20Easy/2024%20unique%20users%20per%20client%20per%20month/README.md) — *Easy* (Tech Industry)
 - [`[2050]` **Daily Active Users**](001%20Easy/2050%20daily%20active%20users/README.md) — *Easy* (Tech Industry)
 - [`[2051]` **Monthly Active Users**](002%20Medium/2051%20monthly%20active%20users.md) — *Medium* (Tech Industry)
-- [`[2072]` **Active Users Per Platform**](001%20Easy/2072%20active%20users%20per%20platform.md) — *Easy* (Tech Industry)
+- [`[2072]` **Active Users Per Platform**](001%20Easy/2072%20active%20users%20per%20platform/README.md) — *Easy* (Tech Industry)
 - [`[2102]` **Flags Per Video**](002%20Medium/2102%20flags%20per%20video.md) — *Medium* (Tech Industry)
 - [`[2126]` **Account Registrations**](002%20Medium/2126%20account%20registrations.md) — *Medium* (Tech Industry)
 - [`[9613]` **Find The Date With The Highest Opening Stock Price**](002%20Medium/9613%20find%20the%20date%20with%20the%20highest%20opening%20stock%20price.md) — *Medium* (Tech Industry)
@@ -427,7 +427,7 @@ Essential reading for senior data engineering technical rounds:
 | `2060` | **Manager Of The Largest Department** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2060%20manager%20of%20the%20largest%20department.md) |
 | `2062` | **Questions In Second Quarter** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/2062%20questions%20in%20second%20quarter.md) |
 | `2063` | **Change Of Currency Exchange Rates** | 🔴 `Hard` | Salesforce | Date & Time Analytics | [View Solution](003%20Hard/2063%20change%20of%20currency%20exchange%20rates.md) |
-| `2072` | **Active Users Per Platform** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/2072%20active%20users%20per%20platform.md) |
+| `2072` | **Active Users Per Platform** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/2072%20active%20users%20per%20platform/README.md) |
 | `2075` | **Homework Results** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2075%20homework%20results.md) |
 | `2079` | **City With Most Customers** | 🔴 `Hard` | Lyft | Filtering & Conditional Logic | [View Solution](003%20Hard/2079%20city%20with%20most%20customers.md) |
 | `2097` | **Premium Accounts** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2097%20premium%20accounts.md) |
