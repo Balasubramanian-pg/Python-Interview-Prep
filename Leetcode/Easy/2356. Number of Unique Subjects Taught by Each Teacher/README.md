@@ -30,3 +30,8 @@ SELECT
 FROM Teacher
 GROUP BY teacher_id;
 ```
+
+### Edge Cases & Review Notes
+
+- A teacher can teach the same subject in multiple departments, so `COUNT(DISTINCT subject_id)` is required.
+- Result ordering is not constrained.
