@@ -47,3 +47,7 @@ FROM UserProductSpend ups
 JOIN UserMaxSpend ums ON ups.user_id = ums.user_id AND ups.total_spent = ums.max_spent
 ORDER BY ups.user_id
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
