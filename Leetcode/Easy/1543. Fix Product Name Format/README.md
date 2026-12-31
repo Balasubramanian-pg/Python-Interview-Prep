@@ -21,3 +21,22 @@ Table: `Sales`
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, `GROUP BY` aggregation, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH
+    CleanedSales AS (
+        SELECT
+            LOWER(TRIM(product_name)) AS product_name,
+            DATE_FORMAT(sale_date, '%Y-%m') AS sale_date
+        FROM Sales
+    )
+SELECT
+    product_name,
+    sale_date,
+    COUNT(*) AS total
+FROM CleanedSales
+GROUP BY product_name, sale_date
+ORDER BY product_name, sale_date;
+```
