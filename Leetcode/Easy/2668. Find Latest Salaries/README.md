@@ -21,3 +21,28 @@ Table: `Salary`
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH RankedSalaries AS (
+    SELECT
+        emp_id,
+        firstname,
+        lastname,
+        salary,
+        department_id,
+        ROW_NUMBER() OVER (PARTITION BY emp_id ORDER BY salary DESC) as rn
+    FROM Salary
+)
+-- Select only the row with the highest salary for each employee (where rn = 1)
+SELECT
+    emp_id,
+    firstname,
+    lastname,
+    salary,
+    department_id
+FROM RankedSalaries
+WHERE rn = 1;
+-- This gives us the highest salary record for each employee.
+```
