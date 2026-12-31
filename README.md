@@ -272,7 +272,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [610. Triangle Judgement](Leetcode/Easy/610.%20Triangle%20Judgement/README.md)
 - [613. Shortest Distance In A Line](Leetcode/Easy/613.%20Shortest%20Distance%20in%20a%20Line/README.md)
 - [619. Biggest Single Number](Leetcode/Easy/619.%20Biggest%20Single%20Number/README.md)
-- [620. Not Boring Movies](Leetcode/Easy/620.%20Not%20Boring%20Movies.md)
+- [620. Not Boring Movies](Leetcode/Easy/620.%20Not%20Boring%20Movies/README.md)
 - [627. Swap Salary](Leetcode/Easy/627.%20Swap%20Salary.md)
 
 </details>
