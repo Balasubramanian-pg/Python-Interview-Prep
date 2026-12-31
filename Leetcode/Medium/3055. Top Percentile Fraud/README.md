@@ -20,3 +20,26 @@ Table: `Fraud`
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH RankedFraud AS (
+  SELECT
+    policy_id,
+    state,
+    fraud_score,
+    PERCENT_RANK() OVER (
+      PARTITION BY state
+      ORDER BY fraud_score DESC
+    ) AS fraud_percentile
+  FROM Fraud
+)
+SELECT
+  policy_id,
+  state,
+  fraud_score
+FROM RankedFraud
+WHERE fraud_percentile <= 0.05
+ORDER BY state ASC, fraud_score DESC, policy_id ASC;
+```
