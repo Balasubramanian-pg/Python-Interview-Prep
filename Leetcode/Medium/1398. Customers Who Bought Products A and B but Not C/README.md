@@ -41,3 +41,7 @@ AND c.customer_id NOT IN (
 )
 ORDER BY c.customer_id;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
