@@ -416,7 +416,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [602. Friend Requests Ii. Friend Requests Ii](Leetcode/Medium/602.%20Friend%20Requests%20II.%20Friend%20Requests%20II/README.md)
 - [602. Friend Requests Ii](Leetcode/Medium/602.%20Friend%20Requests%20II/README.md)
 - [608. Tree Node](Leetcode/Medium/608.%20Tree%20Node/README.md)
-- [612. Shortest Distance In A Plane](Leetcode/Medium/612.%20Shortest%20Distance%20in%20a%20Plane.md)
+- [612. Shortest Distance In A Plane](Leetcode/Medium/612.%20Shortest%20Distance%20in%20a%20Plane/README.md)
 - [614. Second Degree Follower](Leetcode/Medium/614.%20Second%20Degree%20Follower.md)
 - [626. Exchange Seats](Leetcode/Medium/626.%20Exchange%20Seats.md)
 
