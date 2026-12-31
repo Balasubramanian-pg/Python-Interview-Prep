@@ -52,3 +52,7 @@ JOIN TeamAvgWorkload t ON e.team = t.team
 WHERE p.workload > t.avg_workload
 ORDER BY p.employee_id, p.project_id;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
