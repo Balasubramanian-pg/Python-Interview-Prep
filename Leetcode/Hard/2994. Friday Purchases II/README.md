@@ -47,3 +47,8 @@ FROM AllFridaysInNov af
 LEFT JOIN FridayPurchasesTotal fpt ON af.friday_date = fpt.purchase_date
 ORDER BY af.week_of_month ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
+- Confirm tie-breaker sort columns and directions match the specification.
