@@ -346,7 +346,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2084. Drop Type 1 Orders For Customers With Type 0 Orders](Leetcode/Medium/2084.%20Drop%20Type%201%20Orders%20for%20Customers%20With%20Type%200%20Orders/README.md)
 - [2112. The Airport With The Most Traffic](Leetcode/Medium/2112.%20The%20Airport%20With%20the%20Most%20Traffic/README.md)
 - [2142. The Number Of Passengers In Each Bus I](Leetcode/Medium/2142.%20The%20Number%20of%20Passengers%20in%20Each%20Bus%20I/README.md)
-- [2159. Order Two Columns Independently](Leetcode/Medium/2159.%20Order%20Two%20Columns%20Independently.md)
+- [2159. Order Two Columns Independently](Leetcode/Medium/2159.%20Order%20Two%20Columns%20Independently/README.md)
 - [2175. The Change In Global Rankings](Leetcode/Medium/2175.%20The%20Change%20in%20Global%20Rankings.md)
 - [2228. Users With Two Purchases Within Seven Days](Leetcode/Medium/2228.%20Users%20With%20Two%20Purchases%20Within%20Seven%20Days.md)
 - [2238. Number Of Times A Driver Was A Passenger](Leetcode/Medium/2238.%20Number%20of%20Times%20a%20Driver%20Was%20a%20Passenger.md)
