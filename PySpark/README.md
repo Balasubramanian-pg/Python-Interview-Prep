@@ -91,7 +91,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9650]` **Top 10 Songs 2010**](002%20Medium/9650%20top%2010%20songs%202010.md) — *Medium* (Date & Time Analytics)
 - [`[9653]` **Macbookpro User Event Count**](001%20Easy/9653%20macbookpro%20user%20event%20count/README.md) — *Easy* (Aggregations & Grouping)
 - [`[9669]` **Count The Number Of Speakers Per Each Language**](001%20Easy/9669%20count%20the%20number%20of%20speakers%20per%20each%20language/README.md) — *Easy* (Joins & Relational Data)
-- [`[9672]` **Count The Unique Origin Airports**](001%20Easy/9672%20count%20the%20unique%20origin%20airports.md) — *Easy* (Data Transformation & Analytics)
+- [`[9672]` **Count The Unique Origin Airports**](001%20Easy/9672%20count%20the%20unique%20origin%20airports/README.md) — *Easy* (Data Transformation & Analytics)
 - [`[9680]` **Most Profitable Companies**](003%20Hard/9680%20most%20profitable%20companies.md) — *Hard* (Data Transformation & Analytics)
 - [`[9712]` **Find The First And Last Times The Maximum Score Was Awarded**](002%20Medium/9712%20find%20the%20first%20and%20last%20times%20the%20maximum%20score%20wa.md) — *Medium* (Aggregations & Grouping)
 - [`[9762]` **Find The Day Of The Week That Most People Check In**](002%20Medium/9762%20find%20the%20day%20of%20the%20week%20that%20most%20people%20check%20in.md) — *Medium* (Aggregations & Grouping)
@@ -319,7 +319,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2062]` **Questions In Second Quarter**](003%20Hard/2062%20questions%20in%20second%20quarter.md) — *Hard* (Meta / Facebook)
 - [`[2075]` **Homework Results**](003%20Hard/2075%20homework%20results.md) — *Hard* (Tech Industry)
 - [`[9642]` **Find The Number Of Unique Properties**](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties.md) — *Hard* (Airbnb)
-- [`[9672]` **Count The Unique Origin Airports**](001%20Easy/9672%20count%20the%20unique%20origin%20airports.md) — *Easy* (Tech Industry)
+- [`[9672]` **Count The Unique Origin Airports**](001%20Easy/9672%20count%20the%20unique%20origin%20airports/README.md) — *Easy* (Tech Industry)
 - [`[9680]` **Most Profitable Companies**](003%20Hard/9680%20most%20profitable%20companies.md) — *Hard* (Tech Industry)
 - [`[9791]` **Views Per Keyword**](003%20Hard/9791%20views%20per%20keyword.md) — *Hard* (Meta / Facebook)
 - [`[9794]` **Words With Two Vowels**](003%20Hard/9794%20words%20with%20two%20vowels.md) — *Hard* (Google)
@@ -453,7 +453,7 @@ Essential reading for senior data engineering technical rounds:
 | `9650` | **Top 10 Songs 2010** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](002%20Medium/9650%20top%2010%20songs%202010.md) |
 | `9653` | **Macbookpro User Event Count** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9653%20macbookpro%20user%20event%20count/README.md) |
 | `9669` | **Count The Number Of Speakers Per Each Language** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9669%20count%20the%20number%20of%20speakers%20per%20each%20language/README.md) |
-| `9672` | **Count The Unique Origin Airports** | 🟢 `Easy` | Tech Industry | Data Transformation & Analytics | [View Solution](001%20Easy/9672%20count%20the%20unique%20origin%20airports.md) |
+| `9672` | **Count The Unique Origin Airports** | 🟢 `Easy` | Tech Industry | Data Transformation & Analytics | [View Solution](001%20Easy/9672%20count%20the%20unique%20origin%20airports/README.md) |
 | `9680` | **Most Profitable Companies** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/9680%20most%20profitable%20companies.md) |
 | `9712` | **Find The First And Last Times The Maximum Score Was Awarded** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9712%20find%20the%20first%20and%20last%20times%20the%20maximum%20score%20wa.md) |
 | `9762` | **Find The Day Of The Week That Most People Check In** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9762%20find%20the%20day%20of%20the%20week%20that%20most%20people%20check%20in.md) |
