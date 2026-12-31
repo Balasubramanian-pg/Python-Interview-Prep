@@ -24,3 +24,16 @@ Date: 2025-07-29
 ### Approach
 
 The reference SQL query solves this problem using table joins to combine related entities, `GROUP BY` aggregation, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+-- MySQL example
+SELECT
+    state,
+    GROUP_CONCAT(CONCAT(state_abbr, ' - ', city) ORDER BY city SEPARATOR '; ') AS cities
+FROM cities
+JOIN states USING (state)
+GROUP BY state
+ORDER BY state;
+```
