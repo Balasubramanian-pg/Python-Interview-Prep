@@ -110,3 +110,8 @@ LEFT JOIN
 ORDER BY
     mos.employee_id ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
+- Confirm tie-breaker sort columns and directions match the specification.
