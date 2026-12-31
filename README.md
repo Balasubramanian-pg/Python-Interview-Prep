@@ -262,7 +262,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [511. Game Play Analysis I](Leetcode/Easy/511.%20Game%20Play%20Analysis%20I/README.md)
 - [512. Game Play Analysis Ii](Leetcode/Easy/512.%20Game%20Play%20Analysis%20II/README.md)
 - [577. Employee Bonus](Leetcode/Easy/577.%20Employee%20Bonus/README.md)
-- [584. Find Customer Referee](Leetcode/Easy/584.%20Find%20Customer%20Referee.md)
+- [584. Find Customer Referee](Leetcode/Easy/584.%20Find%20Customer%20Referee/README.md)
 - [586. Customer Placing The Largest Number Of Orders](Leetcode/Easy/586.%20Customer%20Placing%20the%20Largest%20Number%20of%20Orders.md)
 - [595. Big Countries](Leetcode/Easy/595.%20Big%20Countries.md)
 - [596. Classes With At Least 5 Students](Leetcode/Easy/596.%20Classes%20With%20at%20Least%205%20Students.md)
