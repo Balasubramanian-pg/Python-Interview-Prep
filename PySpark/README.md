@@ -223,7 +223,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9942]` **Largest Olympics**](003%20Hard/9942%20largest%20olympics.md) — *Hard* (Aggregations & Grouping)
 
 ### Yelp (1 Questions)
-- [`[10060]` **Top Cool Votes**](002%20Medium/10060%20top%20cool%20votes.md) — *Medium* (Data Transformation & Analytics)
+- [`[10060]` **Top Cool Votes**](002%20Medium/10060%20top%20cool%20votes/README.md) — *Medium* (Data Transformation & Analytics)
 
 </details>
 
@@ -327,7 +327,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9823]` **Common Letters**](003%20Hard/9823%20common%20letters.md) — *Hard* (Google)
 - [`[9900]` **Median Salary**](003%20Hard/9900%20median%20salary.md) — *Hard* (Tech Industry)
 - [`[9908]` **Customer Orders And Details**](003%20Hard/9908%20customer%20orders%20and%20details.md) — *Hard* (Tech Industry)
-- [`[10060]` **Top Cool Votes**](002%20Medium/10060%20top%20cool%20votes.md) — *Medium* (Yelp)
+- [`[10060]` **Top Cool Votes**](002%20Medium/10060%20top%20cool%20votes/README.md) — *Medium* (Yelp)
 - [`[10068]` **User Email Labels**](002%20Medium/10068%20user%20email%20labels.md) — *Medium* (Google)
 - [`[10073]` **Favorite Host Nationality**](002%20Medium/10073%20favorite%20host%20nationality.md) — *Medium* (Airbnb)
 - [`[10134]` **Spam Posts**](002%20Medium/10134%20spam%20posts.md) — *Medium* (Meta / Facebook)
@@ -487,7 +487,7 @@ Essential reading for senior data engineering technical rounds:
 | `10042` | **Top 3 Wineries In The World** | 🔴 `Hard` | Tech Industry | String & Text Processing | [View Solution](003%20Hard/10042%20top%203%20wineries%20in%20the%20world.md) |
 | `10046` | **Top 5 States With 5 Star Businesses** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10046%20top%205%20states%20with%205%20star%20businesses.md) |
 | `10049` | **Reviews Of Categories** | 🟡 `Medium` | Meta / Facebook | Aggregations & Grouping | [View Solution](002%20Medium/10049%20reviews%20of%20categories/README.md) |
-| `10060` | **Top Cool Votes** | 🟡 `Medium` | Yelp | Data Transformation & Analytics | [View Solution](002%20Medium/10060%20top%20cool%20votes.md) |
+| `10060` | **Top Cool Votes** | 🟡 `Medium` | Yelp | Data Transformation & Analytics | [View Solution](002%20Medium/10060%20top%20cool%20votes/README.md) |
 | `10061` | **Popularity Of Hack** | 🟢 `Easy` | Meta / Facebook | Date & Time Analytics | [View Solution](001%20Easy/10061%20popularity%20of%20hack/README.md) |
 | `10065` | **Find Whether The Number Of Seniors Works At Meta Facebook** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/10065%20find%20whether%20the%20number%20of%20seniors%20works%20at%20meta%20f.md) |
 | `10068` | **User Email Labels** | 🟡 `Medium` | Google | Data Transformation & Analytics | [View Solution](002%20Medium/10068%20user%20email%20labels.md) |
