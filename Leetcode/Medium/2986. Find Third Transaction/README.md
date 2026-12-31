@@ -66,3 +66,8 @@ WITH T AS (
 -- The 'T' CTE now includes the 'st' column, which is 1 (true) if the current transaction's spend
 -- is higher than BOTH the first and second preceding transactions' spend for that user, and 0 (false) otherwise.
 ```
+
+### Edge Cases & Review Notes
+
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Confirm tie-breaker sort columns and directions match the specification.
