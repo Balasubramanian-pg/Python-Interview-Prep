@@ -16,4 +16,6 @@ To solve this problem, I need to calculate the average selling price for each pr
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using outer joins to preserve unmatched rows, `GROUP BY` aggregation.
