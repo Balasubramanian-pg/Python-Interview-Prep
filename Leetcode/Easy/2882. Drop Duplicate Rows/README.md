@@ -2,3 +2,13 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 2882. Drop Duplicate Rows
+
+## Problem
+
+Given a pandas `DataFrame` named `customers` with columns `customer_id`, `name`, and `email`, remove duplicate rows based on the `email` column, keeping only the **first** occurrence.
+
+## Solution
+
+*Solution coming soon.*
