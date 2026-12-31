@@ -2,3 +2,13 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 2887. Fill Missing Data
+
+## Problem
+
+Given a pandas `DataFrame` named `products` with columns `name`, `quantity`, and `price`, replace all missing values in the `quantity` column with `0` and return the `DataFrame`.
+
+## Solution
+
+*Solution coming soon.*
