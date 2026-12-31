@@ -26,3 +26,7 @@ FROM Project
 JOIN Employee ON Project.employee_id = Employee.employee_id
 GROUP BY Project.project_id;
 ```
+
+### Edge Cases & Review Notes
+
+- Check rounding precision and guard against division by zero on empty groups.
