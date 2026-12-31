@@ -33,3 +33,7 @@ JOIN Sessions s2
     AND s1.session_id < s2.session_id
 ORDER BY s1.user_id;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
