@@ -477,7 +477,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [3374. First Letter Capitalization Ii](Leetcode/Hard/3374.%20First%20Letter%20Capitalization%20II/README.md)
 - [3384. Team Dominance By Pass Success](Leetcode/Hard/3384.%20Team%20Dominance%20by%20Pass%20Success/README.md)
 - [3390. Longest Team Pass Streak](Leetcode/Hard/3390.%20Longest%20Team%20Pass%20Streak/README.md)
-- [3401. Find Circular Gift Exchange Chains](Leetcode/Hard/3401.%20Find%20Circular%20Gift%20Exchange%20Chains.md)
+- [3401. Find Circular Gift Exchange Chains](Leetcode/Hard/3401.%20Find%20Circular%20Gift%20Exchange%20Chains/README.md)
 - [3451. Find Invalid Ip Addresses](Leetcode/Hard/3451.%20Find%20Invalid%20IP%20Addresses.md)
 - [3482. Analyze Organization Hierarchy](Leetcode/Hard/3482.%20Analyze%20Organization%20Hierarchy.md)
 - [3554. Find Category Recommendation Pairs](Leetcode/Hard/3554.%20Find%20Category%20Recommendation%20Pairs.md)
