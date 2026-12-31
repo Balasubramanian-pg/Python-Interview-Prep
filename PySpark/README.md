@@ -42,7 +42,7 @@ P:\Pyspark\
 Essential reading for senior data engineering technical rounds:
 
 1. [**01. Spark Architecture & Execution Model**](004%20Pyspark%20Theory%20Concepts/01%20Spark%20Architecture%20and%20Execution%20Model/README.md) - Driver, Executors, Cluster Managers, Py4J Bridge, Jobs, Stages, and Tasks.
-2. [**02. Transformations vs. Actions & Lazy Evaluation**](004%20Pyspark%20Theory%20Concepts/02%20Transformations%20vs%20Actions%20and%20Lazy%20Evaluation.md) - Narrow vs. Wide dependencies, DAG compilation, Lineage graph, fault recovery.
+2. [**02. Transformations vs. Actions & Lazy Evaluation**](004%20Pyspark%20Theory%20Concepts/02%20Transformations%20vs%20Actions%20and%20Lazy%20Evaluation/README.md) - Narrow vs. Wide dependencies, DAG compilation, Lineage graph, fault recovery.
 3. [**03. Catalyst Optimizer & Project Tungsten**](004%20Pyspark%20Theory%20Concepts/03%20Catalyst%20Optimizer%20and%20Tungsten%20Engine.md) - 4-stage optimization, predicate pushdown, projection pruning, off-heap memory, WSCG.
 4. [**04. Shuffling, Partitioning & Memory Management**](004%20Pyspark%20Theory%20Concepts/04%20Shuffling%20Partitioning%20and%20Memory%20Management.md) - Shuffle mechanics, `repartition` vs. `coalesce`, data skew, key salting, Spark unified memory pool.
 5. [**05. Join Strategies: Broadcast vs. Sort-Merge**](004%20Pyspark%20Theory%20Concepts/05%20Join%20Strategies%20Broadcast%20vs%20SortMerge.md) - Broadcast Hash Join (BHJ), Sort-Merge Join (SMJ), Shuffle Hash Join (SHJ), Cartesian joins.
