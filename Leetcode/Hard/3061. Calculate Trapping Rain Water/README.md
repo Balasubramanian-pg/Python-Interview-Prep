@@ -42,3 +42,7 @@ SELECT
     ) AS total_trapped_water
 FROM MaxHeights;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
