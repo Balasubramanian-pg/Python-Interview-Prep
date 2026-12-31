@@ -89,3 +89,7 @@ FROM (
 ) check_results
 WHERE all_increasing = 1
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
