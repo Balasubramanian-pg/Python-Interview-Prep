@@ -26,3 +26,7 @@ FROM (
     HAVING COUNT(*) = 1
 ) AS SingleNumbers;
 ```
+
+### Edge Cases & Review Notes
+
+- Keep row-level filters in `WHERE` and group-level filters in `HAVING`.
