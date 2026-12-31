@@ -43,4 +43,6 @@ The result should be a table ordered by `score` in descending order.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using window functions for ranking or row-to-row comparisons, `ORDER BY` to match required output ordering.
