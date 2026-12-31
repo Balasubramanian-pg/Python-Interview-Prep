@@ -565,7 +565,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 10322 - Finding User Purchases](PySpark/002%20Medium/10322%20finding%20user%20purchases/README.md)
 - [StrataScratch Question ID: 10351 - Activity Rank](PySpark/002%20Medium/10351%20activity%20rank/README.md)
 - [StrataScratch Question ID: 10553 - Finding Purchases](PySpark/002%20Medium/10553%20finding%20purchases/README.md)
-- [StrataScratch Question ID: 2032 - Signups By Billing Cycle](PySpark/002%20Medium/2032%20signups%20by%20billing%20cycle.md)
+- [StrataScratch Question ID: 2032 - Signups By Billing Cycle](PySpark/002%20Medium/2032%20signups%20by%20billing%20cycle/README.md)
 - [StrataScratch Question ID: 2039 - Products Report Summary](PySpark/002%20Medium/2039%20products%20report%20summary.md)
 - [StrataScratch Question ID: 2051 - Monthly Active Users](PySpark/002%20Medium/2051%20monthly%20active%20users.md)
 - [StrataScratch Question ID: 2097 - Premium Accounts](PySpark/002%20Medium/2097%20premium%20accounts.md)

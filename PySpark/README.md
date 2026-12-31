@@ -66,7 +66,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2019]` **Top 2 Users With Most Calls**](003%20Hard/2019%20top%202%20users%20with%20most%20calls.md) — *Hard* (Data Transformation & Analytics)
 - [`[2024]` **Unique Users Per Client Per Month**](001%20Easy/2024%20unique%20users%20per%20client%20per%20month/README.md) — *Easy* (Aggregations & Grouping)
 - [`[2029]` **Most Popular Client For Calls**](003%20Hard/2029%20most%20popular%20client%20for%20calls.md) — *Hard* (Joins & Relational Data)
-- [`[2032]` **Signups By Billing Cycle**](002%20Medium/2032%20signups%20by%20billing%20cycle.md) — *Medium* (Joins & Relational Data)
+- [`[2032]` **Signups By Billing Cycle**](002%20Medium/2032%20signups%20by%20billing%20cycle/README.md) — *Medium* (Joins & Relational Data)
 - [`[2033]` **Find The Most Profitable Location**](003%20Hard/2033%20find%20the%20most%20profitable%20location.md) — *Hard* (Data Transformation & Analytics)
 - [`[2039]` **Products Report Summary**](002%20Medium/2039%20products%20report%20summary.md) — *Medium* (Joins & Relational Data)
 - [`[2050]` **Daily Active Users**](001%20Easy/2050%20daily%20active%20users/README.md) — *Easy* (Aggregations & Grouping)
@@ -238,7 +238,7 @@ Essential reading for senior data engineering technical rounds:
 ### Joins & Relational Data (33 Questions)
 - [`[2003]` **Recent Refinance Submissions**](003%20Hard/2003%20recent%20refinance%20submissions.md) — *Hard* (Tech Industry)
 - [`[2029]` **Most Popular Client For Calls**](003%20Hard/2029%20most%20popular%20client%20for%20calls.md) — *Hard* (Tech Industry)
-- [`[2032]` **Signups By Billing Cycle**](002%20Medium/2032%20signups%20by%20billing%20cycle.md) — *Medium* (Tech Industry)
+- [`[2032]` **Signups By Billing Cycle**](002%20Medium/2032%20signups%20by%20billing%20cycle/README.md) — *Medium* (Tech Industry)
 - [`[2039]` **Products Report Summary**](002%20Medium/2039%20products%20report%20summary.md) — *Medium* (Tech Industry)
 - [`[2097]` **Premium Accounts**](002%20Medium/2097%20premium%20accounts.md) — *Medium* (Tech Industry)
 - [`[2099]` **Election Results**](002%20Medium/2099%20election%20results.md) — *Medium* (Tech Industry)
@@ -409,7 +409,7 @@ Essential reading for senior data engineering technical rounds:
 | `2019` | **Top 2 Users With Most Calls** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2019%20top%202%20users%20with%20most%20calls.md) |
 | `2024` | **Unique Users Per Client Per Month** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/2024%20unique%20users%20per%20client%20per%20month/README.md) |
 | `2029` | **Most Popular Client For Calls** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](003%20Hard/2029%20most%20popular%20client%20for%20calls.md) |
-| `2032` | **Signups By Billing Cycle** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2032%20signups%20by%20billing%20cycle.md) |
+| `2032` | **Signups By Billing Cycle** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2032%20signups%20by%20billing%20cycle/README.md) |
 | `2033` | **Find The Most Profitable Location** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2033%20find%20the%20most%20profitable%20location.md) |
 | `2035` | **Avg Order Cost During Rush Hours** | 🔴 `Hard` | DoorDash | Date & Time Analytics | [View Solution](003%20Hard/2035%20avg%20order%20cost%20during%20rush%20hours.md) |
 | `2036` | **Lowest Revenue Generated Restaurants** | 🔴 `Hard` | DoorDash | Filtering & Conditional Logic | [View Solution](003%20Hard/2036%20lowest%20revenue%20generated%20restaurants.md) |
