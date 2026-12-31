@@ -23,3 +23,8 @@ import pandas as pd
 def dropMissingData(students: pd.DataFrame) -> pd.DataFrame:
     return students.dropna(subset=['name'])
 ```
+
+### Edge Cases & Review Notes
+
+- Rows with missing `age` or other columns are preserved.
+- Handles both `None` and `np.nan`.
