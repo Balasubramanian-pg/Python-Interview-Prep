@@ -31,3 +31,8 @@ LEFT JOIN Cinema c_next ON c1.seat_id = c_next.seat_id - 1
 WHERE c1.free = 1 AND (c_prev.free = 1 OR c_next.free = 1)
 ORDER BY c1.seat_id;
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
+- Confirm tie-breaker sort columns and directions match the specification.
