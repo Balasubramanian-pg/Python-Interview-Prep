@@ -12,4 +12,6 @@ Table: `Sales`
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using table joins to combine related entities.
