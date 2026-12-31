@@ -15,4 +15,6 @@ This problem asks us to find pairs of friends who have at least 3 common friends
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using table joins to combine related entities, `UNION` to combine result sets.
