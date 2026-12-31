@@ -16,3 +16,11 @@ Table: `Employees`
 ### Approach
 
 The reference SQL query solves this problem using outer joins to preserve unmatched rows.
+
+### Reference SQL Solution
+
+```sql
+SELECT EU.unique_id, E.name
+FROM Employees E
+LEFT JOIN EmployeeUNI EU ON E.id = EU.id;
+```
