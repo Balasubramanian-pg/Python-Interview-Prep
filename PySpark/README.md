@@ -101,7 +101,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9870]` **Highest Salary**](002%20Medium/9870%20highest%20salary/README.md) — *Medium* (Aggregations & Grouping)
 - [`[9881]` **Titanic Survivors And Non-survivors**](002%20Medium/9881%20titanic%20survivors%20and%20non%20survivors/README.md) — *Medium* (Joins & Relational Data)
 - [`[9892]` **Second Highest Salary**](002%20Medium/9892%20second%20highest%20salary/README.md) — *Medium* (Window Functions & Ranking)
-- [`[9895]` **Duplicate Emails**](001%20Easy/9895%20duplicate%20emails/README.md) — *Easy* (Aggregations & Grouping)
+- [`[9895]` **Duplicate Emails**](001%20Easy/9895.%20Duplicate%20Emails/README.md) — *Easy* (Aggregations & Grouping)
 - [`[9897]` **Highest Salary In Department**](003%20Hard/9897%20highest%20salary%20in%20department/README.md) — *Hard* (Joins & Relational Data)
 - [`[9900]` **Median Salary**](003%20Hard/9900%20median%20salary/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[9908]` **Customer Orders And Details**](003%20Hard/9908%20customer%20orders%20and%20details/README.md) — *Hard* (Data Transformation & Analytics)
@@ -290,7 +290,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9782]` **Customer Revenue In March**](002%20Medium/9782%20customer%20revenue%20in%20march/README.md) — *Medium* (Tech Industry)
 - [`[9814]` **Counting Instances In Text**](003%20Hard/9814%20counting%20instances%20in%20text/README.md) — *Hard* (Google)
 - [`[9870]` **Highest Salary**](002%20Medium/9870%20highest%20salary/README.md) — *Medium* (Tech Industry)
-- [`[9895]` **Duplicate Emails**](001%20Easy/9895%20duplicate%20emails/README.md) — *Easy* (Tech Industry)
+- [`[9895]` **Duplicate Emails**](001%20Easy/9895.%20Duplicate%20Emails/README.md) — *Easy* (Tech Industry)
 - [`[9905]` **Highest Target Under Manager**](001%20Easy/9905%20highest%20target%20under%20manager/README.md) — *Easy* (Salesforce)
 - [`[9924]` **Email Preference Missing**](001%20Easy/9924%20email%20preference%20missing/README.md) — *Easy* (Tech Industry)
 - [`[9942]` **Largest Olympics**](003%20Hard/9942%20largest%20olympics/README.md) — *Hard* (ESPN)
@@ -470,7 +470,7 @@ Essential reading for senior data engineering technical rounds:
 | `9870` | **Highest Salary** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9870%20highest%20salary/README.md) |
 | `9881` | **Titanic Survivors And Non-survivors** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/9881%20titanic%20survivors%20and%20non%20survivors/README.md) |
 | `9892` | **Second Highest Salary** | 🟡 `Medium` | Tech Industry | Window Functions & Ranking | [View Solution](002%20Medium/9892%20second%20highest%20salary/README.md) |
-| `9895` | **Duplicate Emails** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9895%20duplicate%20emails/README.md) |
+| `9895` | **Duplicate Emails** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9895.%20Duplicate%20Emails/README.md) |
 | `9897` | **Highest Salary In Department** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](003%20Hard/9897%20highest%20salary%20in%20department/README.md) |
 | `9900` | **Median Salary** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/9900%20median%20salary/README.md) |
 | `9905` | **Highest Target Under Manager** | 🟢 `Easy` | Salesforce | Aggregations & Grouping | [View Solution](001%20Easy/9905%20highest%20target%20under%20manager/README.md) |
