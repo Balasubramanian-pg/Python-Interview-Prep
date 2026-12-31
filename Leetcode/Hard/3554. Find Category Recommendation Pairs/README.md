@@ -46,3 +46,8 @@ GROUP BY c1.category, c2.category
 HAVING COUNT(DISTINCT c1.user_id) >= 3
 ORDER BY customer_count DESC, category1 ASC, category2 ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Deduplicating `(user_id, category)` first avoids over-counting when a user buys multiple products in the same category.
+- Use `c1.category < c2.category` for lexicographical pair ordering.
