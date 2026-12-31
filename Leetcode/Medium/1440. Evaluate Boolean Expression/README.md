@@ -40,3 +40,8 @@ JOIN
 JOIN
     Variables v2 ON e.right_operand = v2.name
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
