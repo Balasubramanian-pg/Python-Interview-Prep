@@ -24,3 +24,14 @@ Date: 2025-07-29
 ### Approach
 
 The reference SQL query solves this problem using `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT product_id, product_name, description
+FROM products
+WHERE description LIKE '%SN____-____%'
+  AND LENGTH(SUBSTRING_INDEX(SUBSTRING_INDEX(description, 'SN', -1), '-', 1)) = 5
+  AND LENGTH(SUBSTRING_INDEX(SUBSTRING_INDEX(description, '-', -1), ' ', 1)) = 4
+ORDER BY product_id;
+```
