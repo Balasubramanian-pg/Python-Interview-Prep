@@ -75,7 +75,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2059]` **Player With Longest Streak**](003%20Hard/2059.%20Player%20With%20Longest%20Streak/README.md) — *Hard* (Date & Time Analytics)
 - [`[2060]` **Manager Of The Largest Department**](003%20Hard/2060.%20Manager%20Of%20The%20Largest%20Department/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[2072]` **Active Users Per Platform**](001%20Easy/2072.%20Active%20Users%20Per%20Platform/README.md) — *Easy* (Aggregations & Grouping)
-- [`[2075]` **Homework Results**](003%20Hard/2075%20homework%20results/README.md) — *Hard* (Data Transformation & Analytics)
+- [`[2075]` **Homework Results**](003%20Hard/2075.%20Homework%20Results/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[2097]` **Premium Accounts**](002%20Medium/2097.%20Premium%20Accounts/README.md) — *Medium* (Joins & Relational Data)
 - [`[2099]` **Election Results**](002%20Medium/2099.%20Election%20Results/README.md) — *Medium* (Joins & Relational Data)
 - [`[2102]` **Flags Per Video**](002%20Medium/2102.%20Flags%20Per%20Video/README.md) — *Medium* (Aggregations & Grouping)
@@ -317,7 +317,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2055]` **Average Customers Per City**](003%20Hard/2055.%20Average%20Customers%20Per%20City/README.md) — *Hard* (LinkedIn)
 - [`[2060]` **Manager Of The Largest Department**](003%20Hard/2060.%20Manager%20Of%20The%20Largest%20Department/README.md) — *Hard* (Tech Industry)
 - [`[2062]` **Questions In Second Quarter**](003%20Hard/2062.%20Questions%20In%20Second%20Quarter/README.md) — *Hard* (Meta / Facebook)
-- [`[2075]` **Homework Results**](003%20Hard/2075%20homework%20results/README.md) — *Hard* (Tech Industry)
+- [`[2075]` **Homework Results**](003%20Hard/2075.%20Homework%20Results/README.md) — *Hard* (Tech Industry)
 - [`[9642]` **Find The Number Of Unique Properties**](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties/README.md) — *Hard* (Airbnb)
 - [`[9672]` **Count The Unique Origin Airports**](001%20Easy/9672.%20Count%20The%20Unique%20Origin%20Airports/README.md) — *Easy* (Tech Industry)
 - [`[9680]` **Most Profitable Companies**](003%20Hard/9680%20most%20profitable%20companies/README.md) — *Hard* (Tech Industry)
@@ -428,7 +428,7 @@ Essential reading for senior data engineering technical rounds:
 | `2062` | **Questions In Second Quarter** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/2062.%20Questions%20In%20Second%20Quarter/README.md) |
 | `2063` | **Change Of Currency Exchange Rates** | 🔴 `Hard` | Salesforce | Date & Time Analytics | [View Solution](003%20Hard/2063.%20Change%20Of%20Currency%20Exchange%20Rates/README.md) |
 | `2072` | **Active Users Per Platform** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/2072.%20Active%20Users%20Per%20Platform/README.md) |
-| `2075` | **Homework Results** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2075%20homework%20results/README.md) |
+| `2075` | **Homework Results** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2075.%20Homework%20Results/README.md) |
 | `2079` | **City With Most Customers** | 🔴 `Hard` | Lyft | Filtering & Conditional Logic | [View Solution](003%20Hard/2079%20city%20with%20most%20customers/README.md) |
 | `2097` | **Premium Accounts** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2097.%20Premium%20Accounts/README.md) |
 | `2099` | **Election Results** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2099.%20Election%20Results/README.md) |
