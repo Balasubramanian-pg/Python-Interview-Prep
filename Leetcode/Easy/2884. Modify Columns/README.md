@@ -14,3 +14,13 @@ Given a pandas `DataFrame` named `employees` with columns `name` and `salary`, m
 ### Approach
 
 Multiply the `salary` column in place using vectorized arithmetic (`employees['salary'] *= 2`).
+
+### Python (Pandas) Solution
+
+```python
+import pandas as pd
+
+def modifySalaryColumn(employees: pd.DataFrame) -> pd.DataFrame:
+    employees['salary'] = employees['salary'] * 2
+    return employees
+```
