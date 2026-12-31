@@ -135,7 +135,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [1821. Find Customers With Positive Revenue This Year](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1821.%20Find%20Customers%20With%20Positive%20Revenue%20this%20Year/README.md)
 - [183. Customers Who Never Order](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/183.%20Customers%20Who%20Never%20Order/README.md)
 - [1853. Convert Date Format](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1853.%20Convert%20Date%20Format/README.md)
-- [1873. Calculate Special Bonus](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1873.%20Calculate%20Special%20Bonus.md)
+- [1873. Calculate Special Bonus](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1873.%20Calculate%20Special%20Bonus/README.md)
 - [1890. The Latest Login In 2020](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1890.%20The%20Latest%20Login%20in%202020.md)
 - [1939. Users That Actively Request Confirmation Messages](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1939.%20Users%20That%20Actively%20Request%20Confirmation%20Messages.md)
 - [196. Delete Duplicate Emails](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/196.%20Delete%20Duplicate%20Emails.md)
