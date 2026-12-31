@@ -1,0 +1,16 @@
+# 597. Friend Requests I
+
+Status: Not started
+Difficulty: Easy
+Category: Subquery
+Sub Category:
+  - DISTINCT
+  - IFNULL()
+Question Link: https://leetcode.com/problems/friend-requests-i-overall-acceptance-rate
+**Description**
+
+Table: `FriendRequest`
+
+## Solution
+
+*Solution coming soon.*
