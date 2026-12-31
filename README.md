@@ -606,7 +606,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 10297 - Comments Distribution](PySpark/003%20Hard/10297.%20Comments%20Distribution/README.md)
 - [StrataScratch Question ID: 10301 - Expensive Projects](PySpark/003%20Hard/10301.%20Expensive%20Projects/README.md)
 - [StrataScratch Question ID: 10302 - Distance Per Dollar](PySpark/003%20Hard/10302.%20Distance%20Per%20Dollar/README.md)
-- [StrataScratch Question ID: 10303 - Top Percentile Fraud](PySpark/003%20Hard/10303%20top%20percentile%20fraud/README.md)
+- [StrataScratch Question ID: 10303 - Top Percentile Fraud](PySpark/003%20Hard/10303.%20Top%20Percentile%20Fraud/README.md)
 - [StrataScratch Question ID: 10304 - Risky Projects](PySpark/003%20Hard/10304%20risky%20projects/README.md)
 - [StrataScratch Question ID: 10310 - Class Performance](PySpark/003%20Hard/10310%20class%20performance/README.md)
 - [StrataScratch Question ID: 10319 - Monthly Percentage Difference](PySpark/003%20Hard/10319%20monthly%20percentage%20difference/README.md)
