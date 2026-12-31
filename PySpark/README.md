@@ -134,7 +134,7 @@ Essential reading for senior data engineering technical rounds:
 ### Meta / Facebook (20 Questions)
 - [`[2004]` **Number Of Comments Per User In Past 30 Days**](003%20Hard/2004%20number%20of%20comments%20per%20user%20in%20past%2030%20days.md) — *Hard* (Data Transformation & Analytics)
 - [`[2005]` **Share Of Active Users**](003%20Hard/2005%20share%20of%20active%20users.md) — *Hard* (Aggregations & Grouping)
-- [`[2006]` **Users Activity Per Month Day**](001%20Easy/2006%20users%20activity%20per%20month%20day.md) — *Easy* (Aggregations & Grouping)
+- [`[2006]` **Users Activity Per Month Day**](001%20Easy/2006%20users%20activity%20per%20month%20day/README.md) — *Easy* (Aggregations & Grouping)
 - [`[2007]` **Rank Variance Per Country**](003%20Hard/2007%20rank%20variance%20per%20country.md) — *Hard* (Filtering & Conditional Logic)
 - [`[2062]` **Questions In Second Quarter**](003%20Hard/2062%20questions%20in%20second%20quarter.md) — *Hard* (Data Transformation & Analytics)
 - [`[9781]` **Processed Ticket Rate By Type**](002%20Medium/9781%20processed%20ticket%20rate%20by%20type.md) — *Medium* (Joins & Relational Data)
@@ -272,7 +272,7 @@ Essential reading for senior data engineering technical rounds:
 
 ### Aggregations & Grouping (33 Questions)
 - [`[2005]` **Share Of Active Users**](003%20Hard/2005%20share%20of%20active%20users.md) — *Hard* (Meta / Facebook)
-- [`[2006]` **Users Activity Per Month Day**](001%20Easy/2006%20users%20activity%20per%20month%20day.md) — *Easy* (Meta / Facebook)
+- [`[2006]` **Users Activity Per Month Day**](001%20Easy/2006%20users%20activity%20per%20month%20day/README.md) — *Easy* (Meta / Facebook)
 - [`[2024]` **Unique Users Per Client Per Month**](001%20Easy/2024%20unique%20users%20per%20client%20per%20month.md) — *Easy* (Tech Industry)
 - [`[2050]` **Daily Active Users**](001%20Easy/2050%20daily%20active%20users.md) — *Easy* (Tech Industry)
 - [`[2051]` **Monthly Active Users**](002%20Medium/2051%20monthly%20active%20users.md) — *Medium* (Tech Industry)
@@ -402,7 +402,7 @@ Essential reading for senior data engineering technical rounds:
 | `2003` | **Recent Refinance Submissions** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](003%20Hard/2003%20recent%20refinance%20submissions.md) |
 | `2004` | **Number Of Comments Per User In Past 30 Days** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/2004%20number%20of%20comments%20per%20user%20in%20past%2030%20days.md) |
 | `2005` | **Share Of Active Users** | 🔴 `Hard` | Meta / Facebook | Aggregations & Grouping | [View Solution](003%20Hard/2005%20share%20of%20active%20users.md) |
-| `2006` | **Users Activity Per Month Day** | 🟢 `Easy` | Meta / Facebook | Aggregations & Grouping | [View Solution](001%20Easy/2006%20users%20activity%20per%20month%20day.md) |
+| `2006` | **Users Activity Per Month Day** | 🟢 `Easy` | Meta / Facebook | Aggregations & Grouping | [View Solution](001%20Easy/2006%20users%20activity%20per%20month%20day/README.md) |
 | `2007` | **Rank Variance Per Country** | 🔴 `Hard` | Meta / Facebook | Filtering & Conditional Logic | [View Solution](003%20Hard/2007%20rank%20variance%20per%20country.md) |
 | `2012` | **Viewers Turned Streamers** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2012%20viewers%20turned%20streamers.md) |
 | `2018` | **Inactive Free Users** | 🔴 `Hard` | Tech Industry | Date & Time Analytics | [View Solution](003%20Hard/2018%20inactive%20free%20users.md) |
