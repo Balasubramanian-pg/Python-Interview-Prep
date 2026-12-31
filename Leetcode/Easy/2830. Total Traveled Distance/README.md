@@ -38,3 +38,8 @@ LEFT JOIN Rides r
 GROUP BY u.user_id, u.name
 ORDER BY u.user_id ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Use `LEFT JOIN` + `COALESCE(..., 0)` so users with zero rides appear with `0`.
+- Note the exact column alias with a space: `traveled distance`.
