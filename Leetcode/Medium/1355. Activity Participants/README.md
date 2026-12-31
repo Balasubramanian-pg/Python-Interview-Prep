@@ -19,3 +19,20 @@ The task is to:
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, `GROUP BY` aggregation, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH RankedActivities AS (
+    SELECT
+        activity,
+        COUNT(*) AS participant_count,
+        DENSE_RANK() OVER (ORDER BY COUNT(*)) AS rank_asc,
+        DENSE_RANK() OVER (ORDER BY COUNT(*) DESC) AS rank_desc
+    FROM Friends
+    GROUP BY activity
+)
+SELECT activity
+FROM RankedActivities
+WHERE rank_asc > 1 AND rank_desc > 1;
+```
