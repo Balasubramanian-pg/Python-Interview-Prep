@@ -8,4 +8,6 @@ Given two pandas `DataFrame`s `df1` and `df2` with identical columns (`student_i
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Use `pd.concat([df1, df2], ignore_index=True)` to stack both DataFrames vertically.
