@@ -14,3 +14,12 @@ Given a pandas `DataFrame` named `students` with columns `student_id`, `name`, a
 ### Approach
 
 Use `dropna(subset=['name'])` so only rows missing a `name` are removed.
+
+### Python (Pandas) Solution
+
+```python
+import pandas as pd
+
+def dropMissingData(students: pd.DataFrame) -> pd.DataFrame:
+    return students.dropna(subset=['name'])
+```
