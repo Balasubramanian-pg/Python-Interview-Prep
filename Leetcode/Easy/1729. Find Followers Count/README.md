@@ -31,3 +31,8 @@ FROM Followers
 GROUP BY user_id
 ORDER BY user_id ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- `(user_id, follower_id)` is the primary key, so rows are already unique per pair.
+- Ensure output is sorted by `user_id` ascending.
