@@ -58,3 +58,9 @@ FROM consecutive_check
 GROUP BY account_id, grp
 HAVING COUNT(*) >= 2
 ```
+
+### Edge Cases & Review Notes
+
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Keep row-level filters in `WHERE` and group-level filters in `HAVING`.
+- Confirm tie-breaker sort columns and directions match the specification.
