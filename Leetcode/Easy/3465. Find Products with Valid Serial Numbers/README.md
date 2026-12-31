@@ -35,3 +35,7 @@ WHERE description LIKE '%SN____-____%'
   AND LENGTH(SUBSTRING_INDEX(SUBSTRING_INDEX(description, '-', -1), ' ', 1)) = 4
 ORDER BY product_id;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
