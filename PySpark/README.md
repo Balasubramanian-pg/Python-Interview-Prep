@@ -205,7 +205,7 @@ Essential reading for senior data engineering technical rounds:
 
 ### Uber (2 Questions)
 - [`[2049]` **Total Order Per Status Per Service**](003%20Hard/2049%20total%20order%20per%20status%20per%20service/README.md) — *Hard* (Data Transformation & Analytics)
-- [`[10302]` **Distance Per Dollar**](003%20Hard/10302%20distance%20per%20dollar/README.md) — *Hard* (Date & Time Analytics)
+- [`[10302]` **Distance Per Dollar**](003%20Hard/10302.%20Distance%20Per%20Dollar/README.md) — *Hard* (Date & Time Analytics)
 
 ### LinkedIn (2 Questions)
 - [`[2055]` **Average Customers Per City**](003%20Hard/2055%20average%20customers%20per%20city/README.md) — *Hard* (Data Transformation & Analytics)
@@ -376,7 +376,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10128]` **Abigail Breslin Nominations**](001%20Easy/10128.%20Abigail%20Breslin%20Nominations/README.md) — *Easy* (Tech Industry)
 - [`[10167]` **Total Number Of Housing Units**](001%20Easy/10167.%20Total%20Number%20Of%20Housing%20Units/README.md) — *Easy* (Tech Industry)
 - [`[10283]` **Find The Top-ranked Songs For The Past 30 Years.**](002%20Medium/10283.%20Find%20The%20Top%20Ranked%20Songs%20For%20The%20Past%2030%20Years/README.md) — *Medium* (Tech Industry)
-- [`[10302]` **Distance Per Dollar**](003%20Hard/10302%20distance%20per%20dollar/README.md) — *Hard* (Uber)
+- [`[10302]` **Distance Per Dollar**](003%20Hard/10302.%20Distance%20Per%20Dollar/README.md) — *Hard* (Uber)
 
 ### Filtering & Conditional Logic (5 Questions)
 - [`[2007]` **Rank Variance Per Country**](003%20Hard/2007%20rank%20variance%20per%20country/README.md) — *Hard* (Meta / Facebook)
@@ -519,7 +519,7 @@ Essential reading for senior data engineering technical rounds:
 | `10299` | **Finding Updated Records** | 🟢 `Easy` | Microsoft | Window Functions & Ranking | [View Solution](001%20Easy/10299.%20Finding%20Updated%20Records/README.md) |
 | `10300` | **Premium Vs Freemium** | 🟡 `Medium` | Microsoft | Joins & Relational Data | [View Solution](002%20Medium/10300.%20Premium%20Vs%20Freemium/README.md) |
 | `10301` | **Expensive Projects** | 🔴 `Hard` | Microsoft | Data Transformation & Analytics | [View Solution](003%20Hard/10301.%20Expensive%20Projects/README.md) |
-| `10302` | **Distance Per Dollar** | 🔴 `Hard` | Uber | Date & Time Analytics | [View Solution](003%20Hard/10302%20distance%20per%20dollar/README.md) |
+| `10302` | **Distance Per Dollar** | 🔴 `Hard` | Uber | Date & Time Analytics | [View Solution](003%20Hard/10302.%20Distance%20Per%20Dollar/README.md) |
 | `10303` | **Top Percentile Fraud** | 🔴 `Hard` | Tech Industry | Window Functions & Ranking | [View Solution](003%20Hard/10303%20top%20percentile%20fraud/README.md) |
 | `10304` | **Risky Projects** | 🔴 `Hard` | LinkedIn | Data Transformation & Analytics | [View Solution](003%20Hard/10304%20risky%20projects/README.md) |
 | `10308` | **Salaries Differences** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/10308.%20Salaries%20Differences/README.md) |
