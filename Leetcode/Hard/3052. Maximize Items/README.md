@@ -23,4 +23,6 @@ We'll solve this step-by-step.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, `CASE WHEN` conditional logic, `UNION` to combine result sets, `ORDER BY` to match required output ordering.
