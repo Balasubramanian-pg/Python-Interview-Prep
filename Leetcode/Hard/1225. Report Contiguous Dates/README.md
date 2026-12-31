@@ -18,4 +18,6 @@ Table: `Failed`
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, `UNION` to combine result sets.
