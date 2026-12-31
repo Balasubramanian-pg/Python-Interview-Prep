@@ -30,3 +30,7 @@ FROM Orders;
 -- This performs the division of total items by total orders.
 -- Casting to DECIMAL ensures that we get a decimal result for the average.
 ```
+
+### Edge Cases & Review Notes
+
+- Check rounding precision and guard against division by zero on empty groups.
