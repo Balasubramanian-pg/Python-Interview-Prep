@@ -21,4 +21,6 @@ Date: 2025-07-29
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using `GROUP BY` aggregation, `DISTINCT` to eliminate duplicates.
