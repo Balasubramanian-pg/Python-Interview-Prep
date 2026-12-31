@@ -14,3 +14,12 @@ Given a pandas `DataFrame` named `players`, return its dimensions as a two-eleme
 ### Approach
 
 Read the `(rows, cols)` tuple from `players.shape` and convert it to a Python `list`.
+
+### Python (Pandas) Solution
+
+```python
+import pandas as pd
+
+def getDataframeSize(players: pd.DataFrame) -> list[int]:
+    return list(players.shape)
+```
