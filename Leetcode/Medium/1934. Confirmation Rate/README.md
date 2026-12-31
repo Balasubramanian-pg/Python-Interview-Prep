@@ -19,4 +19,6 @@ Return `user_id` and `confirmation_rate` in any order.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+`LEFT JOIN` `Signups` to `Confirmations` on `user_id` and compute `ROUND(AVG(IF(c.action = 'confirmed', 1, 0)), 2)` grouped by `user_id`.
