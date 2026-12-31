@@ -19,3 +19,10 @@ We need to use SQL date formatting functions to achieve this.
 ### Approach
 
 The reference SQL query filters and projects the required columns directly from the source table(s).
+
+### Reference SQL Solution
+
+```sql
+SELECT DATE_FORMAT(day, '%W, %M %d, %Y') AS day
+FROM Days
+```
