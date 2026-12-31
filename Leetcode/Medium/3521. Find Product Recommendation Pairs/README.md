@@ -19,4 +19,6 @@ Return `product1_id`, `product2_id`, `product1_category`, `product2_category`, a
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Self-join `ProductPurchases` on `user_id` with `p1.product_id < p2.product_id`, join `ProductInfo` twice for categories, filter `HAVING COUNT(DISTINCT p1.user_id) >= 3`, and order as required.
