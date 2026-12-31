@@ -31,3 +31,8 @@ The reference SQL query solves this problem using a CTE (`WITH` clause) to stage
 -- Then convert minutes to hours and compare with needed_hours
 -- Return employee_ids of those who did not meet their needed hours
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
