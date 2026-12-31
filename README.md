@@ -319,7 +319,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1613. Find The Missing Ids](Leetcode/Medium/1613.%20Find%20the%20Missing%20IDs/README.md)
 - [1699. Number Of Calls Between Two Persons](Leetcode/Medium/1699.%20Number%20of%20Calls%20Between%20Two%20Persons/README.md)
 - [1709. Biggest Window Between Visits](Leetcode/Medium/1709.%20Biggest%20Window%20Between%20Visits/README.md)
-- [1715. Count Apples And Oranges](Leetcode/Medium/1715.%20Count%20Apples%20and%20Oranges.md)
+- [1715. Count Apples And Oranges](Leetcode/Medium/1715.%20Count%20Apples%20and%20Oranges/README.md)
 - [1747. Leetflex Banned Accounts](Leetcode/Medium/1747.%20Leetflex%20Banned%20Accounts.md)
 - [176. Second Highest Salary](Leetcode/Medium/176.%20Second%20Highest%20Salary.md)
 - [177. Nth Highest Salary](Leetcode/Medium/177.%20Nth%20Highest%20Salary.md)
