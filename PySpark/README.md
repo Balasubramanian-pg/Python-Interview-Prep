@@ -137,7 +137,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2006]` **Users Activity Per Month Day**](001%20Easy/2006.%20Users%20Activity%20Per%20Month%20Day/README.md) — *Easy* (Aggregations & Grouping)
 - [`[2007]` **Rank Variance Per Country**](003%20Hard/2007%20rank%20variance%20per%20country/README.md) — *Hard* (Filtering & Conditional Logic)
 - [`[2062]` **Questions In Second Quarter**](003%20Hard/2062%20questions%20in%20second%20quarter/README.md) — *Hard* (Data Transformation & Analytics)
-- [`[9781]` **Processed Ticket Rate By Type**](002%20Medium/9781%20processed%20ticket%20rate%20by%20type/README.md) — *Medium* (Joins & Relational Data)
+- [`[9781]` **Processed Ticket Rate By Type**](002%20Medium/9781.%20Processed%20Ticket%20Rate%20By%20Type/README.md) — *Medium* (Joins & Relational Data)
 - [`[9791]` **Views Per Keyword**](003%20Hard/9791%20views%20per%20keyword/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[10046]` **Top 5 States With 5 Star Businesses**](003%20Hard/10046%20top%205%20states%20with%205%20star%20businesses/README.md) — *Hard* (Window Functions & Ranking)
 - [`[10049]` **Reviews Of Categories**](002%20Medium/10049.%20Reviews%20Of%20Categories/README.md) — *Medium* (Aggregations & Grouping)
@@ -247,7 +247,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2150]` **Customers Who Purchased The Same Product**](002%20Medium/2150.%20Customers%20Who%20Purchased%20The%20Same%20Product/README.md) — *Medium* (Tech Industry)
 - [`[2160]` **Oregon's Prior Month's Sales**](001%20Easy/2160.%20Oregon%20S%20Prior%20Month%20S%20Sales/README.md) — *Easy* (Tech Industry)
 - [`[9669]` **Count The Number Of Speakers Per Each Language**](001%20Easy/9669.%20Count%20The%20Number%20Of%20Speakers%20Per%20Each%20Language/README.md) — *Easy* (Tech Industry)
-- [`[9781]` **Processed Ticket Rate By Type**](002%20Medium/9781%20processed%20ticket%20rate%20by%20type/README.md) — *Medium* (Meta / Facebook)
+- [`[9781]` **Processed Ticket Rate By Type**](002%20Medium/9781.%20Processed%20Ticket%20Rate%20By%20Type/README.md) — *Medium* (Meta / Facebook)
 - [`[9845]` **April Admin Employees**](001%20Easy/9845.%20April%20Admin%20Employees/README.md) — *Easy* (Tech Industry)
 - [`[9847]` **Workers By Department Since April**](001%20Easy/9847.%20Workers%20By%20Department%20Since%20April/README.md) — *Easy* (Tech Industry)
 - [`[9881]` **Titanic Survivors And Non-survivors**](002%20Medium/9881%20titanic%20survivors%20and%20non%20survivors/README.md) — *Medium* (Tech Industry)
@@ -457,7 +457,7 @@ Essential reading for senior data engineering technical rounds:
 | `9680` | **Most Profitable Companies** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/9680%20most%20profitable%20companies/README.md) |
 | `9712` | **Find The First And Last Times The Maximum Score Was Awarded** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9712.%20Find%20The%20First%20And%20Last%20Times%20The%20Maximum%20Score%20Wa/README.md) |
 | `9762` | **Find The Day Of The Week That Most People Check In** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9762.%20Find%20The%20Day%20Of%20The%20Week%20That%20Most%20People%20Check%20In/README.md) |
-| `9781` | **Processed Ticket Rate By Type** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/9781%20processed%20ticket%20rate%20by%20type/README.md) |
+| `9781` | **Processed Ticket Rate By Type** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/9781.%20Processed%20Ticket%20Rate%20By%20Type/README.md) |
 | `9782` | **Customer Revenue In March** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9782%20customer%20revenue%20in%20march/README.md) |
 | `9791` | **Views Per Keyword** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/9791%20views%20per%20keyword/README.md) |
 | `9794` | **Words With Two Vowels** | 🔴 `Hard` | Google | Data Transformation & Analytics | [View Solution](003%20Hard/9794%20words%20with%20two%20vowels/README.md) |
