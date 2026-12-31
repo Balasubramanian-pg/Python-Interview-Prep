@@ -196,7 +196,7 @@ Essential reading for senior data engineering technical rounds:
 
 ### Microsoft (3 Questions)
 - [`[10299]` **Finding Updated Records**](001%20Easy/10299%20finding%20updated%20records/README.md) — *Easy* (Window Functions & Ranking)
-- [`[10300]` **Premium Vs Freemium**](002%20Medium/10300%20premium%20vs%20freemium.md) — *Medium* (Joins & Relational Data)
+- [`[10300]` **Premium Vs Freemium**](002%20Medium/10300%20premium%20vs%20freemium/README.md) — *Medium* (Joins & Relational Data)
 - [`[10301]` **Expensive Projects**](003%20Hard/10301%20expensive%20projects.md) — *Hard* (Data Transformation & Analytics)
 
 ### DoorDash (2 Questions)
@@ -265,7 +265,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10183]` **Total Cost Of Orders**](001%20Easy/10183%20total%20cost%20of%20orders/README.md) — *Easy* (Tech Industry)
 - [`[10285]` **Acceptance Rate By Date**](002%20Medium/10285%20acceptance%20rate%20by%20date/README.md) — *Medium* (Meta / Facebook)
 - [`[10297]` **Comments Distribution**](003%20Hard/10297%20comments%20distribution.md) — *Hard* (Meta / Facebook)
-- [`[10300]` **Premium Vs Freemium**](002%20Medium/10300%20premium%20vs%20freemium.md) — *Medium* (Microsoft)
+- [`[10300]` **Premium Vs Freemium**](002%20Medium/10300%20premium%20vs%20freemium/README.md) — *Medium* (Microsoft)
 - [`[10308]` **Salaries Differences**](001%20Easy/10308%20salaries%20differences/README.md) — *Easy* (Tech Industry)
 - [`[10318]` **New Products**](002%20Medium/10318%20new%20products.md) — *Medium* (Tech Industry)
 - [`[10353]` **Workers With The Highest Salaries**](001%20Easy/10353%20workers%20with%20the%20highest%20salaries/README.md) — *Easy* (Tech Industry)
@@ -517,7 +517,7 @@ Essential reading for senior data engineering technical rounds:
 | `10296` | **Meta/facebook Accounts** | 🟡 `Medium` | Meta / Facebook | Aggregations & Grouping | [View Solution](002%20Medium/10296%20meta%20facebook%20accounts/README.md) |
 | `10297` | **Comments Distribution** | 🔴 `Hard` | Meta / Facebook | Joins & Relational Data | [View Solution](003%20Hard/10297%20comments%20distribution.md) |
 | `10299` | **Finding Updated Records** | 🟢 `Easy` | Microsoft | Window Functions & Ranking | [View Solution](001%20Easy/10299%20finding%20updated%20records/README.md) |
-| `10300` | **Premium Vs Freemium** | 🟡 `Medium` | Microsoft | Joins & Relational Data | [View Solution](002%20Medium/10300%20premium%20vs%20freemium.md) |
+| `10300` | **Premium Vs Freemium** | 🟡 `Medium` | Microsoft | Joins & Relational Data | [View Solution](002%20Medium/10300%20premium%20vs%20freemium/README.md) |
 | `10301` | **Expensive Projects** | 🔴 `Hard` | Microsoft | Data Transformation & Analytics | [View Solution](003%20Hard/10301%20expensive%20projects.md) |
 | `10302` | **Distance Per Dollar** | 🔴 `Hard` | Uber | Date & Time Analytics | [View Solution](003%20Hard/10302%20distance%20per%20dollar.md) |
 | `10303` | **Top Percentile Fraud** | 🔴 `Hard` | Tech Industry | Window Functions & Ranking | [View Solution](003%20Hard/10303%20top%20percentile%20fraud.md) |
