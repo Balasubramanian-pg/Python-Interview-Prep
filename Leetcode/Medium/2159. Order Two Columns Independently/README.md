@@ -45,3 +45,8 @@ FROM
 JOIN
     SecondColOrdered ON FirstColOrdered.row_num = SecondColOrdered.row_num;
 ```
+
+### Edge Cases & Review Notes
+
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Confirm tie-breaker sort columns and directions match the specification.
