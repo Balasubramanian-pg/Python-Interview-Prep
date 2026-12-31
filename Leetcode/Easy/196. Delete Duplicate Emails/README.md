@@ -14,3 +14,11 @@ To solve this problem, I need to delete all duplicate email records from the Per
 ### Approach
 
 The reference SQL query filters and projects the required columns directly from the source table(s).
+
+### Reference SQL Solution
+
+```sql
+DELETE p1
+FROM Person p1, Person p2
+WHERE p1.email = p2.email AND p1.id > p2.id;
+```
