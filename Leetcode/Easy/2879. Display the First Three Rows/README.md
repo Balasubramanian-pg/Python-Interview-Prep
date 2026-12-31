@@ -2,3 +2,13 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 2879. Display the First Three Rows
+
+## Problem
+
+Given a pandas `DataFrame` named `employees`, return a `DataFrame` containing only the first **3 rows**.
+
+## Solution
+
+*Solution coming soon.*
