@@ -16,4 +16,6 @@ We need to count distinct users who meet both conditions.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using `DISTINCT` to eliminate duplicates.
