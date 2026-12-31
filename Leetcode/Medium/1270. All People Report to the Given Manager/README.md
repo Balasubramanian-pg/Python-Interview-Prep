@@ -15,4 +15,6 @@ We need to find all employees who directly or indirectly report to the company h
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using table joins to combine related entities, `UNION` to combine result sets.
