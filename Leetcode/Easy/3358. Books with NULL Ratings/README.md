@@ -40,3 +40,7 @@ WHERE NOT EXISTS (
 )
 ORDER BY book_id;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
