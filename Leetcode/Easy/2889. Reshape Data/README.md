@@ -11,3 +11,12 @@ Given a pandas `DataFrame` named `weather` with columns `city`, `month`, and `te
 ### Approach
 
 Call `weather.pivot(index='month', columns='city', values='temperature')` to reshape long data to wide format.
+
+### Python (Pandas) Solution
+
+```python
+import pandas as pd
+
+def pivotTable(weather: pd.DataFrame) -> pd.DataFrame:
+    return weather.pivot(index='month', columns='city', values='temperature')
+```
