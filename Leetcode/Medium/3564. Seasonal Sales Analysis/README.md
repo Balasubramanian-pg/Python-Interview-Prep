@@ -173,3 +173,8 @@ FROM RankedSales
 WHERE rn = 1 -- 6. Select only the top-ranked category for each season
 ORDER BY season ASC; -- 7. Order the final result by season
 ```
+
+### Edge Cases & Review Notes
+
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Confirm tie-breaker sort columns and directions match the specification.
