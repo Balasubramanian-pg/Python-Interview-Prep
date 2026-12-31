@@ -90,7 +90,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9615]` **Solo Apartment Search**](001%20Easy/9615%20solo%20apartment%20search/README.md) — *Easy* (Aggregations & Grouping)
 - [`[9650]` **Top 10 Songs 2010**](002%20Medium/9650%20top%2010%20songs%202010.md) — *Medium* (Date & Time Analytics)
 - [`[9653]` **Macbookpro User Event Count**](001%20Easy/9653%20macbookpro%20user%20event%20count/README.md) — *Easy* (Aggregations & Grouping)
-- [`[9669]` **Count The Number Of Speakers Per Each Language**](001%20Easy/9669%20count%20the%20number%20of%20speakers%20per%20each%20language.md) — *Easy* (Joins & Relational Data)
+- [`[9669]` **Count The Number Of Speakers Per Each Language**](001%20Easy/9669%20count%20the%20number%20of%20speakers%20per%20each%20language/README.md) — *Easy* (Joins & Relational Data)
 - [`[9672]` **Count The Unique Origin Airports**](001%20Easy/9672%20count%20the%20unique%20origin%20airports.md) — *Easy* (Data Transformation & Analytics)
 - [`[9680]` **Most Profitable Companies**](003%20Hard/9680%20most%20profitable%20companies.md) — *Hard* (Data Transformation & Analytics)
 - [`[9712]` **Find The First And Last Times The Maximum Score Was Awarded**](002%20Medium/9712%20find%20the%20first%20and%20last%20times%20the%20maximum%20score%20wa.md) — *Medium* (Aggregations & Grouping)
@@ -246,7 +246,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2125]` **Process A Refund**](002%20Medium/2125%20process%20a%20refund.md) — *Medium* (Tech Industry)
 - [`[2150]` **Customers Who Purchased The Same Product**](002%20Medium/2150%20customers%20who%20purchased%20the%20same%20product.md) — *Medium* (Tech Industry)
 - [`[2160]` **Oregon's Prior Month's Sales**](001%20Easy/2160%20oregon%20s%20prior%20month%20s%20sales/README.md) — *Easy* (Tech Industry)
-- [`[9669]` **Count The Number Of Speakers Per Each Language**](001%20Easy/9669%20count%20the%20number%20of%20speakers%20per%20each%20language.md) — *Easy* (Tech Industry)
+- [`[9669]` **Count The Number Of Speakers Per Each Language**](001%20Easy/9669%20count%20the%20number%20of%20speakers%20per%20each%20language/README.md) — *Easy* (Tech Industry)
 - [`[9781]` **Processed Ticket Rate By Type**](002%20Medium/9781%20processed%20ticket%20rate%20by%20type.md) — *Medium* (Meta / Facebook)
 - [`[9845]` **April Admin Employees**](001%20Easy/9845%20april%20admin%20employees.md) — *Easy* (Tech Industry)
 - [`[9847]` **Workers By Department Since April**](001%20Easy/9847%20workers%20by%20department%20since%20april.md) — *Easy* (Tech Industry)
@@ -452,7 +452,7 @@ Essential reading for senior data engineering technical rounds:
 | `9642` | **Find The Number Of Unique Properties** | 🔴 `Hard` | Airbnb | Data Transformation & Analytics | [View Solution](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties.md) |
 | `9650` | **Top 10 Songs 2010** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](002%20Medium/9650%20top%2010%20songs%202010.md) |
 | `9653` | **Macbookpro User Event Count** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9653%20macbookpro%20user%20event%20count/README.md) |
-| `9669` | **Count The Number Of Speakers Per Each Language** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9669%20count%20the%20number%20of%20speakers%20per%20each%20language.md) |
+| `9669` | **Count The Number Of Speakers Per Each Language** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9669%20count%20the%20number%20of%20speakers%20per%20each%20language/README.md) |
 | `9672` | **Count The Unique Origin Airports** | 🟢 `Easy` | Tech Industry | Data Transformation & Analytics | [View Solution](001%20Easy/9672%20count%20the%20unique%20origin%20airports.md) |
 | `9680` | **Most Profitable Companies** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/9680%20most%20profitable%20companies.md) |
 | `9712` | **Find The First And Last Times The Maximum Score Was Awarded** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9712%20find%20the%20first%20and%20last%20times%20the%20maximum%20score%20wa.md) |
