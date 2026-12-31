@@ -40,3 +40,7 @@ FROM CleanedSales
 GROUP BY product_name, sale_date
 ORDER BY product_name, sale_date;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
