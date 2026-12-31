@@ -149,7 +149,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10285]` **Acceptance Rate By Date**](002%20Medium/10285.%20Acceptance%20Rate%20By%20Date/README.md) — *Medium* (Joins & Relational Data)
 - [`[10295]` **Most Active Users On Messenger**](003%20Hard/10295.%20Most%20Active%20Users%20On%20Messenger/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[10296]` **Meta/facebook Accounts**](002%20Medium/10296.%20Meta%20Facebook%20Accounts/README.md) — *Medium* (Aggregations & Grouping)
-- [`[10297]` **Comments Distribution**](003%20Hard/10297%20comments%20distribution/README.md) — *Hard* (Joins & Relational Data)
+- [`[10297]` **Comments Distribution**](003%20Hard/10297.%20Comments%20Distribution/README.md) — *Hard* (Joins & Relational Data)
 - [`[10352]` **Users By Average Session Time**](003%20Hard/10352%20users%20by%20average%20session%20time/README.md) — *Hard* (Window Functions & Ranking)
 - [`[10548]` **Top Actor Ratings By Genre**](003%20Hard/10548%20top%20actor%20ratings%20by%20genre/README.md) — *Hard* (Window Functions & Ranking)
 
@@ -264,7 +264,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10172]` **Best Selling Item**](003%20Hard/10172.%20Best%20Selling%20Item/README.md) — *Hard* (Tech Industry)
 - [`[10183]` **Total Cost Of Orders**](001%20Easy/10183.%20Total%20Cost%20Of%20Orders/README.md) — *Easy* (Tech Industry)
 - [`[10285]` **Acceptance Rate By Date**](002%20Medium/10285.%20Acceptance%20Rate%20By%20Date/README.md) — *Medium* (Meta / Facebook)
-- [`[10297]` **Comments Distribution**](003%20Hard/10297%20comments%20distribution/README.md) — *Hard* (Meta / Facebook)
+- [`[10297]` **Comments Distribution**](003%20Hard/10297.%20Comments%20Distribution/README.md) — *Hard* (Meta / Facebook)
 - [`[10300]` **Premium Vs Freemium**](002%20Medium/10300.%20Premium%20Vs%20Freemium/README.md) — *Medium* (Microsoft)
 - [`[10308]` **Salaries Differences**](001%20Easy/10308.%20Salaries%20Differences/README.md) — *Easy* (Tech Industry)
 - [`[10318]` **New Products**](002%20Medium/10318.%20New%20Products/README.md) — *Medium* (Tech Industry)
@@ -515,7 +515,7 @@ Essential reading for senior data engineering technical rounds:
 | `10285` | **Acceptance Rate By Date** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/10285.%20Acceptance%20Rate%20By%20Date/README.md) |
 | `10295` | **Most Active Users On Messenger** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/10295.%20Most%20Active%20Users%20On%20Messenger/README.md) |
 | `10296` | **Meta/facebook Accounts** | 🟡 `Medium` | Meta / Facebook | Aggregations & Grouping | [View Solution](002%20Medium/10296.%20Meta%20Facebook%20Accounts/README.md) |
-| `10297` | **Comments Distribution** | 🔴 `Hard` | Meta / Facebook | Joins & Relational Data | [View Solution](003%20Hard/10297%20comments%20distribution/README.md) |
+| `10297` | **Comments Distribution** | 🔴 `Hard` | Meta / Facebook | Joins & Relational Data | [View Solution](003%20Hard/10297.%20Comments%20Distribution/README.md) |
 | `10299` | **Finding Updated Records** | 🟢 `Easy` | Microsoft | Window Functions & Ranking | [View Solution](001%20Easy/10299.%20Finding%20Updated%20Records/README.md) |
 | `10300` | **Premium Vs Freemium** | 🟡 `Medium` | Microsoft | Joins & Relational Data | [View Solution](002%20Medium/10300.%20Premium%20Vs%20Freemium/README.md) |
 | `10301` | **Expensive Projects** | 🔴 `Hard` | Microsoft | Data Transformation & Analytics | [View Solution](003%20Hard/10301%20expensive%20projects/README.md) |
