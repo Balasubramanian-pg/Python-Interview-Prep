@@ -36,3 +36,8 @@ FROM Ordered
 WHERE prev_date IS NOT NULL
   AND DATEDIFF(created_at, prev_date) <= 7;
 ```
+
+### Edge Cases & Review Notes
+
+- Because duplicate rows are allowed, two identical purchases on the same day have `DATEDIFF = 0 <= 7` and count as active.
+- Use `DISTINCT user_id` so each active user appears once.
