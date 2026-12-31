@@ -312,7 +312,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [1783. Grand Slam Titles](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1783.%20Grand%20Slam%20Titles/README.md)
 - [180. Consecutive Numbers](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/180.%20Consecutive%20Numbers/README.md)
 - [1811. Find Interview Candidates](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1811.%20Find%20Interview%20Candidates/README.md)
-- [1831. Maximum Transaction Each Day](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1831.%20Maximum%20Transaction%20Each%20Day.md)
+- [1831. Maximum Transaction Each Day](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1831.%20Maximum%20Transaction%20Each%20Day/README.md)
 - [184. Department Highest Salary](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/184.%20Department%20Highest%20Salary.md)
 - [1841. League Statistics](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1841.%20League%20Statistics.md)
 - [1843. Suspicious Bank Accounts](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1843.%20Suspicious%20Bank%20Accounts.md)
