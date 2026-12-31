@@ -98,3 +98,7 @@ JOIN (
     HAVING COUNT(*) >= 5
 ) managers ON e.id = managers.managerId;
 ```
+
+### Edge Cases & Review Notes
+
+- Keep row-level filters in `WHERE` and group-level filters in `HAVING`.
