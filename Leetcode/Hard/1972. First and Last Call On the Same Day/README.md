@@ -18,3 +18,26 @@ This problem asks us to:
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, `UNION` to combine result sets, `DISTINCT` to eliminate duplicates, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH NormalizedCalls AS (
+    SELECT caller_id AS user_id, recipient_id AS contact_id, call_time
+    FROM Calls
+    UNION ALL
+    SELECT recipient_id AS user_id, caller_id AS contact_id, call_time
+    FROM Calls
+),
+DailyCalls AS (
+    SELECT
+        user_id,
+        DATE(call_time) AS call_date,
+        FIRST_VALUE(contact_id) OVER(PARTITION BY user_id, DATE(call_time) ORDER BY call_time) AS first_contact,
+        FIRST_VALUE(contact_id) OVER(PARTITION BY user_id, DATE(call_time) ORDER BY call_time DESC) AS last_contact
+    FROM NormalizedCalls
+)
+SELECT DISTINCT user_id
+FROM DailyCalls
+WHERE first_contact = last_contact
+```
