@@ -359,7 +359,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2372. Calculate The Influence Of Each Salesperson](Leetcode/Medium/2372.%20Calculate%20the%20Influence%20of%20Each%20Salesperson/README.md)
 - [2388. Change Null Values In A Table To The Previous Value](Leetcode/Medium/2388.%20Change%20Null%20Values%20in%20a%20Table%20to%20the%20Previous%20Value/README.md)
 - [2394. Employees With Deductions](Leetcode/Medium/2394.%20Employees%20With%20Deductions/README.md)
-- [2686. Immediate Food Delivery Iii](Leetcode/Medium/2686.%20Immediate%20Food%20Delivery%20III.md)
+- [2686. Immediate Food Delivery Iii](Leetcode/Medium/2686.%20Immediate%20Food%20Delivery%20III/README.md)
 - [2688. Find Active Users](Leetcode/Medium/2688.%20Find%20Active%20Users.md)
 - [2738. Count Occurrences In Text](Leetcode/Medium/2738.%20Count%20Occurrences%20in%20Text.md)
 - [2783. Flight Occupancy And Waitlist Analysis](Leetcode/Medium/2783.%20Flight%20Occupancy%20and%20Waitlist%20Analysis.md)
