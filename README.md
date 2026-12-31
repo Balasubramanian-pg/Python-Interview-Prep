@@ -290,7 +290,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1132. Reported Posts Ii](Leetcode/Medium/1132.%20Reported%20Posts%20II/README.md)
 - [1149. Article Views Ii](Leetcode/Medium/1149.%20Article%20Views%20II/README.md)
 - [1158. Market Analysis I](Leetcode/Medium/1158.%20Market%20Analysis%20I/README.md)
-- [1164. Product Price At A Given Date](Leetcode/Medium/1164.%20Product%20Price%20at%20a%20Given%20Date.md)
+- [1164. Product Price At A Given Date](Leetcode/Medium/1164.%20Product%20Price%20at%20a%20Given%20Date/README.md)
 - [1174. Immediate Food Delivery Ii](Leetcode/Medium/1174.%20Immediate%20Food%20Delivery%20II.md)
 - [1193. Monthly Transactions I](Leetcode/Medium/1193.%20Monthly%20Transactions%20I.md)
 - [1204. Last Person To Fit In The Bus](Leetcode/Medium/1204.%20Last%20Person%20to%20Fit%20in%20the%20Bus.md)
