@@ -361,7 +361,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [3054. Binary Tree Nodes](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3054.%20Binary%20Tree%20Nodes/README.md)
 - [3055. Top Percentile Fraud](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3055.%20Top%20Percentile%20Fraud/README.md)
 - [3056. Snaps Analysis](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3056.%20Snaps%20Analysis/README.md)
-- [3058. Friends With No Mutual Friends](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3058.%20Friends%20With%20No%20Mutual%20Friends.md)
+- [3058. Friends With No Mutual Friends](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3058.%20Friends%20With%20No%20Mutual%20Friends/README.md)
 - [3087. Find Trending Hashtags](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3087.%20Find%20Trending%20Hashtags.md)
 - [3089. Find Bursty Behavior](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3089.%20Find%20Bursty%20Behavior.md)
 - [3118. Friday Purchase Iii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3118.%20Friday%20Purchase%20III.md)
