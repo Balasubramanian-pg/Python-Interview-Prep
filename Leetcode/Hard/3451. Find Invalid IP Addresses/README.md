@@ -20,4 +20,6 @@ Return `ip` and `invalid_count`, ordered by `invalid_count DESC`, `ip DESC`.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Validate each `ip` using a strict IPv4 pattern (4 dot-separated octets, no leading zeros, each octet `0–255`), filter to invalid IPs, count, and order descending.
