@@ -14,3 +14,15 @@ To solve this problem, I need to identify numbers that appear exactly once in th
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `HAVING` to filter aggregated groups.
+
+### Reference SQL Solution
+
+```sql
+SELECT MAX(num) AS num
+FROM (
+    SELECT num
+    FROM MyNumbers
+    GROUP BY num
+    HAVING COUNT(*) = 1
+) AS SingleNumbers;
+```
