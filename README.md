@@ -499,7 +499,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [The Catalyst Optimizer & Project Tungsten in Spark 3.x](PySpark/004%20Pyspark%20Theory%20Concepts/03.%20Catalyst%20Optimizer%20And%20Tungsten%20Engine/README.md)
 - [Shuffling, Partitioning, and Memory Management](PySpark/004%20Pyspark%20Theory%20Concepts/04.%20Shuffling%20Partitioning%20And%20Memory%20Management/README.md)
 - [Join Strategies in PySpark: Broadcast Hash Join vs. Sort-Merge Join](PySpark/004%20Pyspark%20Theory%20Concepts/05.%20Join%20Strategies%20Broadcast%20Vs%20SortMerge/README.md)
-- [Window Functions and Complex Aggregations in PySpark](PySpark/004%20Pyspark%20Theory%20Concepts/06%20Window%20Functions%20and%20Complex%20Aggregations/README.md)
+- [Window Functions and Complex Aggregations in PySpark](PySpark/004%20Pyspark%20Theory%20Concepts/06.%20Window%20Functions%20And%20Complex%20Aggregations/README.md)
 
 <details>
 <summary><strong>StrataScratch PySpark — Easy (32 guides)</strong></summary>
