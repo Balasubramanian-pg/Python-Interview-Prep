@@ -13,3 +13,17 @@ We need to retrieve the first name, last name, city, and state for each person i
 ### Approach
 
 The reference SQL query solves this problem using outer joins to preserve unmatched rows.
+
+### Reference SQL Solution
+
+```sql
+SELECT 
+    p.firstName,
+    p.lastName,
+    a.city,
+    a.state
+FROM 
+    Person p
+LEFT JOIN 
+    Address a ON p.personId = a.personId;
+```
