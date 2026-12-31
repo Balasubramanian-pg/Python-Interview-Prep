@@ -415,7 +415,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [StrataScratch Question ID: 10164 - Total Adwords Earnings](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/10164%20total%20adwords%20earnings/README.md)
 - [StrataScratch Question ID: 10167 - Total Number Of Housing Units](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/10167%20total%20number%20of%20housing%20units/README.md)
 - [StrataScratch Question ID: 10170 - Gende With Most Doctor Appointments](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/10170%20gende%20with%20most%20doctor%20appointments/README.md)
-- [StrataScratch Question ID: 10176 - Bikes Last Used](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/10176%20bikes%20last%20used.md)
+- [StrataScratch Question ID: 10176 - Bikes Last Used](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/10176%20bikes%20last%20used/README.md)
 - [StrataScratch Question ID: 10183 - Total Cost Of Orders](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/10183%20total%20cost%20of%20orders.md)
 - [StrataScratch Question ID: 10299 - Finding Updated Records](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/10299%20finding%20updated%20records.md)
 - [StrataScratch Question ID: 10308 - Salaries Differences](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/10308%20salaries%20differences.md)
