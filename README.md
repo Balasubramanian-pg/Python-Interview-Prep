@@ -259,7 +259,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [3436. Find Valid Emails](Leetcode/Easy/3436.%20Find%20Valid%20Emails/README.md)
 - [3465. Find Products With Valid Serial Numbers](Leetcode/Easy/3465.%20Find%20Products%20with%20Valid%20Serial%20Numbers/README.md)
 - [3570. Find Books With No Available Copies](Leetcode/Easy/3570.%20Find%20Books%20with%20No%20Available%20Copies/README.md)
-- [511. Game Play Analysis I](Leetcode/Easy/511.%20Game%20Play%20Analysis%20I.md)
+- [511. Game Play Analysis I](Leetcode/Easy/511.%20Game%20Play%20Analysis%20I/README.md)
 - [512. Game Play Analysis Ii](Leetcode/Easy/512.%20Game%20Play%20Analysis%20II.md)
 - [577. Employee Bonus](Leetcode/Easy/577.%20Employee%20Bonus.md)
 - [584. Find Customer Referee](Leetcode/Easy/584.%20Find%20Customer%20Referee.md)
