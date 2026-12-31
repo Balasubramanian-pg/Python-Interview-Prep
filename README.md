@@ -642,7 +642,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 2136 - Customer Tracking](PySpark/003%20Hard/2136%20customer%20tracking/README.md)
 - [StrataScratch Question ID: 9624 - Accommodates-to-bed Ratio](PySpark/003%20Hard/9624%20accommodates%20to%20bed%20ratio/README.md)
 - [StrataScratch Question ID: 9628 - Reviews Bins On Reviews Number](PySpark/003%20Hard/9628%20reviews%20bins%20on%20reviews%20number/README.md)
-- [StrataScratch Question ID: 9633 - City With Most Amenities](PySpark/003%20Hard/9633%20city%20with%20most%20amenities.md)
+- [StrataScratch Question ID: 9633 - City With Most Amenities](PySpark/003%20Hard/9633%20city%20with%20most%20amenities/README.md)
 - [StrataScratch Question ID: 9636 - Cheapest Neighborhoods With Real Beds And Internet](PySpark/003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet.md)
 - [StrataScratch Question ID: 9642 - Find The Number Of Unique Properties](PySpark/003%20Hard/9642%20find%20the%20number%20of%20unique%20properties.md)
 - [StrataScratch Question ID: 9680 - Most Profitable Companies](PySpark/003%20Hard/9680%20most%20profitable%20companies.md)
