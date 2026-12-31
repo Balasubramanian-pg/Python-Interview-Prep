@@ -20,3 +20,16 @@ Table: `TVProgram`
 ### Approach
 
 The reference SQL query solves this problem using table joins to combine related entities, `DISTINCT` to eliminate duplicates.
+
+### Reference SQL Solution
+
+```sql
+SELECT DISTINCT c.title
+FROM TVProgram t
+JOIN Content c ON t.content_id = c.content_id
+WHERE
+    YEAR(t.program_date) = 2020
+    AND MONTH(t.program_date) = 6
+    AND c.Kids_content = 'Y'
+    AND c.content_type = 'Movies';
+```
