@@ -208,7 +208,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10302]` **Distance Per Dollar**](003%20Hard/10302%20distance%20per%20dollar/README.md) — *Hard* (Date & Time Analytics)
 
 ### LinkedIn (2 Questions)
-- [`[2055]` **Average Customers Per City**](003%20Hard/2055%20average%20customers%20per%20city.md) — *Hard* (Data Transformation & Analytics)
+- [`[2055]` **Average Customers Per City**](003%20Hard/2055%20average%20customers%20per%20city/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[10304]` **Risky Projects**](003%20Hard/10304%20risky%20projects/README.md) — *Hard* (Data Transformation & Analytics)
 
 ### Netflix (2 Questions)
@@ -314,7 +314,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2033]` **Find The Most Profitable Location**](003%20Hard/2033%20find%20the%20most%20profitable%20location/README.md) — *Hard* (Tech Industry)
 - [`[2049]` **Total Order Per Status Per Service**](003%20Hard/2049%20total%20order%20per%20status%20per%20service/README.md) — *Hard* (Uber)
 - [`[2052]` **User Growth Rate**](003%20Hard/2052%20user%20growth%20rate/README.md) — *Hard* (Salesforce)
-- [`[2055]` **Average Customers Per City**](003%20Hard/2055%20average%20customers%20per%20city.md) — *Hard* (LinkedIn)
+- [`[2055]` **Average Customers Per City**](003%20Hard/2055%20average%20customers%20per%20city/README.md) — *Hard* (LinkedIn)
 - [`[2060]` **Manager Of The Largest Department**](003%20Hard/2060%20manager%20of%20the%20largest%20department.md) — *Hard* (Tech Industry)
 - [`[2062]` **Questions In Second Quarter**](003%20Hard/2062%20questions%20in%20second%20quarter.md) — *Hard* (Meta / Facebook)
 - [`[2075]` **Homework Results**](003%20Hard/2075%20homework%20results.md) — *Hard* (Tech Industry)
@@ -420,7 +420,7 @@ Essential reading for senior data engineering technical rounds:
 | `2052` | **User Growth Rate** | 🔴 `Hard` | Salesforce | Data Transformation & Analytics | [View Solution](003%20Hard/2052%20user%20growth%20rate/README.md) |
 | `2053` | **Retention Rate** | 🔴 `Hard` | Salesforce | Window Functions & Ranking | [View Solution](003%20Hard/2053%20retention%20rate/README.md) |
 | `2054` | **Consecutive Days** | 🔴 `Hard` | Salesforce | Window Functions & Ranking | [View Solution](003%20Hard/2054%20consecutive%20days/README.md) |
-| `2055` | **Average Customers Per City** | 🔴 `Hard` | LinkedIn | Data Transformation & Analytics | [View Solution](003%20Hard/2055%20average%20customers%20per%20city.md) |
+| `2055` | **Average Customers Per City** | 🔴 `Hard` | LinkedIn | Data Transformation & Analytics | [View Solution](003%20Hard/2055%20average%20customers%20per%20city/README.md) |
 | `2057` | **Weight For First Shipment** | 🔴 `Hard` | Amazon | Date & Time Analytics | [View Solution](003%20Hard/2057%20weight%20for%20first%20shipment.md) |
 | `2058` | **Total Shipment Weight** | 🟢 `Easy` | Tech Industry | Window Functions & Ranking | [View Solution](001%20Easy/2058%20total%20shipment%20weight/README.md) |
 | `2059` | **Player With Longest Streak** | 🔴 `Hard` | Tech Industry | Date & Time Analytics | [View Solution](003%20Hard/2059%20player%20with%20longest%20streak.md) |

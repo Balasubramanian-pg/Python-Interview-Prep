@@ -631,7 +631,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 2052 - User Growth Rate](PySpark/003%20Hard/2052%20user%20growth%20rate/README.md)
 - [StrataScratch Question ID: 2053 - Retention Rate](PySpark/003%20Hard/2053%20retention%20rate/README.md)
 - [StrataScratch Question ID: 2054 - Consecutive Days](PySpark/003%20Hard/2054%20consecutive%20days/README.md)
-- [StrataScratch Question ID: 2055 - Average Customers Per City](PySpark/003%20Hard/2055%20average%20customers%20per%20city.md)
+- [StrataScratch Question ID: 2055 - Average Customers Per City](PySpark/003%20Hard/2055%20average%20customers%20per%20city/README.md)
 - [StrataScratch Question ID: 2057 - Weight For First Shipment](PySpark/003%20Hard/2057%20weight%20for%20first%20shipment.md)
 - [StrataScratch Question ID: 2059 - Player With Longest Streak](PySpark/003%20Hard/2059%20player%20with%20longest%20streak.md)
 - [StrataScratch Question ID: 2060 - Manager Of The Largest Department](PySpark/003%20Hard/2060%20manager%20of%20the%20largest%20department.md)
