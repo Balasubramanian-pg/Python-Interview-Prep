@@ -78,3 +78,7 @@ FROM
 ORDER BY
     sample_id ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
