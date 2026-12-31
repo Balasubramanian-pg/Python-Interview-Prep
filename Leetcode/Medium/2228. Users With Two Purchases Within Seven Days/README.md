@@ -19,3 +19,15 @@ This problem asks us to find users who have made any two purchases that are at m
 ### Approach
 
 The reference SQL query solves this problem using table joins to combine related entities, `DISTINCT` to eliminate duplicates, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT DISTINCT p1.user_id
+FROM Purchases p1
+JOIN Purchases p2
+ON p1.user_id = p2.user_id
+AND p1.purchase_id < p2.purchase_id
+WHERE ABS(DATEDIFF(p1.purchase_date, p2.purchase_date)) BETWEEN 0 AND 7
+ORDER BY p1.user_id
+```
