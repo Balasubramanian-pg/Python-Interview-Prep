@@ -363,7 +363,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2688. Find Active Users](Leetcode/Medium/2688.%20Find%20Active%20Users/README.md)
 - [2738. Count Occurrences In Text](Leetcode/Medium/2738.%20Count%20Occurrences%20in%20Text/README.md)
 - [2783. Flight Occupancy And Waitlist Analysis](Leetcode/Medium/2783.%20Flight%20Occupancy%20and%20Waitlist%20Analysis/README.md)
-- [2820. Election Results](Leetcode/Medium/2820.%20Election%20Results.md)
+- [2820. Election Results](Leetcode/Medium/2820.%20Election%20Results/README.md)
 - [2854. Rolling Average Steps](Leetcode/Medium/2854.%20Rolling%20Average%20Steps.md)
 - [2922. Market Analysis Iii](Leetcode/Medium/2922.%20Market%20Analysis%20III.md)
 - [2978. Symmetric Coordinates](Leetcode/Medium/2978.%20Symmetric%20Coordinates.md)
