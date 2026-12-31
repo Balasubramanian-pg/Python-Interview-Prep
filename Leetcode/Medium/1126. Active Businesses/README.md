@@ -23,4 +23,6 @@ HAVING COUNT(1) > 1;
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, `GROUP BY` aggregation, `HAVING` to filter aggregated groups, `CASE WHEN` conditional logic.
