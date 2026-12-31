@@ -36,3 +36,7 @@ WITH FridayPurchases AS (
 )
 -- This CTE includes all Friday purchases and calculates which week of November each Friday falls into.
 ```
+
+### Edge Cases & Review Notes
+
+- Check rounding precision and guard against division by zero on empty groups.
