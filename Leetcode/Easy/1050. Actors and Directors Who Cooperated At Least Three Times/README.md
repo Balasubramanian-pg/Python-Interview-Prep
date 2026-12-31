@@ -14,3 +14,12 @@ To solve this problem, I need to identify all unique pairs of actors and directo
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `HAVING` to filter aggregated groups.
+
+### Reference SQL Solution
+
+```sql
+SELECT actor_id, director_id
+FROM ActorDirector
+GROUP BY actor_id, director_id
+HAVING COUNT(*) >= 3;
+```
