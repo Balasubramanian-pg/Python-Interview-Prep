@@ -19,3 +19,32 @@ We need to:
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, `GROUP BY` aggregation.
+
+### Reference SQL Solution
+
+```sql
+-- Step 1: Define date constraints
+WITH date_parameters AS (
+    SELECT
+        '2019-06-30' AS today,
+        DATE_SUB('2019-06-30', INTERVAL 90 DAY) AS earliest_date
+),
+
+-- Step 2: Find each user's first login date
+first_logins AS (
+    SELECT
+        user_id,
+        MIN(activity_date) AS login_date
+    FROM Traffic
+    WHERE activity = 'login'
+    GROUP BY user_id
+)
+
+-- Step 3: Count users per date within the 90-day window
+SELECT
+    login_date,
+    COUNT(*) AS user_count
+FROM first_logins, date_parameters
+WHERE login_date BETWEEN earliest_date AND today
+GROUP BY login_date;
+```
