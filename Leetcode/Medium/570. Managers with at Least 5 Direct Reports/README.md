@@ -75,3 +75,26 @@ Think of this like a school:
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, table joins to combine related entities, `GROUP BY` aggregation, `HAVING` to filter aggregated groups.
+
+### Reference SQL Solution
+
+```sql
+-- Step 1: Find manager IDs with 5+ direct reports
+SELECT managerId
+FROM Employee
+WHERE managerId IS NOT NULL  -- Ignore employees without managers
+GROUP BY managerId           -- Group counts by manager
+HAVING COUNT(*) >= 5         -- Only keep managers with 5+ counts
+
+-- Step 2: Join with Employee table to get names
+SELECT e.name
+FROM Employee e
+JOIN (
+    -- This is our Step 1 query embedded here
+    SELECT managerId
+    FROM Employee
+    WHERE managerId IS NOT NULL
+    GROUP BY managerId
+    HAVING COUNT(*) >= 5
+) managers ON e.id = managers.managerId;
+```
