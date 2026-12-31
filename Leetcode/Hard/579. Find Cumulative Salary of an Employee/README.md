@@ -23,3 +23,23 @@ Table: `Employee`
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    id,
+    month,
+    SUM(salary) OVER (
+        PARTITION BY id
+        ORDER BY month
+        RANGE BETWEEN 2 PRECEDING AND CURRENT ROW
+    ) AS Salary
+FROM Employee
+WHERE (id, month) NOT IN (
+    SELECT id, MAX(month)
+    FROM Employee
+    GROUP BY id
+)
+ORDER BY id, month DESC;
+```
