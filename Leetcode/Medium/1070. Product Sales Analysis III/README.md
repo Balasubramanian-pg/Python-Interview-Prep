@@ -80,4 +80,6 @@ The output table contains the `product_id`, the `first_year` of sale, and the `q
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, table joins to combine related entities, `GROUP BY` aggregation.
