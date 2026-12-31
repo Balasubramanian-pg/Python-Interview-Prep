@@ -36,3 +36,7 @@ HAVING
     SUM(CASE WHEN loan_type = 'Mortgage' THEN 1 ELSE 0 END) > 0;
 -- This filters the user groups. Only users who have recorded both a 'Refinance' AND a 'Mortgage' loan are kept.
 ```
+
+### Edge Cases & Review Notes
+
+- Keep row-level filters in `WHERE` and group-level filters in `HAVING`.
