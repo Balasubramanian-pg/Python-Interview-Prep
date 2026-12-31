@@ -20,3 +20,48 @@ Table: `Votes`
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, table joins to combine related entities, `GROUP BY` aggregation, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH ValidVotes AS (
+    SELECT
+        voter,
+        candidate
+    FROM Votes
+    WHERE candidate IS NOT NULL
+),
+VoterVoteCounts AS (
+    SELECT
+        voter,
+        COUNT(candidate) AS num_candidates_voted_for
+    FROM ValidVotes
+    GROUP BY voter
+),
+FractionalVotes AS (
+    SELECT
+        vv.candidate,
+        CAST(1.0 AS DECIMAL(10, 5)) / vvc.num_candidates_voted_for AS fractional_vote
+    FROM ValidVotes vv
+    JOIN VoterVoteCounts vvc ON vv.voter = vvc.voter
+),
+CandidateTotalVotes AS (
+    SELECT
+        candidate,
+        SUM(fractional_vote) AS total_candidate_votes
+    FROM FractionalVotes
+    GROUP BY candidate
+),
+RankedCandidates AS (
+    SELECT
+        candidate,
+        total_candidate_votes,
+        DENSE_RANK() OVER (ORDER BY total_candidate_votes DESC) as vote_rank
+    FROM CandidateTotalVotes
+)
+SELECT
+    candidate
+FROM RankedCandidates
+WHERE vote_rank = 1
+ORDER BY candidate ASC;
+```
