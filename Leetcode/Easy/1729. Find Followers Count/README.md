@@ -20,3 +20,14 @@ Return `user_id` and `followers_count`, ordered by `user_id ASC`.
 ### Approach
 
 Group `Followers` by `user_id`, count followers with `COUNT(follower_id)`, and order by `user_id ASC`.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    user_id,
+    COUNT(follower_id) AS followers_count
+FROM Followers
+GROUP BY user_id
+ORDER BY user_id ASC;
+```
