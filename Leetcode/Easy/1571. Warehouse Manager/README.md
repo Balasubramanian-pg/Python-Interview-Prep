@@ -20,3 +20,17 @@ Table: `Warehouse`
 ### Approach
 
 The reference SQL query solves this problem using table joins to combine related entities, `GROUP BY` aggregation.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    w.name AS warehouse_name,
+    SUM(w.units * p.Width * p.Length * p.Height) AS volume
+FROM
+    Warehouse w
+JOIN
+    Products p ON w.product_id = p.product_id
+GROUP BY
+    w.name;
+```
