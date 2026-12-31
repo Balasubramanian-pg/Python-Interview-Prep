@@ -217,7 +217,7 @@ Essential reading for senior data engineering technical rounds:
 
 ### City of Los Angeles (2 Questions)
 - [`[10090]` **Find The Percentage Of Shipable Orders**](002%20Medium/10090%20find%20the%20percentage%20of%20shipable%20orders/README.md) — *Medium* (Window Functions & Ranking)
-- [`[10142]` **No Order Customers**](002%20Medium/10142%20no%20order%20customers.md) — *Medium* (Joins & Relational Data)
+- [`[10142]` **No Order Customers**](002%20Medium/10142%20no%20order%20customers/README.md) — *Medium* (Joins & Relational Data)
 
 ### ESPN (1 Questions)
 - [`[9942]` **Largest Olympics**](003%20Hard/9942%20largest%20olympics.md) — *Hard* (Aggregations & Grouping)
@@ -259,7 +259,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10077]` **Income By Title And Gender**](002%20Medium/10077%20income%20by%20title%20and%20gender/README.md) — *Medium* (Salesforce)
 - [`[10078]` **Matching Similar Hosts And Guests**](002%20Medium/10078%20matching%20similar%20hosts%20and%20guests/README.md) — *Medium* (Airbnb)
 - [`[10087]` **Find All Posts Which Were Reacted To With A Heart**](002%20Medium/10087%20find%20all%20posts%20which%20were%20reacted%20to%20with%20a%20heart/README.md) — *Medium* (Meta / Facebook)
-- [`[10142]` **No Order Customers**](002%20Medium/10142%20no%20order%20customers.md) — *Medium* (City of Los Angeles)
+- [`[10142]` **No Order Customers**](002%20Medium/10142%20no%20order%20customers/README.md) — *Medium* (City of Los Angeles)
 - [`[10171]` **Find The Genre Of The Person With The Most Number Of Oscar Winnings**](003%20Hard/10171%20find%20the%20genre%20of%20the%20person%20with%20the%20most%20number%20.md) — *Hard* (Netflix)
 - [`[10172]` **Best Selling Item**](003%20Hard/10172%20best%20selling%20item.md) — *Hard* (Tech Industry)
 - [`[10183]` **Total Cost Of Orders**](001%20Easy/10183%20total%20cost%20of%20orders/README.md) — *Easy* (Tech Industry)
@@ -498,7 +498,7 @@ Essential reading for senior data engineering technical rounds:
 | `10090` | **Find The Percentage Of Shipable Orders** | 🟡 `Medium` | City of Los Angeles | Window Functions & Ranking | [View Solution](002%20Medium/10090%20find%20the%20percentage%20of%20shipable%20orders/README.md) |
 | `10128` | **Abigail Breslin Nominations** | 🟢 `Easy` | Tech Industry | Date & Time Analytics | [View Solution](001%20Easy/10128%20abigail%20breslin%20nominations/README.md) |
 | `10134` | **Spam Posts** | 🟡 `Medium` | Meta / Facebook | Data Transformation & Analytics | [View Solution](002%20Medium/10134%20spam%20posts/README.md) |
-| `10142` | **No Order Customers** | 🟡 `Medium` | City of Los Angeles | Joins & Relational Data | [View Solution](002%20Medium/10142%20no%20order%20customers.md) |
+| `10142` | **No Order Customers** | 🟡 `Medium` | City of Los Angeles | Joins & Relational Data | [View Solution](002%20Medium/10142%20no%20order%20customers/README.md) |
 | `10148` | **Find The Top 5 Cities With The Most 5 Star Businesses** | 🔴 `Hard` | Tech Industry | Window Functions & Ranking | [View Solution](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines.md) |
 | `10159` | **Ranking Most Active Guests** | 🟡 `Medium` | Airbnb | Window Functions & Ranking | [View Solution](002%20Medium/10159%20ranking%20most%20active%20guests.md) |
 | `10161` | **Ranking Hosts By Beds** | 🟡 `Medium` | Tech Industry | Window Functions & Ranking | [View Solution](002%20Medium/10161%20ranking%20hosts%20by%20beds.md) |
