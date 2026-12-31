@@ -32,3 +32,8 @@ JOIN (
 ) r ON c.interview_id = r.interview_id
 WHERE c.years_of_exp >= 2 AND r.total_score > 15
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
