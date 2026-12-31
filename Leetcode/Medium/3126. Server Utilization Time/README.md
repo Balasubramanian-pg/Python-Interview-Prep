@@ -53,3 +53,7 @@ SELECT
 FROM 
     total_uptime;
 ```
+
+### Edge Cases & Review Notes
+
+- Check rounding precision and guard against division by zero on empty groups.
