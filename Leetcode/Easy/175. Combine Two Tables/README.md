@@ -2,3 +2,12 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 175. Combine Two Tables
+
+## Problem Understanding
+We need to retrieve the first name, last name, city, and state for each person in the Person table. If a person doesn't have an address in the Address table, we should return null for city and state.
+
+## Solution
+
+*Solution coming soon.*
