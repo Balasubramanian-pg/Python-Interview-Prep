@@ -20,3 +20,26 @@ Return `emp_id` and `dept`, ordered by `emp_id ASC`.
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH RankedSalaries AS (
+    SELECT
+        emp_id,
+        dept,
+        salary,
+        DENSE_RANK() OVER (PARTITION BY dept ORDER BY salary DESC) as salary_rank
+    FROM
+        employees
+)
+SELECT
+    emp_id,
+    dept
+FROM
+    RankedSalaries
+WHERE
+    salary_rank = 2
+ORDER BY
+    emp_id ASC;
+```
