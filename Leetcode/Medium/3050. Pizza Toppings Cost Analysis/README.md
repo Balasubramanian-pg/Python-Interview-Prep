@@ -14,4 +14,6 @@ Table: `Toppings`
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Perform a 3-way self-join on `Toppings` enforcing alphabetical order `t1.topping_name < t2.topping_name < t3.topping_name`, sum costs rounded to 2 decimals, and sort appropriately.
