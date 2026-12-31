@@ -14,3 +14,13 @@ Given a pandas `DataFrame` named `employees` with columns `name` and `salary`, a
 ### Approach
 
 Assign a vectorized column `employees['bonus'] = employees['salary'] * 2` and return the DataFrame.
+
+### Python (Pandas) Solution
+
+```python
+import pandas as pd
+
+def createBonusColumn(employees: pd.DataFrame) -> pd.DataFrame:
+    employees['bonus'] = employees['salary'] * 2
+    return employees
+```
