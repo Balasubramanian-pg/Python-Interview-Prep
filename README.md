@@ -444,7 +444,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1917. Leetcodify Friends Recommendations](Leetcode/Hard/1917.%20Leetcodify%20Friends%20Recommendations/README.md)
 - [1919. Leetcodify Similar Friends](Leetcode/Hard/1919.%20Leetcodify%20Similar%20Friends/README.md)
 - [1972. First And Last Call On The Same Day](Leetcode/Hard/1972.%20First%20and%20Last%20Call%20On%20the%20Same%20Day/README.md)
-- [2004. The Number Of Seniors And Juniors To Join The Company](Leetcode/Hard/2004.%20The%20Number%20of%20Seniors%20and%20Juniors%20to%20Join%20the%20Company.md)
+- [2004. The Number Of Seniors And Juniors To Join The Company](Leetcode/Hard/2004.%20The%20Number%20of%20Seniors%20and%20Juniors%20to%20Join%20the%20Company/README.md)
 - [2010. The Number Of Seniors And Juniors To Join The Company Ii](Leetcode/Hard/2010.%20The%20Number%20of%20Seniors%20and%20Juniors%20to%20Join%20the%20Company%20II.md)
 - [2118. Build The Equation](Leetcode/Hard/2118.%20Build%20the%20Equation.md)
 - [2153. The Number Of Passengers In Each Bus Ii](Leetcode/Hard/2153.%20The%20Number%20of%20Passengers%20in%20Each%20Bus%20II.md)
