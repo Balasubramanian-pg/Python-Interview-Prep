@@ -20,3 +20,14 @@ Return `artist` and `occurrences`, ordered by `occurrences DESC`, `artist ASC`.
 ### Approach
 
 Group `Spotify` by `artist`, count rows as `occurrences`, and sort by `occurrences DESC, artist ASC`.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    artist,
+    COUNT(*) AS occurrences
+FROM Spotify
+GROUP BY artist
+ORDER BY occurrences DESC, artist ASC;
+```
