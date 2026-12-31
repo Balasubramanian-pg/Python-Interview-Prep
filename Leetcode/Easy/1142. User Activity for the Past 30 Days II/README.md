@@ -33,4 +33,6 @@ To solve this problem, we need to:
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, `GROUP BY` aggregation, `DISTINCT` to eliminate duplicates.
