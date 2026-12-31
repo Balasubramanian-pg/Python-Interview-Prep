@@ -28,3 +28,8 @@ JOIN Point2D p2 ON p1.x != p2.x OR p1.y != p2.y
 ORDER BY shortest
 LIMIT 1;
 ```
+
+### Edge Cases & Review Notes
+
+- Check rounding precision and guard against division by zero on empty groups.
+- Confirm tie-breaker sort columns and directions match the specification.
