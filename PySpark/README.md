@@ -57,7 +57,7 @@ Essential reading for senior data engineering technical rounds:
 
 
 ### Tech Industry (73 Questions)
-- [`[2000]` **Variable Vs Fixed Rates**](003%20Hard/2000%20variable%20vs%20fixed%20rates.md) — *Hard* (Data Transformation & Analytics)
+- [`[2000]` **Variable Vs Fixed Rates**](003%20Hard/2000%20variable%20vs%20fixed%20rates/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[2001]` **Share Of Loan Balance**](001%20Easy/2001%20share%20of%20loan%20balance/README.md) — *Easy* (Window Functions & Ranking)
 - [`[2002]` **Submission Types**](003%20Hard/2002%20submission%20types.md) — *Hard* (Data Transformation & Analytics)
 - [`[2003]` **Recent Refinance Submissions**](003%20Hard/2003%20recent%20refinance%20submissions.md) — *Hard* (Joins & Relational Data)
@@ -306,7 +306,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10296]` **Meta/facebook Accounts**](002%20Medium/10296%20meta%20facebook%20accounts/README.md) — *Medium* (Meta / Facebook)
 
 ### Data Transformation & Analytics (31 Questions)
-- [`[2000]` **Variable Vs Fixed Rates**](003%20Hard/2000%20variable%20vs%20fixed%20rates.md) — *Hard* (Tech Industry)
+- [`[2000]` **Variable Vs Fixed Rates**](003%20Hard/2000%20variable%20vs%20fixed%20rates/README.md) — *Hard* (Tech Industry)
 - [`[2002]` **Submission Types**](003%20Hard/2002%20submission%20types.md) — *Hard* (Tech Industry)
 - [`[2004]` **Number Of Comments Per User In Past 30 Days**](003%20Hard/2004%20number%20of%20comments%20per%20user%20in%20past%2030%20days.md) — *Hard* (Meta / Facebook)
 - [`[2012]` **Viewers Turned Streamers**](003%20Hard/2012%20viewers%20turned%20streamers.md) — *Hard* (Tech Industry)
@@ -396,7 +396,7 @@ Essential reading for senior data engineering technical rounds:
 
 | ID | Title | Difficulty | Company | Category | Solution Link |
 | :---: | :--- | :---: | :--- | :--- | :---: |
-| `2000` | **Variable Vs Fixed Rates** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2000%20variable%20vs%20fixed%20rates.md) |
+| `2000` | **Variable Vs Fixed Rates** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2000%20variable%20vs%20fixed%20rates/README.md) |
 | `2001` | **Share Of Loan Balance** | 🟢 `Easy` | Tech Industry | Window Functions & Ranking | [View Solution](001%20Easy/2001%20share%20of%20loan%20balance/README.md) |
 | `2002` | **Submission Types** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2002%20submission%20types.md) |
 | `2003` | **Recent Refinance Submissions** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](003%20Hard/2003%20recent%20refinance%20submissions.md) |

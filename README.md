@@ -614,7 +614,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 10352 - Users By Average Session Time](PySpark/003%20Hard/10352%20users%20by%20average%20session%20time/README.md)
 - [StrataScratch Question ID: 10354 - Most Profitable Companies](PySpark/003%20Hard/10354%20most%20profitable%20companies/README.md)
 - [StrataScratch Question ID: 10548 - Top Actor Ratings By Genre](PySpark/003%20Hard/10548%20top%20actor%20ratings%20by%20genre/README.md)
-- [StrataScratch Question ID: 2000 - Variable Vs Fixed Rates](PySpark/003%20Hard/2000%20variable%20vs%20fixed%20rates.md)
+- [StrataScratch Question ID: 2000 - Variable Vs Fixed Rates](PySpark/003%20Hard/2000%20variable%20vs%20fixed%20rates/README.md)
 - [StrataScratch Question ID: 2002 - Submission Types](PySpark/003%20Hard/2002%20submission%20types.md)
 - [StrataScratch Question ID: 2003 - Recent Refinance Submissions](PySpark/003%20Hard/2003%20recent%20refinance%20submissions.md)
 - [StrataScratch Question ID: 2004 - Number Of Comments Per User In Past 30 Days](PySpark/003%20Hard/2004%20number%20of%20comments%20per%20user%20in%20past%2030%20days.md)
