@@ -2,3 +2,20 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 2339. All the Matches of the League
+
+Status: Not started
+Difficulty: Easy
+Pattern Group: Sports Analytics
+Category: Self Join
+Sub Category:
+  - Cross Join
+Question Link: https://leetcode.com/problems/all-the-matches-of-the-league
+**Description**
+
+Table: `Teams`
+
+## Solution
+
+*Solution coming soon.*
