@@ -28,3 +28,8 @@ SELECT
     CONCAT(name, '(', LEFT(profession, 1), ')') AS name
 FROM Person;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
