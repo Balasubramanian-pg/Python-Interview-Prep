@@ -32,3 +32,7 @@ FROM Orders
 WHERE invoice > 20
 GROUP BY month;
 ```
+
+### Edge Cases & Review Notes
+
+- Use `COUNT(DISTINCT ...)` carefully when source tables can contain duplicate rows.
