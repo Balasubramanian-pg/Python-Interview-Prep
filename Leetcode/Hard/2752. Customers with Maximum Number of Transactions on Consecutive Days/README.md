@@ -69,3 +69,7 @@ FROM ConsecutiveLengths cl
 JOIN MaxConsecutiveLength mcl ON cl.sequence_length = mcl.max_length
 ORDER BY cl.customer_id ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
