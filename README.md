@@ -203,7 +203,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1809. Ad Free Sessions](Leetcode/Easy/1809.%20Ad-Free%20Sessions/README.md)
 - [181. Employees Earning More Than Their Managers](Leetcode/Easy/181.%20Employees%20Earning%20More%20Than%20Their%20Managers/README.md)
 - [182. Duplicate Emails](Leetcode/Easy/182.%20Duplicate%20Emails/README.md)
-- [1821. Find Customers With Positive Revenue This Year](Leetcode/Easy/1821.%20Find%20Customers%20With%20Positive%20Revenue%20this%20Year.md)
+- [1821. Find Customers With Positive Revenue This Year](Leetcode/Easy/1821.%20Find%20Customers%20With%20Positive%20Revenue%20this%20Year/README.md)
 - [183. Customers Who Never Order](Leetcode/Easy/183.%20Customers%20Who%20Never%20Order.md)
 - [1853. Convert Date Format](Leetcode/Easy/1853.%20Convert%20Date%20Format.md)
 - [1873. Calculate Special Bonus](Leetcode/Easy/1873.%20Calculate%20Special%20Bonus.md)
