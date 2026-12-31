@@ -39,3 +39,7 @@ SELECT
 FROM Transactions
 ORDER BY account_id, day;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
