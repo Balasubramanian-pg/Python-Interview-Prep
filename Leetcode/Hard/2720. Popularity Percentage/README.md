@@ -39,3 +39,9 @@ FROM AllUsers au -- Start with the list of all possible users
 LEFT JOIN FriendCounts fc ON au.user1 = fc.user_id -- Join with friend counts (LEFT JOIN ensures users with 0 friends are included)
 ORDER BY au.user1 ASC; -- Order the final result by user ID ascending
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
+- Check rounding precision and guard against division by zero on empty groups.
+- Confirm tie-breaker sort columns and directions match the specification.
