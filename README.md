@@ -418,7 +418,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [608. Tree Node](Leetcode/Medium/608.%20Tree%20Node/README.md)
 - [612. Shortest Distance In A Plane](Leetcode/Medium/612.%20Shortest%20Distance%20in%20a%20Plane/README.md)
 - [614. Second Degree Follower](Leetcode/Medium/614.%20Second%20Degree%20Follower/README.md)
-- [626. Exchange Seats](Leetcode/Medium/626.%20Exchange%20Seats.md)
+- [626. Exchange Seats](Leetcode/Medium/626.%20Exchange%20Seats/README.md)
 
 </details>
 
