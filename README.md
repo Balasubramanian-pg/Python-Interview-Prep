@@ -353,7 +353,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2292. Products With Three Or More Orders In Two Consecutive Years](Leetcode/Medium/2292.%20Products%20With%20Three%20or%20More%20Orders%20in%20Two%20Consecutive%20Years/README.md)
 - [2298. Tasks Count In The Weekend](Leetcode/Medium/2298.%20Tasks%20Count%20in%20the%20Weekend/README.md)
 - [2308. Arrange Table By Gender](Leetcode/Medium/2308.%20Arrange%20Table%20by%20Gender/README.md)
-- [2314. The First Day Of The Maximum Recorded Degree In Each City](Leetcode/Medium/2314.%20The%20First%20Day%20of%20the%20Maximum%20Recorded%20Degree%20in%20Each%20City.md)
+- [2314. The First Day Of The Maximum Recorded Degree In Each City](Leetcode/Medium/2314.%20The%20First%20Day%20of%20the%20Maximum%20Recorded%20Degree%20in%20Each%20City/README.md)
 - [2324. Product Sales Analysis Iv](Leetcode/Medium/2324.%20Product%20Sales%20Analysis%20IV.md)
 - [2346. Compute The Rank As A Percentage](Leetcode/Medium/2346.%20Compute%20the%20Rank%20as%20a%20Percentage.md)
 - [2372. Calculate The Influence Of Each Salesperson](Leetcode/Medium/2372.%20Calculate%20the%20Influence%20of%20Each%20Salesperson.md)
