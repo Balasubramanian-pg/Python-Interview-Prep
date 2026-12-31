@@ -20,3 +20,19 @@ Table: `Purchases`
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results.
+
+### Reference SQL Solution
+
+```sql
+WITH FridayPurchases AS (
+    SELECT
+        user_id, -- Keep for now, not needed in final sum
+        purchase_date,
+        amount_spend,
+        -- Calculate the week number within November based on the day of the month
+        FLOOR((DAY(purchase_date) - 1) / 7) + 1 AS week_of_month
+    FROM Purchases
+    WHERE DAYOFWEEK(purchase_date) = 6 -- Still filtering for Fridays
+)
+-- This CTE includes all Friday purchases and calculates which week of November each Friday falls into.
+```
