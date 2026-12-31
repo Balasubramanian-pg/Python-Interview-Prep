@@ -218,7 +218,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [1651. Hopper Company Queries Iii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/1651.%20Hopper%20Company%20Queries%20III/README.md)
 - [1767. Find The Subtasks That Did Not Execute](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/1767.%20Find%20the%20Subtasks%20That%20Did%20Not%20Execute/README.md)
 - [185. Department Top Three Salaries](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/185.%20Department%20Top%20Three%20Salaries/README.md)
-- [1892. Page Recommendations Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/1892.%20Page%20Recommendations%20II.md)
+- [1892. Page Recommendations Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/1892.%20Page%20Recommendations%20II/README.md)
 - [1917. Leetcodify Friends Recommendations](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/1917.%20Leetcodify%20Friends%20Recommendations.md)
 - [1919. Leetcodify Similar Friends](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/1919.%20Leetcodify%20Similar%20Friends.md)
 - [1972. First And Last Call On The Same Day](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/1972.%20First%20and%20Last%20Call%20On%20the%20Same%20Day.md)
