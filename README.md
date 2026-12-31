@@ -305,7 +305,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1355. Activity Participants](Leetcode/Medium/1355.%20Activity%20Participants/README.md)
 - [1364. Number Of Trusted Contacts Of A Customer](Leetcode/Medium/1364.%20Number%20of%20Trusted%20Contacts%20of%20a%20Customer/README.md)
 - [1393. Capital Gain Loss](Leetcode/Medium/1393.%20Capital%20Gain-Loss/README.md)
-- [1398. Customers Who Bought Products A And B But Not C](Leetcode/Medium/1398.%20Customers%20Who%20Bought%20Products%20A%20and%20B%20but%20Not%20C.md)
+- [1398. Customers Who Bought Products A And B But Not C](Leetcode/Medium/1398.%20Customers%20Who%20Bought%20Products%20A%20and%20B%20but%20Not%20C/README.md)
 - [1440. Evaluate Boolean Expression](Leetcode/Medium/1440.%20Evaluate%20Boolean%20Expression.md)
 - [1445. Apples & Oranges](Leetcode/Medium/1445.%20Apples%20%26%20Oranges.md)
 - [1454. Active Users](Leetcode/Medium/1454.%20Active%20Users.md)
