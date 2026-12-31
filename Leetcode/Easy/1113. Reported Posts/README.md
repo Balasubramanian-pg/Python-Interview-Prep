@@ -17,4 +17,6 @@ Return `report_reason` and `report_count` in any order.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Filter `Actions` to `action_date = '2019-07-04'`, `action = 'report'`, and `extra IS NOT NULL`, then group by `extra` and count distinct `post_id`s.
