@@ -44,3 +44,8 @@ GROUP BY p1.product_id, p2.product_id, pi1.category, pi2.category
 HAVING COUNT(DISTINCT p1.user_id) >= 3
 ORDER BY customer_count DESC, product1_id ASC, product2_id ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- `p1.product_id < p2.product_id` avoids self-pairs and reversed duplicates.
+- Order ties by `product1_id ASC, product2_id ASC`.
