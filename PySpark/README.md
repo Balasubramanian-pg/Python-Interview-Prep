@@ -110,7 +110,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9915]` **Highest Cost Orders**](001%20Easy/9915%20highest%20cost%20orders/README.md) — *Easy* (Joins & Relational Data)
 - [`[9924]` **Email Preference Missing**](001%20Easy/9924%20email%20preference%20missing/README.md) — *Easy* (Aggregations & Grouping)
 - [`[10005]` **Hour Of Highest Gas Expense**](001%20Easy/10005.%20Hour%20Of%20Highest%20Gas%20Expense/README.md) — *Easy* (Aggregations & Grouping)
-- [`[10006]` **Find The Averag Distance Traveled In Each Hour**](001%20Easy/10006%20find%20the%20averag%20distance%20traveled%20in%20each%20hour/README.md) — *Easy* (Aggregations & Grouping)
+- [`[10006]` **Find The Averag Distance Traveled In Each Hour**](001%20Easy/10006.%20Find%20The%20Averag%20Distance%20Traveled%20In%20Each%20Hour/README.md) — *Easy* (Aggregations & Grouping)
 - [`[10026]` **Aroma-based Winery Search.**](003%20Hard/10026%20aroma%20based%20winery%20search/README.md) — *Hard* (Aggregations & Grouping)
 - [`[10042]` **Top 3 Wineries In The World**](003%20Hard/10042%20top%203%20wineries%20in%20the%20world/README.md) — *Hard* (String & Text Processing)
 - [`[10128]` **Abigail Breslin Nominations**](001%20Easy/10128%20abigail%20breslin%20nominations/README.md) — *Easy* (Date & Time Analytics)
@@ -295,7 +295,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9924]` **Email Preference Missing**](001%20Easy/9924%20email%20preference%20missing/README.md) — *Easy* (Tech Industry)
 - [`[9942]` **Largest Olympics**](003%20Hard/9942%20largest%20olympics/README.md) — *Hard* (ESPN)
 - [`[10005]` **Hour Of Highest Gas Expense**](001%20Easy/10005.%20Hour%20Of%20Highest%20Gas%20Expense/README.md) — *Easy* (Tech Industry)
-- [`[10006]` **Find The Averag Distance Traveled In Each Hour**](001%20Easy/10006%20find%20the%20averag%20distance%20traveled%20in%20each%20hour/README.md) — *Easy* (Tech Industry)
+- [`[10006]` **Find The Averag Distance Traveled In Each Hour**](001%20Easy/10006.%20Find%20The%20Averag%20Distance%20Traveled%20In%20Each%20Hour/README.md) — *Easy* (Tech Industry)
 - [`[10026]` **Aroma-based Winery Search.**](003%20Hard/10026%20aroma%20based%20winery%20search/README.md) — *Hard* (Tech Industry)
 - [`[10049]` **Reviews Of Categories**](002%20Medium/10049%20reviews%20of%20categories/README.md) — *Medium* (Meta / Facebook)
 - [`[10164]` **Total Adwords Earnings**](001%20Easy/10164%20total%20adwords%20earnings/README.md) — *Easy* (Tech Industry)
@@ -482,7 +482,7 @@ Essential reading for senior data engineering technical rounds:
 | `9942` | **Largest Olympics** | 🔴 `Hard` | ESPN | Aggregations & Grouping | [View Solution](003%20Hard/9942%20largest%20olympics/README.md) |
 | `10004` | **Find All Lyft Rides Which Happened On Rainy Days Before Noon** | 🟢 `Easy` | Lyft | Date & Time Analytics | [View Solution](001%20Easy/10004.%20Find%20All%20Lyft%20Rides%20Which%20Happened%20On%20Rainy%20Days%20B/README.md) |
 | `10005` | **Hour Of Highest Gas Expense** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10005.%20Hour%20Of%20Highest%20Gas%20Expense/README.md) |
-| `10006` | **Find The Averag Distance Traveled In Each Hour** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10006%20find%20the%20averag%20distance%20traveled%20in%20each%20hour/README.md) |
+| `10006` | **Find The Averag Distance Traveled In Each Hour** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10006.%20Find%20The%20Averag%20Distance%20Traveled%20In%20Each%20Hour/README.md) |
 | `10026` | **Aroma-based Winery Search.** | 🔴 `Hard` | Tech Industry | Aggregations & Grouping | [View Solution](003%20Hard/10026%20aroma%20based%20winery%20search/README.md) |
 | `10042` | **Top 3 Wineries In The World** | 🔴 `Hard` | Tech Industry | String & Text Processing | [View Solution](003%20Hard/10042%20top%203%20wineries%20in%20the%20world/README.md) |
 | `10046` | **Top 5 States With 5 Star Businesses** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10046%20top%205%20states%20with%205%20star%20businesses/README.md) |
