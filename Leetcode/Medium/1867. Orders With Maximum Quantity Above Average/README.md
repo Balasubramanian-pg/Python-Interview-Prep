@@ -40,3 +40,7 @@ WHERE o1.max_quantity > ALL (
     FROM order_stats
 )
 ```
+
+### Edge Cases & Review Notes
+
+- Check rounding precision and guard against division by zero on empty groups.
