@@ -191,7 +191,7 @@ Essential reading for senior data engineering technical rounds:
 
 ### Lyft (3 Questions)
 - [`[2079]` **City With Most Customers**](003%20Hard/2079%20city%20with%20most%20customers/README.md) — *Hard* (Filtering & Conditional Logic)
-- [`[10004]` **Find All Lyft Rides Which Happened On Rainy Days Before Noon**](001%20Easy/10004%20find%20all%20lyft%20rides%20which%20happened%20on%20rainy%20days%20b/README.md) — *Easy* (Date & Time Analytics)
+- [`[10004]` **Find All Lyft Rides Which Happened On Rainy Days Before Noon**](001%20Easy/10004.%20Find%20All%20Lyft%20Rides%20Which%20Happened%20On%20Rainy%20Days%20B/README.md) — *Easy* (Date & Time Analytics)
 - [`[10324]` **Distances Traveled**](003%20Hard/10324%20distances%20traveled/README.md) — *Hard* (Data Transformation & Analytics)
 
 ### Microsoft (3 Questions)
@@ -371,7 +371,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9628]` **Reviews Bins On Reviews Number**](003%20Hard/9628%20reviews%20bins%20on%20reviews%20number/README.md) — *Hard* (Airbnb)
 - [`[9650]` **Top 10 Songs 2010**](002%20Medium/9650%20top%2010%20songs%202010/README.md) — *Medium* (Tech Industry)
 - [`[9817]` **Count Occurrences Of Words In Drafts**](002%20Medium/9817%20count%20occurrences%20of%20words%20in%20drafts/README.md) — *Medium* (Google)
-- [`[10004]` **Find All Lyft Rides Which Happened On Rainy Days Before Noon**](001%20Easy/10004%20find%20all%20lyft%20rides%20which%20happened%20on%20rainy%20days%20b/README.md) — *Easy* (Lyft)
+- [`[10004]` **Find All Lyft Rides Which Happened On Rainy Days Before Noon**](001%20Easy/10004.%20Find%20All%20Lyft%20Rides%20Which%20Happened%20On%20Rainy%20Days%20B/README.md) — *Easy* (Lyft)
 - [`[10061]` **Popularity Of Hack**](001%20Easy/10061%20popularity%20of%20hack/README.md) — *Easy* (Meta / Facebook)
 - [`[10128]` **Abigail Breslin Nominations**](001%20Easy/10128%20abigail%20breslin%20nominations/README.md) — *Easy* (Tech Industry)
 - [`[10167]` **Total Number Of Housing Units**](001%20Easy/10167%20total%20number%20of%20housing%20units/README.md) — *Easy* (Tech Industry)
@@ -480,7 +480,7 @@ Essential reading for senior data engineering technical rounds:
 | `9915` | **Highest Cost Orders** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9915%20highest%20cost%20orders/README.md) |
 | `9924` | **Email Preference Missing** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9924%20email%20preference%20missing/README.md) |
 | `9942` | **Largest Olympics** | 🔴 `Hard` | ESPN | Aggregations & Grouping | [View Solution](003%20Hard/9942%20largest%20olympics/README.md) |
-| `10004` | **Find All Lyft Rides Which Happened On Rainy Days Before Noon** | 🟢 `Easy` | Lyft | Date & Time Analytics | [View Solution](001%20Easy/10004%20find%20all%20lyft%20rides%20which%20happened%20on%20rainy%20days%20b/README.md) |
+| `10004` | **Find All Lyft Rides Which Happened On Rainy Days Before Noon** | 🟢 `Easy` | Lyft | Date & Time Analytics | [View Solution](001%20Easy/10004.%20Find%20All%20Lyft%20Rides%20Which%20Happened%20On%20Rainy%20Days%20B/README.md) |
 | `10005` | **Hour Of Highest Gas Expense** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10005%20hour%20of%20highest%20gas%20expense/README.md) |
 | `10006` | **Find The Averag Distance Traveled In Each Hour** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10006%20find%20the%20averag%20distance%20traveled%20in%20each%20hour/README.md) |
 | `10026` | **Aroma-based Winery Search.** | 🔴 `Hard` | Tech Industry | Aggregations & Grouping | [View Solution](003%20Hard/10026%20aroma%20based%20winery%20search/README.md) |
