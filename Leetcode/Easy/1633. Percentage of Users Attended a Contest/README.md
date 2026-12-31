@@ -29,3 +29,9 @@ ORDER BY
     percentage DESC,
     r.contest_id ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Use `COUNT(DISTINCT ...)` carefully when source tables can contain duplicate rows.
+- Check rounding precision and guard against division by zero on empty groups.
+- Confirm tie-breaker sort columns and directions match the specification.
