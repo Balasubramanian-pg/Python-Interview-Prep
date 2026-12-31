@@ -20,3 +20,13 @@ Return `teacher_id` and `cnt` in any order.
 ### Approach
 
 Group `Teacher` by `teacher_id` and count distinct `subject_id` values.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    teacher_id,
+    COUNT(DISTINCT subject_id) AS cnt
+FROM Teacher
+GROUP BY teacher_id;
+```
