@@ -297,7 +297,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1205. Monthly Transactions Ii](Leetcode/Medium/1205.%20Monthly%20Transactions%20II/README.md)
 - [1212. Team Scores In Football Tournament](Leetcode/Medium/1212.%20Team%20Scores%20in%20Football%20Tournament/README.md)
 - [1264. Page Recommendations](Leetcode/Medium/1264.%20Page%20Recommendations/README.md)
-- [1270. All People Report To The Given Manager](Leetcode/Medium/1270.%20All%20People%20Report%20to%20the%20Given%20Manager.md)
+- [1270. All People Report To The Given Manager](Leetcode/Medium/1270.%20All%20People%20Report%20to%20the%20Given%20Manager/README.md)
 - [1285. Find The Start And End Number Of Continuous Ranges](Leetcode/Medium/1285.%20Find%20the%20Start%20and%20End%20Number%20of%20Continuous%20Ranges.md)
 - [1308. Running Total For Different Genders](Leetcode/Medium/1308.%20Running%20Total%20for%20Different%20Genders.md)
 - [1321. Restaurant Growth](Leetcode/Medium/1321.%20Restaurant%20Growth.md)
