@@ -546,7 +546,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 10060 - Top Cool Votes](PySpark/002%20Medium/10060%20top%20cool%20votes/README.md)
 - [StrataScratch Question ID: 10065 - Find Whether The Number Of Seniors Works At Meta Facebook](PySpark/002%20Medium/10065%20find%20whether%20the%20number%20of%20seniors%20works%20at%20meta%20f/README.md)
 - [StrataScratch Question ID: 10068 - User Email Labels](PySpark/002%20Medium/10068%20user%20email%20labels/README.md)
-- [StrataScratch Question ID: 10073 - Favorite Host Nationality](PySpark/002%20Medium/10073%20favorite%20host%20nationality.md)
+- [StrataScratch Question ID: 10073 - Favorite Host Nationality](PySpark/002%20Medium/10073%20favorite%20host%20nationality/README.md)
 - [StrataScratch Question ID: 10077 - Income By Title And Gender](PySpark/002%20Medium/10077%20income%20by%20title%20and%20gender.md)
 - [StrataScratch Question ID: 10078 - Matching Similar Hosts And Guests](PySpark/002%20Medium/10078%20matching%20similar%20hosts%20and%20guests.md)
 - [StrataScratch Question ID: 10087 - Find All Posts Which Were Reacted To With A Heart](PySpark/002%20Medium/10087%20find%20all%20posts%20which%20were%20reacted%20to%20with%20a%20heart.md)
