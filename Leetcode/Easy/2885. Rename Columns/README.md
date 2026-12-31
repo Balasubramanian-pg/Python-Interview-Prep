@@ -15,4 +15,6 @@ Given a pandas `DataFrame` named `students`, rename its columns as follows:
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Pass an explicit mapping dict to `students.rename(columns={...})`.
