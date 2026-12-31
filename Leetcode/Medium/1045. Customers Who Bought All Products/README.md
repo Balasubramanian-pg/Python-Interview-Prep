@@ -90,3 +90,8 @@ JOIN Product p ON c.product_key = p.product_key
 GROUP BY c.customer_id
 HAVING COUNT(DISTINCT c.product_key) = (SELECT COUNT(*) FROM Product);
 ```
+
+### Edge Cases & Review Notes
+
+- Use `COUNT(DISTINCT ...)` carefully when source tables can contain duplicate rows.
+- Keep row-level filters in `WHERE` and group-level filters in `HAVING`.
