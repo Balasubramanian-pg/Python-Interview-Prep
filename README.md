@@ -163,7 +163,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1173. Immediate Food Delivery I](Leetcode/Easy/1173.%20Immediate%20Food%20Delivery%20I/README.md)
 - [1179. Reformat Department Table](Leetcode/Easy/1179.%20Reformat%20Department%20Table/README.md)
 - [1211. Queries Quality And Percentage](Leetcode/Easy/1211.%20Queries%20Quality%20and%20Percentage/README.md)
-- [1241. Number Of Comments Per Post](Leetcode/Easy/1241.%20Number%20of%20Comments%20per%20Post.md)
+- [1241. Number Of Comments Per Post](Leetcode/Easy/1241.%20Number%20of%20Comments%20per%20Post/README.md)
 - [1251. Average Selling Price](Leetcode/Easy/1251.%20Average%20Selling%20Price.md)
 - [1280. Students And Examinations](Leetcode/Easy/1280.%20Students%20and%20Examinations.md)
 - [1294. Weather Type In Each Country](Leetcode/Easy/1294.%20Weather%20Type%20in%20Each%20Country.md)
