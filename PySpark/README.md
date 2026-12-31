@@ -122,7 +122,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10172]` **Best Selling Item**](003%20Hard/10172%20best%20selling%20item/README.md) — *Hard* (Joins & Relational Data)
 - [`[10176]` **Bikes Last Used**](001%20Easy/10176.%20Bikes%20Last%20Used/README.md) — *Easy* (Aggregations & Grouping)
 - [`[10183]` **Total Cost Of Orders**](001%20Easy/10183.%20Total%20Cost%20Of%20Orders/README.md) — *Easy* (Joins & Relational Data)
-- [`[10283]` **Find The Top-ranked Songs For The Past 30 Years.**](002%20Medium/10283%20find%20the%20top%20ranked%20songs%20for%20the%20past%2030%20years/README.md) — *Medium* (Date & Time Analytics)
+- [`[10283]` **Find The Top-ranked Songs For The Past 30 Years.**](002%20Medium/10283.%20Find%20The%20Top%20Ranked%20Songs%20For%20The%20Past%2030%20Years/README.md) — *Medium* (Date & Time Analytics)
 - [`[10303]` **Top Percentile Fraud**](003%20Hard/10303%20top%20percentile%20fraud/README.md) — *Hard* (Window Functions & Ranking)
 - [`[10308]` **Salaries Differences**](001%20Easy/10308.%20Salaries%20Differences/README.md) — *Easy* (Joins & Relational Data)
 - [`[10310]` **Class Performance**](003%20Hard/10310%20class%20performance/README.md) — *Hard* (Data Transformation & Analytics)
@@ -375,7 +375,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10061]` **Popularity Of Hack**](001%20Easy/10061.%20Popularity%20Of%20Hack/README.md) — *Easy* (Meta / Facebook)
 - [`[10128]` **Abigail Breslin Nominations**](001%20Easy/10128.%20Abigail%20Breslin%20Nominations/README.md) — *Easy* (Tech Industry)
 - [`[10167]` **Total Number Of Housing Units**](001%20Easy/10167.%20Total%20Number%20Of%20Housing%20Units/README.md) — *Easy* (Tech Industry)
-- [`[10283]` **Find The Top-ranked Songs For The Past 30 Years.**](002%20Medium/10283%20find%20the%20top%20ranked%20songs%20for%20the%20past%2030%20years/README.md) — *Medium* (Tech Industry)
+- [`[10283]` **Find The Top-ranked Songs For The Past 30 Years.**](002%20Medium/10283.%20Find%20The%20Top%20Ranked%20Songs%20For%20The%20Past%2030%20Years/README.md) — *Medium* (Tech Industry)
 - [`[10302]` **Distance Per Dollar**](003%20Hard/10302%20distance%20per%20dollar/README.md) — *Hard* (Uber)
 
 ### Filtering & Conditional Logic (5 Questions)
@@ -510,7 +510,7 @@ Essential reading for senior data engineering technical rounds:
 | `10176` | **Bikes Last Used** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10176.%20Bikes%20Last%20Used/README.md) |
 | `10182` | **Number Of Streets Per Zip Code** | 🟡 `Medium` | Salesforce | Aggregations & Grouping | [View Solution](002%20Medium/10182.%20Number%20Of%20Streets%20Per%20Zip%20Code/README.md) |
 | `10183` | **Total Cost Of Orders** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/10183.%20Total%20Cost%20Of%20Orders/README.md) |
-| `10283` | **Find The Top-ranked Songs For The Past 30 Years.** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](002%20Medium/10283%20find%20the%20top%20ranked%20songs%20for%20the%20past%2030%20years/README.md) |
+| `10283` | **Find The Top-ranked Songs For The Past 30 Years.** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](002%20Medium/10283.%20Find%20The%20Top%20Ranked%20Songs%20For%20The%20Past%2030%20Years/README.md) |
 | `10284` | **Popularity Percentage** | 🔴 `Hard` | Meta / Facebook | Aggregations & Grouping | [View Solution](003%20Hard/10284%20popularity%20percentage/README.md) |
 | `10285` | **Acceptance Rate By Date** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/10285%20acceptance%20rate%20by%20date/README.md) |
 | `10295` | **Most Active Users On Messenger** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/10295%20most%20active%20users%20on%20messenger/README.md) |
