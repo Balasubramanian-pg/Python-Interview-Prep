@@ -23,3 +23,7 @@ FROM Customers c
 LEFT JOIN Orders o ON c.id = o.customerId
 WHERE o.id IS NULL;
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
