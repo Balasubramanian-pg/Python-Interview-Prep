@@ -113,7 +113,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10006]` **Find The Averag Distance Traveled In Each Hour**](001%20Easy/10006%20find%20the%20averag%20distance%20traveled%20in%20each%20hour/README.md) — *Easy* (Aggregations & Grouping)
 - [`[10026]` **Aroma-based Winery Search.**](003%20Hard/10026%20aroma%20based%20winery%20search.md) — *Hard* (Aggregations & Grouping)
 - [`[10042]` **Top 3 Wineries In The World**](003%20Hard/10042%20top%203%20wineries%20in%20the%20world.md) — *Hard* (String & Text Processing)
-- [`[10128]` **Abigail Breslin Nominations**](001%20Easy/10128%20abigail%20breslin%20nominations.md) — *Easy* (Date & Time Analytics)
+- [`[10128]` **Abigail Breslin Nominations**](001%20Easy/10128%20abigail%20breslin%20nominations/README.md) — *Easy* (Date & Time Analytics)
 - [`[10148]` **Find The Top 5 Cities With The Most 5 Star Businesses**](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines.md) — *Hard* (Window Functions & Ranking)
 - [`[10161]` **Ranking Hosts By Beds**](002%20Medium/10161%20ranking%20hosts%20by%20beds.md) — *Medium* (Window Functions & Ranking)
 - [`[10164]` **Total Adwords Earnings**](001%20Easy/10164%20total%20adwords%20earnings.md) — *Easy* (Aggregations & Grouping)
@@ -373,7 +373,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9817]` **Count Occurrences Of Words In Drafts**](002%20Medium/9817%20count%20occurrences%20of%20words%20in%20drafts.md) — *Medium* (Google)
 - [`[10004]` **Find All Lyft Rides Which Happened On Rainy Days Before Noon**](001%20Easy/10004%20find%20all%20lyft%20rides%20which%20happened%20on%20rainy%20days%20b/README.md) — *Easy* (Lyft)
 - [`[10061]` **Popularity Of Hack**](001%20Easy/10061%20popularity%20of%20hack/README.md) — *Easy* (Meta / Facebook)
-- [`[10128]` **Abigail Breslin Nominations**](001%20Easy/10128%20abigail%20breslin%20nominations.md) — *Easy* (Tech Industry)
+- [`[10128]` **Abigail Breslin Nominations**](001%20Easy/10128%20abigail%20breslin%20nominations/README.md) — *Easy* (Tech Industry)
 - [`[10167]` **Total Number Of Housing Units**](001%20Easy/10167%20total%20number%20of%20housing%20units.md) — *Easy* (Tech Industry)
 - [`[10283]` **Find The Top-ranked Songs For The Past 30 Years.**](002%20Medium/10283%20find%20the%20top%20ranked%20songs%20for%20the%20past%2030%20years.md) — *Medium* (Tech Industry)
 - [`[10302]` **Distance Per Dollar**](003%20Hard/10302%20distance%20per%20dollar.md) — *Hard* (Uber)
@@ -496,7 +496,7 @@ Essential reading for senior data engineering technical rounds:
 | `10078` | **Matching Similar Hosts And Guests** | 🟡 `Medium` | Airbnb | Joins & Relational Data | [View Solution](002%20Medium/10078%20matching%20similar%20hosts%20and%20guests.md) |
 | `10087` | **Find All Posts Which Were Reacted To With A Heart** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/10087%20find%20all%20posts%20which%20were%20reacted%20to%20with%20a%20heart.md) |
 | `10090` | **Find The Percentage Of Shipable Orders** | 🟡 `Medium` | City of Los Angeles | Window Functions & Ranking | [View Solution](002%20Medium/10090%20find%20the%20percentage%20of%20shipable%20orders.md) |
-| `10128` | **Abigail Breslin Nominations** | 🟢 `Easy` | Tech Industry | Date & Time Analytics | [View Solution](001%20Easy/10128%20abigail%20breslin%20nominations.md) |
+| `10128` | **Abigail Breslin Nominations** | 🟢 `Easy` | Tech Industry | Date & Time Analytics | [View Solution](001%20Easy/10128%20abigail%20breslin%20nominations/README.md) |
 | `10134` | **Spam Posts** | 🟡 `Medium` | Meta / Facebook | Data Transformation & Analytics | [View Solution](002%20Medium/10134%20spam%20posts.md) |
 | `10142` | **No Order Customers** | 🟡 `Medium` | City of Los Angeles | Joins & Relational Data | [View Solution](002%20Medium/10142%20no%20order%20customers.md) |
 | `10148` | **Find The Top 5 Cities With The Most 5 Star Businesses** | 🔴 `Hard` | Tech Industry | Window Functions & Ranking | [View Solution](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines.md) |
