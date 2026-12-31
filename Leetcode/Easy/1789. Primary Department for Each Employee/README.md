@@ -2,3 +2,21 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 1789. Primary Department for Each Employee
+
+## Problem
+
+Report each employee's **primary department**:
+- If an employee belongs to only one department, return that department (even if `primary_flag = 'N'`).
+- Otherwise, return the department where `primary_flag = 'Y'`.
+
+**Table:**
+- **`Employee`**: `employee_id` (`int`), `department_id` (`int`), `primary_flag` (`enum('Y', 'N')`) — PK `(employee_id, department_id)`
+
+**Output:**
+Return `employee_id` and `department_id` in any order.
+
+## Solution
+
+*Solution coming soon.*
