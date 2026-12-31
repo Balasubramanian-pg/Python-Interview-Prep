@@ -17,4 +17,6 @@ Return `immediate_percentage`.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Filter `Delivery` to each customer's earliest `order_date` using a tuple subquery, then compute the percentage of immediate orders rounded to 2 decimal places.
