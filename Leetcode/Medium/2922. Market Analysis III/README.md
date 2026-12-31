@@ -53,3 +53,9 @@ FROM RankedSellers
 WHERE rnk = 1
 ORDER BY seller_id ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Use `COUNT(DISTINCT ...)` carefully when source tables can contain duplicate rows.
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Confirm tie-breaker sort columns and directions match the specification.
