@@ -33,3 +33,8 @@ WHERE
     AND c.Kids_content = 'Y'
     AND c.content_type = 'Movies';
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
