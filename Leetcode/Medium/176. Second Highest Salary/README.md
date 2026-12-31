@@ -50,3 +50,14 @@ The goal is to find the second highest distinct salary from the `Employee` table
 ### Approach
 
 The reference SQL query filters and projects the required columns directly from the source table(s).
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    MAX(salary) AS SecondHighestSalary
+FROM
+    Employee
+WHERE
+    salary < (SELECT MAX(salary) FROM Employee);
+```
