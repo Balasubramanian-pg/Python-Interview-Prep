@@ -474,7 +474,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [3236. Ceo Subordinate Hierarchy](Leetcode/Hard/3236.%20CEO%20Subordinate%20Hierarchy/README.md)
 - [3268. Find Overlapping Shifts Ii](Leetcode/Hard/3268.%20Find%20Overlapping%20Shifts%20II/README.md)
 - [3368. First Letter Capitalization](Leetcode/Hard/3368.%20First%20Letter%20Capitalization/README.md)
-- [3374. First Letter Capitalization Ii](Leetcode/Hard/3374.%20First%20Letter%20Capitalization%20II.md)
+- [3374. First Letter Capitalization Ii](Leetcode/Hard/3374.%20First%20Letter%20Capitalization%20II/README.md)
 - [3384. Team Dominance By Pass Success](Leetcode/Hard/3384.%20Team%20Dominance%20by%20Pass%20Success.md)
 - [3390. Longest Team Pass Streak](Leetcode/Hard/3390.%20Longest%20Team%20Pass%20Streak.md)
 - [3401. Find Circular Gift Exchange Chains](Leetcode/Hard/3401.%20Find%20Circular%20Gift%20Exchange%20Chains.md)
