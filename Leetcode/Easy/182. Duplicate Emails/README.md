@@ -14,3 +14,12 @@ To solve this problem, I need to identify all email addresses that appear more t
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `HAVING` to filter aggregated groups.
+
+### Reference SQL Solution
+
+```sql
+SELECT email AS Email
+FROM Person
+GROUP BY email
+HAVING COUNT(email) > 1;
+```
