@@ -40,3 +40,8 @@ ORDER BY row_num,
            WHEN 'male' THEN 3
          END
 ```
+
+### Edge Cases & Review Notes
+
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Confirm tie-breaker sort columns and directions match the specification.
