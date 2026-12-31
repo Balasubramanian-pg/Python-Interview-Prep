@@ -14,3 +14,19 @@ To solve this problem, I need to calculate the current balance for each bank acc
 ### Approach
 
 The reference SQL query solves this problem using table joins to combine related entities, `GROUP BY` aggregation, `HAVING` to filter aggregated groups.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    u.name,
+    SUM(t.amount) AS balance
+FROM
+    Users u
+JOIN
+    Transactions t ON u.account = t.account
+GROUP BY
+    u.account, u.name
+HAVING
+    SUM(t.amount) > 10000;
+```
