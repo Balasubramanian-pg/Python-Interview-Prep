@@ -383,7 +383,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [3124. Find Longest Calls](Leetcode/Medium/3124.%20Find%20Longest%20Calls/README.md)
 - [3126. Server Utilization Time](Leetcode/Medium/3126.%20Server%20Utilization%20Time/README.md)
 - [3140. Consecutive Available Seats Ii](Leetcode/Medium/3140.%20Consecutive%20Available%20Seats%20II/README.md)
-- [3166. Calculate Parking Fees And Duration](Leetcode/Medium/3166.%20Calculate%20Parking%20Fees%20and%20Duration.md)
+- [3166. Calculate Parking Fees And Duration](Leetcode/Medium/3166.%20Calculate%20Parking%20Fees%20and%20Duration/README.md)
 - [3182. Find Top Scoring Students](Leetcode/Medium/3182.%20Find%20Top%20Scoring%20Students.md)
 - [3204. Bitwise User Permissions Analysis](Leetcode/Medium/3204.%20Bitwise%20User%20Permissions%20Analysis.md)
 - [3220. Odd And Even Transactions](Leetcode/Medium/3220.%20Odd%20and%20Even%20Transactions.md)
