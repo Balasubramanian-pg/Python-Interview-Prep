@@ -33,3 +33,7 @@ LEFT JOIN Customer c ON sp.salesperson_id = c.salesperson_id
 LEFT JOIN Sales s ON c.customer_id = s.customer_id
 GROUP BY sp.salesperson_id, sp.name
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
