@@ -36,3 +36,19 @@ To solve this problem, we need to:
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, `GROUP BY` aggregation, `DISTINCT` to eliminate duplicates.
+
+### Reference SQL Solution
+
+```sql
+WITH UserSessions AS (
+    SELECT
+        user_id,
+        COUNT(DISTINCT session_id) AS session_count
+    FROM Activity
+    WHERE DATEDIFF('2019-07-27', activity_date) < 30
+    GROUP BY user_id
+)
+
+SELECT IFNULL(ROUND(AVG(session_count), 2), 0) AS average_sessions_per_user
+FROM UserSessions
+```
