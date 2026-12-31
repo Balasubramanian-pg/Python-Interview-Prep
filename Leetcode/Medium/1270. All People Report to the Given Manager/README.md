@@ -18,3 +18,22 @@ We need to find all employees who directly or indirectly report to the company h
 ### Approach
 
 The reference SQL query solves this problem using table joins to combine related entities, `UNION` to combine result sets.
+
+### Reference SQL Solution
+
+```sql
+SELECT employee_id
+FROM Employees
+WHERE manager_id = 1 AND employee_id != 1
+UNION
+SELECT e1.employee_id
+FROM Employees e1
+JOIN Employees e2 ON e1.manager_id = e2.employee_id
+WHERE e2.manager_id = 1 AND e1.employee_id != 1
+UNION
+SELECT e1.employee_id
+FROM Employees e1
+JOIN Employees e2 ON e1.manager_id = e2.employee_id
+JOIN Employees e3 ON e2.manager_id = e3.employee_id
+WHERE e3.manager_id = 1 AND e1.employee_id != 1;
+```
