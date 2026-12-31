@@ -180,7 +180,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9817]` **Count Occurrences Of Words In Drafts**](002%20Medium/9817%20count%20occurrences%20of%20words%20in%20drafts.md) — *Medium* (Date & Time Analytics)
 - [`[9818]` **File Contents Shuffle**](003%20Hard/9818%20file%20contents%20shuffle.md) — *Hard* (Data Transformation & Analytics)
 - [`[9823]` **Common Letters**](003%20Hard/9823%20common%20letters.md) — *Hard* (Data Transformation & Analytics)
-- [`[10068]` **User Email Labels**](002%20Medium/10068%20user%20email%20labels.md) — *Medium* (Data Transformation & Analytics)
+- [`[10068]` **User Email Labels**](002%20Medium/10068%20user%20email%20labels/README.md) — *Medium* (Data Transformation & Analytics)
 - [`[10351]` **Activity Rank**](002%20Medium/10351%20activity%20rank.md) — *Medium* (Window Functions & Ranking)
 
 ### Amazon (4 Questions)
@@ -328,7 +328,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9900]` **Median Salary**](003%20Hard/9900%20median%20salary.md) — *Hard* (Tech Industry)
 - [`[9908]` **Customer Orders And Details**](003%20Hard/9908%20customer%20orders%20and%20details.md) — *Hard* (Tech Industry)
 - [`[10060]` **Top Cool Votes**](002%20Medium/10060%20top%20cool%20votes/README.md) — *Medium* (Yelp)
-- [`[10068]` **User Email Labels**](002%20Medium/10068%20user%20email%20labels.md) — *Medium* (Google)
+- [`[10068]` **User Email Labels**](002%20Medium/10068%20user%20email%20labels/README.md) — *Medium* (Google)
 - [`[10073]` **Favorite Host Nationality**](002%20Medium/10073%20favorite%20host%20nationality.md) — *Medium* (Airbnb)
 - [`[10134]` **Spam Posts**](002%20Medium/10134%20spam%20posts.md) — *Medium* (Meta / Facebook)
 - [`[10295]` **Most Active Users On Messenger**](003%20Hard/10295%20most%20active%20users%20on%20messenger.md) — *Hard* (Meta / Facebook)
@@ -490,7 +490,7 @@ Essential reading for senior data engineering technical rounds:
 | `10060` | **Top Cool Votes** | 🟡 `Medium` | Yelp | Data Transformation & Analytics | [View Solution](002%20Medium/10060%20top%20cool%20votes/README.md) |
 | `10061` | **Popularity Of Hack** | 🟢 `Easy` | Meta / Facebook | Date & Time Analytics | [View Solution](001%20Easy/10061%20popularity%20of%20hack/README.md) |
 | `10065` | **Find Whether The Number Of Seniors Works At Meta Facebook** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/10065%20find%20whether%20the%20number%20of%20seniors%20works%20at%20meta%20f/README.md) |
-| `10068` | **User Email Labels** | 🟡 `Medium` | Google | Data Transformation & Analytics | [View Solution](002%20Medium/10068%20user%20email%20labels.md) |
+| `10068` | **User Email Labels** | 🟡 `Medium` | Google | Data Transformation & Analytics | [View Solution](002%20Medium/10068%20user%20email%20labels/README.md) |
 | `10073` | **Favorite Host Nationality** | 🟡 `Medium` | Airbnb | Data Transformation & Analytics | [View Solution](002%20Medium/10073%20favorite%20host%20nationality.md) |
 | `10077` | **Income By Title And Gender** | 🟡 `Medium` | Salesforce | Joins & Relational Data | [View Solution](002%20Medium/10077%20income%20by%20title%20and%20gender.md) |
 | `10078` | **Matching Similar Hosts And Guests** | 🟡 `Medium` | Airbnb | Joins & Relational Data | [View Solution](002%20Medium/10078%20matching%20similar%20hosts%20and%20guests.md) |
