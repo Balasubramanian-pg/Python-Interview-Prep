@@ -20,4 +20,6 @@ Return `category` and `accounts_count`.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using `CASE WHEN` conditional logic, `UNION` to combine result sets.
