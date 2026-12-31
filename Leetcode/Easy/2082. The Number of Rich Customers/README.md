@@ -27,3 +27,7 @@ SELECT COUNT(DISTINCT customer_id) AS rich_count
 FROM Store
 WHERE amount > 500;
 ```
+
+### Edge Cases & Review Notes
+
+- Use `COUNT(DISTINCT ...)` carefully when source tables can contain duplicate rows.
