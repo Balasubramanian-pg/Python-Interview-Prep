@@ -10,4 +10,6 @@ We need to retrieve the first name, last name, city, and state for each person i
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using outer joins to preserve unmatched rows.
