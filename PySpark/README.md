@@ -140,7 +140,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9781]` **Processed Ticket Rate By Type**](002%20Medium/9781%20processed%20ticket%20rate%20by%20type.md) — *Medium* (Joins & Relational Data)
 - [`[9791]` **Views Per Keyword**](003%20Hard/9791%20views%20per%20keyword.md) — *Hard* (Data Transformation & Analytics)
 - [`[10046]` **Top 5 States With 5 Star Businesses**](003%20Hard/10046%20top%205%20states%20with%205%20star%20businesses.md) — *Hard* (Window Functions & Ranking)
-- [`[10049]` **Reviews Of Categories**](002%20Medium/10049%20reviews%20of%20categories.md) — *Medium* (Aggregations & Grouping)
+- [`[10049]` **Reviews Of Categories**](002%20Medium/10049%20reviews%20of%20categories/README.md) — *Medium* (Aggregations & Grouping)
 - [`[10061]` **Popularity Of Hack**](001%20Easy/10061%20popularity%20of%20hack/README.md) — *Easy* (Date & Time Analytics)
 - [`[10065]` **Find Whether The Number Of Seniors Works At Meta Facebook**](002%20Medium/10065%20find%20whether%20the%20number%20of%20seniors%20works%20at%20meta%20f.md) — *Medium* (Joins & Relational Data)
 - [`[10087]` **Find All Posts Which Were Reacted To With A Heart**](002%20Medium/10087%20find%20all%20posts%20which%20were%20reacted%20to%20with%20a%20heart.md) — *Medium* (Joins & Relational Data)
@@ -297,7 +297,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10005]` **Hour Of Highest Gas Expense**](001%20Easy/10005%20hour%20of%20highest%20gas%20expense/README.md) — *Easy* (Tech Industry)
 - [`[10006]` **Find The Averag Distance Traveled In Each Hour**](001%20Easy/10006%20find%20the%20averag%20distance%20traveled%20in%20each%20hour/README.md) — *Easy* (Tech Industry)
 - [`[10026]` **Aroma-based Winery Search.**](003%20Hard/10026%20aroma%20based%20winery%20search.md) — *Hard* (Tech Industry)
-- [`[10049]` **Reviews Of Categories**](002%20Medium/10049%20reviews%20of%20categories.md) — *Medium* (Meta / Facebook)
+- [`[10049]` **Reviews Of Categories**](002%20Medium/10049%20reviews%20of%20categories/README.md) — *Medium* (Meta / Facebook)
 - [`[10164]` **Total Adwords Earnings**](001%20Easy/10164%20total%20adwords%20earnings/README.md) — *Easy* (Tech Industry)
 - [`[10170]` **Gende With Most Doctor Appointments**](001%20Easy/10170%20gende%20with%20most%20doctor%20appointments/README.md) — *Easy* (Tech Industry)
 - [`[10176]` **Bikes Last Used**](001%20Easy/10176%20bikes%20last%20used/README.md) — *Easy* (Tech Industry)
@@ -486,7 +486,7 @@ Essential reading for senior data engineering technical rounds:
 | `10026` | **Aroma-based Winery Search.** | 🔴 `Hard` | Tech Industry | Aggregations & Grouping | [View Solution](003%20Hard/10026%20aroma%20based%20winery%20search.md) |
 | `10042` | **Top 3 Wineries In The World** | 🔴 `Hard` | Tech Industry | String & Text Processing | [View Solution](003%20Hard/10042%20top%203%20wineries%20in%20the%20world.md) |
 | `10046` | **Top 5 States With 5 Star Businesses** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10046%20top%205%20states%20with%205%20star%20businesses.md) |
-| `10049` | **Reviews Of Categories** | 🟡 `Medium` | Meta / Facebook | Aggregations & Grouping | [View Solution](002%20Medium/10049%20reviews%20of%20categories.md) |
+| `10049` | **Reviews Of Categories** | 🟡 `Medium` | Meta / Facebook | Aggregations & Grouping | [View Solution](002%20Medium/10049%20reviews%20of%20categories/README.md) |
 | `10060` | **Top Cool Votes** | 🟡 `Medium` | Yelp | Data Transformation & Analytics | [View Solution](002%20Medium/10060%20top%20cool%20votes.md) |
 | `10061` | **Popularity Of Hack** | 🟢 `Easy` | Meta / Facebook | Date & Time Analytics | [View Solution](001%20Easy/10061%20popularity%20of%20hack/README.md) |
 | `10065` | **Find Whether The Number Of Seniors Works At Meta Facebook** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/10065%20find%20whether%20the%20number%20of%20seniors%20works%20at%20meta%20f.md) |
