@@ -159,7 +159,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9632]` **Host Popularity Rental Prices**](002%20Medium/9632%20host%20popularity%20rental%20prices/README.md) — *Medium* (Aggregations & Grouping)
 - [`[9633]` **City With Most Amenities**](003%20Hard/9633%20city%20with%20most%20amenities/README.md) — *Hard* (Aggregations & Grouping)
 - [`[9636]` **Cheapest Neighborhoods With Real Beds And Internet**](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet/README.md) — *Hard* (Filtering & Conditional Logic)
-- [`[9642]` **Find The Number Of Unique Properties**](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties.md) — *Hard* (Data Transformation & Analytics)
+- [`[9642]` **Find The Number Of Unique Properties**](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[10073]` **Favorite Host Nationality**](002%20Medium/10073%20favorite%20host%20nationality/README.md) — *Medium* (Data Transformation & Analytics)
 - [`[10078]` **Matching Similar Hosts And Guests**](002%20Medium/10078%20matching%20similar%20hosts%20and%20guests/README.md) — *Medium* (Joins & Relational Data)
 - [`[10159]` **Ranking Most Active Guests**](002%20Medium/10159%20ranking%20most%20active%20guests/README.md) — *Medium* (Window Functions & Ranking)
@@ -318,7 +318,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2060]` **Manager Of The Largest Department**](003%20Hard/2060%20manager%20of%20the%20largest%20department/README.md) — *Hard* (Tech Industry)
 - [`[2062]` **Questions In Second Quarter**](003%20Hard/2062%20questions%20in%20second%20quarter/README.md) — *Hard* (Meta / Facebook)
 - [`[2075]` **Homework Results**](003%20Hard/2075%20homework%20results/README.md) — *Hard* (Tech Industry)
-- [`[9642]` **Find The Number Of Unique Properties**](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties.md) — *Hard* (Airbnb)
+- [`[9642]` **Find The Number Of Unique Properties**](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties/README.md) — *Hard* (Airbnb)
 - [`[9672]` **Count The Unique Origin Airports**](001%20Easy/9672%20count%20the%20unique%20origin%20airports/README.md) — *Easy* (Tech Industry)
 - [`[9680]` **Most Profitable Companies**](003%20Hard/9680%20most%20profitable%20companies.md) — *Hard* (Tech Industry)
 - [`[9791]` **Views Per Keyword**](003%20Hard/9791%20views%20per%20keyword.md) — *Hard* (Meta / Facebook)
@@ -449,7 +449,7 @@ Essential reading for senior data engineering technical rounds:
 | `9632` | **Host Popularity Rental Prices** | 🟡 `Medium` | Airbnb | Aggregations & Grouping | [View Solution](002%20Medium/9632%20host%20popularity%20rental%20prices/README.md) |
 | `9633` | **City With Most Amenities** | 🔴 `Hard` | Airbnb | Aggregations & Grouping | [View Solution](003%20Hard/9633%20city%20with%20most%20amenities/README.md) |
 | `9636` | **Cheapest Neighborhoods With Real Beds And Internet** | 🔴 `Hard` | Airbnb | Filtering & Conditional Logic | [View Solution](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet/README.md) |
-| `9642` | **Find The Number Of Unique Properties** | 🔴 `Hard` | Airbnb | Data Transformation & Analytics | [View Solution](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties.md) |
+| `9642` | **Find The Number Of Unique Properties** | 🔴 `Hard` | Airbnb | Data Transformation & Analytics | [View Solution](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties/README.md) |
 | `9650` | **Top 10 Songs 2010** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](002%20Medium/9650%20top%2010%20songs%202010/README.md) |
 | `9653` | **Macbookpro User Event Count** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9653%20macbookpro%20user%20event%20count/README.md) |
 | `9669` | **Count The Number Of Speakers Per Each Language** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9669%20count%20the%20number%20of%20speakers%20per%20each%20language/README.md) |
