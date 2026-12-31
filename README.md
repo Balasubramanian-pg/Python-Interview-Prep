@@ -652,7 +652,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 9818 - File Contents Shuffle](PySpark/003%20Hard/9818.%20File%20Contents%20Shuffle/README.md)
 - [StrataScratch Question ID: 9823 - Common Letters](PySpark/003%20Hard/9823.%20Common%20Letters/README.md)
 - [StrataScratch Question ID: 9897 - Highest Salary In Department](PySpark/003%20Hard/9897.%20Highest%20Salary%20In%20Department/README.md)
-- [StrataScratch Question ID: 9900 - Median Salary](PySpark/003%20Hard/9900%20median%20salary/README.md)
+- [StrataScratch Question ID: 9900 - Median Salary](PySpark/003%20Hard/9900.%20Median%20Salary/README.md)
 - [StrataScratch Question ID: 9908 - Customer Orders And Details](PySpark/003%20Hard/9908%20customer%20orders%20and%20details/README.md)
 - [StrataScratch Question ID: 9942 - Largest Olympics](PySpark/003%20Hard/9942%20largest%20olympics/README.md)
 
