@@ -50,3 +50,7 @@ ConsecutiveFlags AS (
 )
 -- The ConsecutiveFlags CTE identifies where a potential consecutive increasing sequence is broken.
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
