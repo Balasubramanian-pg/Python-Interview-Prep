@@ -19,4 +19,6 @@ Return `player_id`, `player_name`, and `grand_slams_count` in any order.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Unpivot the four tournament winner columns with `UNION ALL`, join to `Players`, and count wins per player.
