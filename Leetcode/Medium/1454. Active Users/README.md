@@ -47,3 +47,9 @@ GROUP BY a.id, a.name, c.date_group
 HAVING COUNT(*) >= 5
 ORDER BY a.id;
 ```
+
+### Edge Cases & Review Notes
+
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Keep row-level filters in `WHERE` and group-level filters in `HAVING`.
+- Confirm tie-breaker sort columns and directions match the specification.
