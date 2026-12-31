@@ -62,3 +62,8 @@ WHERE sm.product_cnt >= 3
   AND sm.most_exp_qty < sm.cheapest_qty
 ORDER BY imbalance_ratio DESC, s.store_name ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Check `product_cnt >= 3` before reporting a store.
+- Guard against division by zero if `most_exp_qty` can be `0`.
