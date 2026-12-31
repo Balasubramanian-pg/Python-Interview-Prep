@@ -20,4 +20,6 @@ Return `content_id`, `original_text`, and `converted_text`.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Split `content_text` into words using a recursive CTE, transform each word (skipping words starting with non-letters, capitalizing each hyphen-delimited part otherwise), and reassemble with `GROUP_CONCAT`.
