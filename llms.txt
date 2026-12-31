@@ -269,7 +269,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [1070. Product Sales Analysis Iii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1070.%20Product%20Sales%20Analysis%20III/README.md)
 - [1077. Project Employees Iii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1077.%20Project%20Employees%20III/README.md)
 - [1098. Unpopular Books](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1098.%20Unpopular%20Books/README.md)
-- [1107. New Users Daily Count](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1107.%20New%20Users%20Daily%20Count.md)
+- [1107. New Users Daily Count](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1107.%20New%20Users%20Daily%20Count/README.md)
 - [1112. Highest Grade For Each Student](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1112.%20Highest%20Grade%20For%20Each%20Student.md)
 - [1126. Active Businesses](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1126.%20Active%20Businesses.md)
 - [1132. Reported Posts Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1132.%20Reported%20Posts%20II.md)
