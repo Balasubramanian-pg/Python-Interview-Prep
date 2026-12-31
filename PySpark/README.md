@@ -88,7 +88,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9613]` **Find The Date With The Highest Opening Stock Price**](002%20Medium/9613.%20Find%20The%20Date%20With%20The%20Highest%20Opening%20Stock%20Price/README.md) — *Medium* (Aggregations & Grouping)
 - [`[9614]` **Find The Average Difference Between Booking And Check-in Dates**](001%20Easy/9614.%20Find%20The%20Average%20Difference%20Between%20Booking%20And%20Ch/README.md) — *Easy* (Aggregations & Grouping)
 - [`[9615]` **Solo Apartment Search**](001%20Easy/9615.%20Solo%20Apartment%20Search/README.md) — *Easy* (Aggregations & Grouping)
-- [`[9650]` **Top 10 Songs 2010**](002%20Medium/9650%20top%2010%20songs%202010/README.md) — *Medium* (Date & Time Analytics)
+- [`[9650]` **Top 10 Songs 2010**](002%20Medium/9650.%20Top%2010%20Songs%202010/README.md) — *Medium* (Date & Time Analytics)
 - [`[9653]` **Macbookpro User Event Count**](001%20Easy/9653.%20Macbookpro%20User%20Event%20Count/README.md) — *Easy* (Aggregations & Grouping)
 - [`[9669]` **Count The Number Of Speakers Per Each Language**](001%20Easy/9669.%20Count%20The%20Number%20Of%20Speakers%20Per%20Each%20Language/README.md) — *Easy* (Joins & Relational Data)
 - [`[9672]` **Count The Unique Origin Airports**](001%20Easy/9672.%20Count%20The%20Unique%20Origin%20Airports/README.md) — *Easy* (Data Transformation & Analytics)
@@ -369,7 +369,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9610]` **Find Students At Median Writing**](002%20Medium/9610.%20Find%20Students%20At%20Median%20Writing/README.md) — *Medium* (Tech Industry)
 - [`[9624]` **Accommodates-to-bed Ratio**](003%20Hard/9624%20accommodates%20to%20bed%20ratio/README.md) — *Hard* (Airbnb)
 - [`[9628]` **Reviews Bins On Reviews Number**](003%20Hard/9628%20reviews%20bins%20on%20reviews%20number/README.md) — *Hard* (Airbnb)
-- [`[9650]` **Top 10 Songs 2010**](002%20Medium/9650%20top%2010%20songs%202010/README.md) — *Medium* (Tech Industry)
+- [`[9650]` **Top 10 Songs 2010**](002%20Medium/9650.%20Top%2010%20Songs%202010/README.md) — *Medium* (Tech Industry)
 - [`[9817]` **Count Occurrences Of Words In Drafts**](002%20Medium/9817%20count%20occurrences%20of%20words%20in%20drafts/README.md) — *Medium* (Google)
 - [`[10004]` **Find All Lyft Rides Which Happened On Rainy Days Before Noon**](001%20Easy/10004.%20Find%20All%20Lyft%20Rides%20Which%20Happened%20On%20Rainy%20Days%20B/README.md) — *Easy* (Lyft)
 - [`[10061]` **Popularity Of Hack**](001%20Easy/10061.%20Popularity%20Of%20Hack/README.md) — *Easy* (Meta / Facebook)
@@ -450,7 +450,7 @@ Essential reading for senior data engineering technical rounds:
 | `9633` | **City With Most Amenities** | 🔴 `Hard` | Airbnb | Aggregations & Grouping | [View Solution](003%20Hard/9633%20city%20with%20most%20amenities/README.md) |
 | `9636` | **Cheapest Neighborhoods With Real Beds And Internet** | 🔴 `Hard` | Airbnb | Filtering & Conditional Logic | [View Solution](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet/README.md) |
 | `9642` | **Find The Number Of Unique Properties** | 🔴 `Hard` | Airbnb | Data Transformation & Analytics | [View Solution](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties/README.md) |
-| `9650` | **Top 10 Songs 2010** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](002%20Medium/9650%20top%2010%20songs%202010/README.md) |
+| `9650` | **Top 10 Songs 2010** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](002%20Medium/9650.%20Top%2010%20Songs%202010/README.md) |
 | `9653` | **Macbookpro User Event Count** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9653.%20Macbookpro%20User%20Event%20Count/README.md) |
 | `9669` | **Count The Number Of Speakers Per Each Language** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9669.%20Count%20The%20Number%20Of%20Speakers%20Per%20Each%20Language/README.md) |
 | `9672` | **Count The Unique Origin Airports** | 🟢 `Easy` | Tech Industry | Data Transformation & Analytics | [View Solution](001%20Easy/9672.%20Count%20The%20Unique%20Origin%20Airports/README.md) |
