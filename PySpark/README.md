@@ -95,7 +95,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9680]` **Most Profitable Companies**](003%20Hard/9680%20most%20profitable%20companies.md) — *Hard* (Data Transformation & Analytics)
 - [`[9712]` **Find The First And Last Times The Maximum Score Was Awarded**](002%20Medium/9712%20find%20the%20first%20and%20last%20times%20the%20maximum%20score%20wa/README.md) — *Medium* (Aggregations & Grouping)
 - [`[9762]` **Find The Day Of The Week That Most People Check In**](002%20Medium/9762%20find%20the%20day%20of%20the%20week%20that%20most%20people%20check%20in/README.md) — *Medium* (Aggregations & Grouping)
-- [`[9782]` **Customer Revenue In March**](002%20Medium/9782%20customer%20revenue%20in%20march.md) — *Medium* (Aggregations & Grouping)
+- [`[9782]` **Customer Revenue In March**](002%20Medium/9782%20customer%20revenue%20in%20march/README.md) — *Medium* (Aggregations & Grouping)
 - [`[9845]` **April Admin Employees**](001%20Easy/9845%20april%20admin%20employees/README.md) — *Easy* (Joins & Relational Data)
 - [`[9847]` **Workers By Department Since April**](001%20Easy/9847%20workers%20by%20department%20since%20april/README.md) — *Easy* (Joins & Relational Data)
 - [`[9870]` **Highest Salary**](002%20Medium/9870%20highest%20salary.md) — *Medium* (Aggregations & Grouping)
@@ -287,7 +287,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9653]` **Macbookpro User Event Count**](001%20Easy/9653%20macbookpro%20user%20event%20count/README.md) — *Easy* (Tech Industry)
 - [`[9712]` **Find The First And Last Times The Maximum Score Was Awarded**](002%20Medium/9712%20find%20the%20first%20and%20last%20times%20the%20maximum%20score%20wa/README.md) — *Medium* (Tech Industry)
 - [`[9762]` **Find The Day Of The Week That Most People Check In**](002%20Medium/9762%20find%20the%20day%20of%20the%20week%20that%20most%20people%20check%20in/README.md) — *Medium* (Tech Industry)
-- [`[9782]` **Customer Revenue In March**](002%20Medium/9782%20customer%20revenue%20in%20march.md) — *Medium* (Tech Industry)
+- [`[9782]` **Customer Revenue In March**](002%20Medium/9782%20customer%20revenue%20in%20march/README.md) — *Medium* (Tech Industry)
 - [`[9814]` **Counting Instances In Text**](003%20Hard/9814%20counting%20instances%20in%20text.md) — *Hard* (Google)
 - [`[9870]` **Highest Salary**](002%20Medium/9870%20highest%20salary.md) — *Medium* (Tech Industry)
 - [`[9895]` **Duplicate Emails**](001%20Easy/9895%20duplicate%20emails/README.md) — *Easy* (Tech Industry)
@@ -458,7 +458,7 @@ Essential reading for senior data engineering technical rounds:
 | `9712` | **Find The First And Last Times The Maximum Score Was Awarded** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9712%20find%20the%20first%20and%20last%20times%20the%20maximum%20score%20wa/README.md) |
 | `9762` | **Find The Day Of The Week That Most People Check In** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9762%20find%20the%20day%20of%20the%20week%20that%20most%20people%20check%20in/README.md) |
 | `9781` | **Processed Ticket Rate By Type** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/9781%20processed%20ticket%20rate%20by%20type/README.md) |
-| `9782` | **Customer Revenue In March** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9782%20customer%20revenue%20in%20march.md) |
+| `9782` | **Customer Revenue In March** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9782%20customer%20revenue%20in%20march/README.md) |
 | `9791` | **Views Per Keyword** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/9791%20views%20per%20keyword.md) |
 | `9794` | **Words With Two Vowels** | 🔴 `Hard` | Google | Data Transformation & Analytics | [View Solution](003%20Hard/9794%20words%20with%20two%20vowels.md) |
 | `9814` | **Counting Instances In Text** | 🔴 `Hard` | Google | Aggregations & Grouping | [View Solution](003%20Hard/9814%20counting%20instances%20in%20text.md) |
