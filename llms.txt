@@ -506,7 +506,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [StrataScratch Question ID: 10354 - Most Profitable Companies](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/10354.%20Most%20Profitable%20Companies/README.md)
 - [StrataScratch Question ID: 10548 - Top Actor Ratings By Genre](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/10548.%20Top%20Actor%20Ratings%20By%20Genre/README.md)
 - [StrataScratch Question ID: 2000 - Variable Vs Fixed Rates](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/2000.%20Variable%20Vs%20Fixed%20Rates/README.md)
-- [StrataScratch Question ID: 2002 - Submission Types](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/2002%20submission%20types/README.md)
+- [StrataScratch Question ID: 2002 - Submission Types](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/2002.%20Submission%20Types/README.md)
 - [StrataScratch Question ID: 2003 - Recent Refinance Submissions](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/2003%20recent%20refinance%20submissions/README.md)
 - [StrataScratch Question ID: 2004 - Number Of Comments Per User In Past 30 Days](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/2004%20number%20of%20comments%20per%20user%20in%20past%2030%20days/README.md)
 - [StrataScratch Question ID: 2005 - Share Of Active Users](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/2005%20share%20of%20active%20users/README.md)
