@@ -55,3 +55,7 @@ FROM
 JOIN
     TaxRates t ON s.company_id = t.company_id
 ```
+
+### Edge Cases & Review Notes
+
+- Check rounding precision and guard against division by zero on empty groups.
