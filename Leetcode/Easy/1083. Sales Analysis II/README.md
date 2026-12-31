@@ -30,3 +30,7 @@ LEFT JOIN (
 WHERE p1.product_name = 'S8'
 AND iPhone_buyers.buyer_id IS NULL;
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
