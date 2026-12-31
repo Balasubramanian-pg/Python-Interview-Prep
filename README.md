@@ -459,7 +459,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2701. Consecutive Transactions With Increasing Amounts](Leetcode/Hard/2701.%20Consecutive%20Transactions%20with%20Increasing%20Amounts/README.md)
 - [2720. Popularity Percentage](Leetcode/Hard/2720.%20Popularity%20Percentage/README.md)
 - [2752. Customers With Maximum Number Of Transactions On Consecutive Days](Leetcode/Hard/2752.%20Customers%20with%20Maximum%20Number%20of%20Transactions%20on%20Consecutive%20Days/README.md)
-- [2793. Status Of Flight Tickets](Leetcode/Hard/2793.%20Status%20of%20Flight%20Tickets.md)
+- [2793. Status Of Flight Tickets](Leetcode/Hard/2793.%20Status%20of%20Flight%20Tickets/README.md)
 - [2991. Top Three Wineries](Leetcode/Hard/2991.%20Top%20Three%20Wineries.md)
 - [2994. Friday Purchases Ii](Leetcode/Hard/2994.%20Friday%20Purchases%20II.md)
 - [2995. Viewers Turned Streamers](Leetcode/Hard/2995.%20Viewers%20Turned%20Streamers.md)
