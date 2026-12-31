@@ -403,7 +403,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [608. Tree Node](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/608.%20Tree%20Node/README.md)
 - [612. Shortest Distance In A Plane](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/612.%20Shortest%20Distance%20in%20a%20Plane/README.md)
 - [614. Second Degree Follower](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/614.%20Second%20Degree%20Follower/README.md)
-- [626. Exchange Seats](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/626.%20Exchange%20Seats.md)
+- [626. Exchange Seats](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/626.%20Exchange%20Seats/README.md)
 
 ### [PySpark](https://github.com/Balasubramanian-pg/Python-Interview-Prep/tree/main/PySpark)
 
