@@ -35,3 +35,8 @@ WHERE ip NOT REGEXP '^(0|[1-9][0-9]?|1[0-9]{2}|2[0-4][0-9]|25[0-5])(\.(0|[1-9][0
 GROUP BY ip
 ORDER BY invalid_count DESC, ip DESC;
 ```
+
+### Edge Cases & Review Notes
+
+- Regex explicitly rejects leading zeros (like `01`), octets `> 255`, and addresses with fewer or more than 4 octets.
+- Sort both `invalid_count` and `ip` in descending order.
