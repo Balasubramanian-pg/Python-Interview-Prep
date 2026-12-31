@@ -20,3 +20,23 @@ Let's break this down into steps:
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, table joins to combine related entities, `GROUP BY` aggregation, `DISTINCT` to eliminate duplicates.
+
+### Reference SQL Solution
+
+```sql
+WITH order_stats AS (
+    SELECT
+        order_id,
+        SUM(quantity) / COUNT(*) AS avg_quantity,
+        MAX(quantity) AS max_quantity
+    FROM OrdersDetails
+    GROUP BY order_id
+)
+SELECT DISTINCT o1.order_id
+FROM order_stats o1
+JOIN order_stats o2
+WHERE o1.max_quantity > ALL (
+    SELECT avg_quantity
+    FROM order_stats
+)
+```
