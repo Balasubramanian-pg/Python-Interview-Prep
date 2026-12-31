@@ -21,3 +21,39 @@ Table: `TeamStats`
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH PointsRank AS (
+    SELECT
+        team_id,
+        team_name,
+        (wins * 3) + (draws * 1) + (losses * 0) AS points,
+        RANK() OVER (ORDER BY (wins * 3) + (draws * 1) + (losses * 0) DESC) AS position
+    FROM
+        TeamStats
+),
+TierAssign AS (
+    SELECT
+        team_name,
+        points,
+        position,
+        NTILE(3) OVER (ORDER BY points DESC) AS tier_num
+    FROM
+        PointsRank
+)
+SELECT
+    team_name,
+    points,
+    position,
+    CASE tier_num
+        WHEN 1 THEN 'Tier 1'
+        WHEN 2 THEN 'Tier 2'
+        WHEN 3 THEN 'Tier 3'
+    END AS tier
+FROM
+    TierAssign
+ORDER BY
+    points DESC, team_name ASC;
+```
