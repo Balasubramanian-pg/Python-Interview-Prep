@@ -55,3 +55,7 @@ WHERE
     num = next_num
     AND num = next_next_num;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
