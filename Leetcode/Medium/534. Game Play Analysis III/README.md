@@ -14,3 +14,21 @@ Date: 2025-07-29
 ### Approach
 
 The reference SQL query solves this problem using `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+        player_id,
+        event_date,
+        SUM(games_played) OVER (
+            PARTITION BY player_id
+            ORDER BY event_date
+            ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW
+        ) AS games_played_so_far
+    FROM
+        Activity
+    ORDER BY
+        player_id,
+        event_date;
+```
