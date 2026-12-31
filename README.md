@@ -187,7 +187,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1607. Sellers With No Sales](Leetcode/Easy/1607.%20Sellers%20With%20No%20Sales/README.md)
 - [1623. All Valid Triplets That Can Represent A Country](Leetcode/Easy/1623.%20All%20Valid%20Triplets%20That%20Can%20Represent%20a%20Country/README.md)
 - [1633. Percentage Of Users Attended A Contest](Leetcode/Easy/1633.%20Percentage%20of%20Users%20Attended%20a%20Contest/README.md)
-- [1661. Average Time Of Process Per Machine](Leetcode/Easy/1661.%20Average%20Time%20of%20Process%20per%20Machine.md)
+- [1661. Average Time Of Process Per Machine](Leetcode/Easy/1661.%20Average%20Time%20of%20Process%20per%20Machine/README.md)
 - [1667. Fix Names In A Table](Leetcode/Easy/1667.%20Fix%20Names%20in%20a%20Table.md)
 - [1677. Product'S Worth Over Invoices](Leetcode/Easy/1677.%20Product%27s%20Worth%20Over%20Invoices.md)
 - [1683. Invalid Tweets](Leetcode/Easy/1683.%20Invalid%20Tweets.md)
