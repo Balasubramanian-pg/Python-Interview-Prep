@@ -158,7 +158,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9628]` **Reviews Bins On Reviews Number**](003%20Hard/9628%20reviews%20bins%20on%20reviews%20number/README.md) — *Hard* (Date & Time Analytics)
 - [`[9632]` **Host Popularity Rental Prices**](002%20Medium/9632%20host%20popularity%20rental%20prices/README.md) — *Medium* (Aggregations & Grouping)
 - [`[9633]` **City With Most Amenities**](003%20Hard/9633%20city%20with%20most%20amenities/README.md) — *Hard* (Aggregations & Grouping)
-- [`[9636]` **Cheapest Neighborhoods With Real Beds And Internet**](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet.md) — *Hard* (Filtering & Conditional Logic)
+- [`[9636]` **Cheapest Neighborhoods With Real Beds And Internet**](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet/README.md) — *Hard* (Filtering & Conditional Logic)
 - [`[9642]` **Find The Number Of Unique Properties**](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties.md) — *Hard* (Data Transformation & Analytics)
 - [`[10073]` **Favorite Host Nationality**](002%20Medium/10073%20favorite%20host%20nationality/README.md) — *Medium* (Data Transformation & Analytics)
 - [`[10078]` **Matching Similar Hosts And Guests**](002%20Medium/10078%20matching%20similar%20hosts%20and%20guests/README.md) — *Medium* (Joins & Relational Data)
@@ -382,7 +382,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2007]` **Rank Variance Per Country**](003%20Hard/2007%20rank%20variance%20per%20country/README.md) — *Hard* (Meta / Facebook)
 - [`[2036]` **Lowest Revenue Generated Restaurants**](003%20Hard/2036%20lowest%20revenue%20generated%20restaurants/README.md) — *Hard* (DoorDash)
 - [`[2079]` **City With Most Customers**](003%20Hard/2079%20city%20with%20most%20customers/README.md) — *Hard* (Lyft)
-- [`[9636]` **Cheapest Neighborhoods With Real Beds And Internet**](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet.md) — *Hard* (Airbnb)
+- [`[9636]` **Cheapest Neighborhoods With Real Beds And Internet**](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet/README.md) — *Hard* (Airbnb)
 - [`[10315]` **Cities With The Most Expensive Homes**](002%20Medium/10315%20cities%20with%20the%20most%20expensive%20homes/README.md) — *Medium* (Tech Industry)
 
 ### String & Text Processing (1 Questions)
@@ -448,7 +448,7 @@ Essential reading for senior data engineering technical rounds:
 | `9628` | **Reviews Bins On Reviews Number** | 🔴 `Hard` | Airbnb | Date & Time Analytics | [View Solution](003%20Hard/9628%20reviews%20bins%20on%20reviews%20number/README.md) |
 | `9632` | **Host Popularity Rental Prices** | 🟡 `Medium` | Airbnb | Aggregations & Grouping | [View Solution](002%20Medium/9632%20host%20popularity%20rental%20prices/README.md) |
 | `9633` | **City With Most Amenities** | 🔴 `Hard` | Airbnb | Aggregations & Grouping | [View Solution](003%20Hard/9633%20city%20with%20most%20amenities/README.md) |
-| `9636` | **Cheapest Neighborhoods With Real Beds And Internet** | 🔴 `Hard` | Airbnb | Filtering & Conditional Logic | [View Solution](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet.md) |
+| `9636` | **Cheapest Neighborhoods With Real Beds And Internet** | 🔴 `Hard` | Airbnb | Filtering & Conditional Logic | [View Solution](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet/README.md) |
 | `9642` | **Find The Number Of Unique Properties** | 🔴 `Hard` | Airbnb | Data Transformation & Analytics | [View Solution](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties.md) |
 | `9650` | **Top 10 Songs 2010** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](002%20Medium/9650%20top%2010%20songs%202010/README.md) |
 | `9653` | **Macbookpro User Event Count** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9653%20macbookpro%20user%20event%20count/README.md) |
