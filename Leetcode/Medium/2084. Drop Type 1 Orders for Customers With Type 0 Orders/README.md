@@ -33,3 +33,8 @@ WHERE order_type = 0
        WHERE order_type = 0
    ));
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
