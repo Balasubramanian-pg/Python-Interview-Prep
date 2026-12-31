@@ -168,7 +168,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2052]` **User Growth Rate**](003%20Hard/2052.%20User%20Growth%20Rate/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[2053]` **Retention Rate**](003%20Hard/2053.%20Retention%20Rate/README.md) — *Hard* (Window Functions & Ranking)
 - [`[2054]` **Consecutive Days**](003%20Hard/2054.%20Consecutive%20Days/README.md) — *Hard* (Window Functions & Ranking)
-- [`[2063]` **Change Of Currency Exchange Rates**](003%20Hard/2063%20change%20of%20currency%20exchange%20rates/README.md) — *Hard* (Date & Time Analytics)
+- [`[2063]` **Change Of Currency Exchange Rates**](003%20Hard/2063.%20Change%20Of%20Currency%20Exchange%20Rates/README.md) — *Hard* (Date & Time Analytics)
 - [`[9905]` **Highest Target Under Manager**](001%20Easy/9905.%20Highest%20Target%20Under%20Manager/README.md) — *Easy* (Aggregations & Grouping)
 - [`[10077]` **Income By Title And Gender**](002%20Medium/10077.%20Income%20By%20Title%20And%20Gender/README.md) — *Medium* (Joins & Relational Data)
 - [`[10182]` **Number Of Streets Per Zip Code**](002%20Medium/10182.%20Number%20Of%20Streets%20Per%20Zip%20Code/README.md) — *Medium* (Aggregations & Grouping)
@@ -364,7 +364,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2035]` **Avg Order Cost During Rush Hours**](003%20Hard/2035.%20Avg%20Order%20Cost%20During%20Rush%20Hours/README.md) — *Hard* (DoorDash)
 - [`[2057]` **Weight For First Shipment**](003%20Hard/2057.%20Weight%20For%20First%20Shipment/README.md) — *Hard* (Amazon)
 - [`[2059]` **Player With Longest Streak**](003%20Hard/2059.%20Player%20With%20Longest%20Streak/README.md) — *Hard* (Tech Industry)
-- [`[2063]` **Change Of Currency Exchange Rates**](003%20Hard/2063%20change%20of%20currency%20exchange%20rates/README.md) — *Hard* (Salesforce)
+- [`[2063]` **Change Of Currency Exchange Rates**](003%20Hard/2063.%20Change%20Of%20Currency%20Exchange%20Rates/README.md) — *Hard* (Salesforce)
 - [`[2163]` **Sorting Movies By Duration Time**](002%20Medium/2163.%20Sorting%20Movies%20By%20Duration%20Time/README.md) — *Medium* (Netflix)
 - [`[9610]` **Find Students At Median Writing**](002%20Medium/9610.%20Find%20Students%20At%20Median%20Writing/README.md) — *Medium* (Tech Industry)
 - [`[9624]` **Accommodates-to-bed Ratio**](003%20Hard/9624%20accommodates%20to%20bed%20ratio/README.md) — *Hard* (Airbnb)
@@ -426,7 +426,7 @@ Essential reading for senior data engineering technical rounds:
 | `2059` | **Player With Longest Streak** | 🔴 `Hard` | Tech Industry | Date & Time Analytics | [View Solution](003%20Hard/2059.%20Player%20With%20Longest%20Streak/README.md) |
 | `2060` | **Manager Of The Largest Department** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2060.%20Manager%20Of%20The%20Largest%20Department/README.md) |
 | `2062` | **Questions In Second Quarter** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/2062.%20Questions%20In%20Second%20Quarter/README.md) |
-| `2063` | **Change Of Currency Exchange Rates** | 🔴 `Hard` | Salesforce | Date & Time Analytics | [View Solution](003%20Hard/2063%20change%20of%20currency%20exchange%20rates/README.md) |
+| `2063` | **Change Of Currency Exchange Rates** | 🔴 `Hard` | Salesforce | Date & Time Analytics | [View Solution](003%20Hard/2063.%20Change%20Of%20Currency%20Exchange%20Rates/README.md) |
 | `2072` | **Active Users Per Platform** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/2072.%20Active%20Users%20Per%20Platform/README.md) |
 | `2075` | **Homework Results** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2075%20homework%20results/README.md) |
 | `2079` | **City With Most Customers** | 🔴 `Hard` | Lyft | Filtering & Conditional Logic | [View Solution](003%20Hard/2079%20city%20with%20most%20customers/README.md) |

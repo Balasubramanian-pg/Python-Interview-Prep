@@ -636,7 +636,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 2059 - Player With Longest Streak](PySpark/003%20Hard/2059.%20Player%20With%20Longest%20Streak/README.md)
 - [StrataScratch Question ID: 2060 - Manager Of The Largest Department](PySpark/003%20Hard/2060.%20Manager%20Of%20The%20Largest%20Department/README.md)
 - [StrataScratch Question ID: 2062 - Questions In Second Quarter](PySpark/003%20Hard/2062.%20Questions%20In%20Second%20Quarter/README.md)
-- [StrataScratch Question ID: 2063 - Change Of Currency Exchange Rates](PySpark/003%20Hard/2063%20change%20of%20currency%20exchange%20rates/README.md)
+- [StrataScratch Question ID: 2063 - Change Of Currency Exchange Rates](PySpark/003%20Hard/2063.%20Change%20Of%20Currency%20Exchange%20Rates/README.md)
 - [StrataScratch Question ID: 2075 - Homework Results](PySpark/003%20Hard/2075%20homework%20results/README.md)
 - [StrataScratch Question ID: 2079 - City With Most Customers](PySpark/003%20Hard/2079%20city%20with%20most%20customers/README.md)
 - [StrataScratch Question ID: 2136 - Customer Tracking](PySpark/003%20Hard/2136%20customer%20tracking/README.md)
