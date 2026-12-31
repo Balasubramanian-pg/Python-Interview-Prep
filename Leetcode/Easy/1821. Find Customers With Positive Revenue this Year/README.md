@@ -15,4 +15,6 @@ This problem asks us to find customer_ids who had positive revenue specifically 
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query filters and projects the required columns directly from the source table(s).
