@@ -400,7 +400,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [585. Investments In 2016](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/585.%20Investments%20in%202016/README.md)
 - [602. Friend Requests Ii. Friend Requests Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/602.%20Friend%20Requests%20II.%20Friend%20Requests%20II/README.md)
 - [602. Friend Requests Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/602.%20Friend%20Requests%20II/README.md)
-- [608. Tree Node](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/608.%20Tree%20Node.md)
+- [608. Tree Node](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/608.%20Tree%20Node/README.md)
 - [612. Shortest Distance In A Plane](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/612.%20Shortest%20Distance%20in%20a%20Plane.md)
 - [614. Second Degree Follower](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/614.%20Second%20Degree%20Follower.md)
 - [626. Exchange Seats](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/626.%20Exchange%20Seats.md)
