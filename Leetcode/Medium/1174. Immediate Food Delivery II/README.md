@@ -20,3 +20,19 @@ Return `immediate_percentage`.
 ### Approach
 
 Filter `Delivery` to each customer's earliest `order_date` using a tuple subquery, then compute the percentage of immediate orders rounded to 2 decimal places.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    ROUND(
+        100.0 * AVG(order_date = customer_pref_delivery_date),
+        2
+    ) AS immediate_percentage
+FROM Delivery
+WHERE (customer_id, order_date) IN (
+    SELECT customer_id, MIN(order_date)
+    FROM Delivery
+    GROUP BY customer_id
+);
+```
