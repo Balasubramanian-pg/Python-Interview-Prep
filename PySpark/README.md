@@ -62,7 +62,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2002]` **Submission Types**](003%20Hard/2002%20submission%20types/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[2003]` **Recent Refinance Submissions**](003%20Hard/2003%20recent%20refinance%20submissions/README.md) — *Hard* (Joins & Relational Data)
 - [`[2012]` **Viewers Turned Streamers**](003%20Hard/2012%20viewers%20turned%20streamers/README.md) — *Hard* (Data Transformation & Analytics)
-- [`[2018]` **Inactive Free Users**](003%20Hard/2018%20inactive%20free%20users.md) — *Hard* (Date & Time Analytics)
+- [`[2018]` **Inactive Free Users**](003%20Hard/2018%20inactive%20free%20users/README.md) — *Hard* (Date & Time Analytics)
 - [`[2019]` **Top 2 Users With Most Calls**](003%20Hard/2019%20top%202%20users%20with%20most%20calls.md) — *Hard* (Data Transformation & Analytics)
 - [`[2024]` **Unique Users Per Client Per Month**](001%20Easy/2024%20unique%20users%20per%20client%20per%20month/README.md) — *Easy* (Aggregations & Grouping)
 - [`[2029]` **Most Popular Client For Calls**](003%20Hard/2029%20most%20popular%20client%20for%20calls.md) — *Hard* (Joins & Relational Data)
@@ -360,7 +360,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10553]` **Finding Purchases**](002%20Medium/10553%20finding%20purchases/README.md) — *Medium* (Amazon)
 
 ### Date & Time Analytics (17 Questions)
-- [`[2018]` **Inactive Free Users**](003%20Hard/2018%20inactive%20free%20users.md) — *Hard* (Tech Industry)
+- [`[2018]` **Inactive Free Users**](003%20Hard/2018%20inactive%20free%20users/README.md) — *Hard* (Tech Industry)
 - [`[2035]` **Avg Order Cost During Rush Hours**](003%20Hard/2035%20avg%20order%20cost%20during%20rush%20hours.md) — *Hard* (DoorDash)
 - [`[2057]` **Weight For First Shipment**](003%20Hard/2057%20weight%20for%20first%20shipment.md) — *Hard* (Amazon)
 - [`[2059]` **Player With Longest Streak**](003%20Hard/2059%20player%20with%20longest%20streak.md) — *Hard* (Tech Industry)
@@ -405,7 +405,7 @@ Essential reading for senior data engineering technical rounds:
 | `2006` | **Users Activity Per Month Day** | 🟢 `Easy` | Meta / Facebook | Aggregations & Grouping | [View Solution](001%20Easy/2006%20users%20activity%20per%20month%20day/README.md) |
 | `2007` | **Rank Variance Per Country** | 🔴 `Hard` | Meta / Facebook | Filtering & Conditional Logic | [View Solution](003%20Hard/2007%20rank%20variance%20per%20country/README.md) |
 | `2012` | **Viewers Turned Streamers** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2012%20viewers%20turned%20streamers/README.md) |
-| `2018` | **Inactive Free Users** | 🔴 `Hard` | Tech Industry | Date & Time Analytics | [View Solution](003%20Hard/2018%20inactive%20free%20users.md) |
+| `2018` | **Inactive Free Users** | 🔴 `Hard` | Tech Industry | Date & Time Analytics | [View Solution](003%20Hard/2018%20inactive%20free%20users/README.md) |
 | `2019` | **Top 2 Users With Most Calls** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2019%20top%202%20users%20with%20most%20calls.md) |
 | `2024` | **Unique Users Per Client Per Month** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/2024%20unique%20users%20per%20client%20per%20month/README.md) |
 | `2029` | **Most Popular Client For Calls** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](003%20Hard/2029%20most%20popular%20client%20for%20calls.md) |
