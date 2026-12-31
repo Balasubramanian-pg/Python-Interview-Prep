@@ -2,3 +2,23 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 1517. Find Users With Valid E-Mails
+
+## Valid Email Identification Using Regular Expressions
+
+## Overview
+
+> [!NOTE]  
+> This problem demonstrates the use of regular expressions in SQL to validate email addresses against specific pattern requirements.
+
+## 1. Problem Description
+
+### 1.1 Table Structure
+
+> [!TIP]  
+> The Users table contains user information including their email addresses, some of which may be invalid.
+
+## Solution
+
+*Solution coming soon.*
