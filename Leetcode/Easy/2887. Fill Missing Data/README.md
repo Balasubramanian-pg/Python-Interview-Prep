@@ -14,3 +14,13 @@ Given a pandas `DataFrame` named `products` with columns `name`, `quantity`, and
 ### Approach
 
 Use `fillna(0)` on the `quantity` column to replace missing entries with `0`.
+
+### Python (Pandas) Solution
+
+```python
+import pandas as pd
+
+def fillMissingValues(products: pd.DataFrame) -> pd.DataFrame:
+    products['quantity'] = products['quantity'].fillna(0)
+    return products
+```
