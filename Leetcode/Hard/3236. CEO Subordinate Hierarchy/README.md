@@ -71,3 +71,7 @@ CROSS JOIN
 ORDER BY
     h.hierarchy_level ASC, h.subordinate_id ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
