@@ -17,4 +17,6 @@ Return `id` and `student`, ordered by `id ASC`.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using `CASE WHEN` conditional logic, `ORDER BY` to match required output ordering.
