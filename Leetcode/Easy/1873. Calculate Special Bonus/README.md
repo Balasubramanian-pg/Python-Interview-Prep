@@ -2,3 +2,17 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 1873. Calculate Special Bonus
+
+## Calculating Employee Bonuses
+
+To solve this problem, I need to calculate bonuses for employees based on two conditions:
+
+1. The employee ID must be odd
+2. The employee's name must not start with 'M'  
+    If both conditions are met, the bonus equals the salary; otherwise, it's 0.
+
+## Solution
+
+*Solution coming soon.*
