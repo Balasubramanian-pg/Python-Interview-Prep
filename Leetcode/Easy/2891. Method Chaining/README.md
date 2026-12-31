@@ -26,3 +26,8 @@ def findHeavyAnimals(animals: pd.DataFrame) -> pd.DataFrame:
         .sort_values(by='weight', ascending=False)[['name']]
     )
 ```
+
+### Edge Cases & Review Notes
+
+- Double brackets `[['name']]` return a `DataFrame`, not a `Series`.
+- Strictly greater than `100` excludes animals with `weight == 100`.
