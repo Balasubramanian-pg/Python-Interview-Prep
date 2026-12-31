@@ -22,3 +22,54 @@ Let's build the solution incrementally:
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, outer joins to preserve unmatched rows, `GROUP BY` aggregation, `CASE WHEN` conditional logic, `UNION` to combine result sets, `DISTINCT` to eliminate duplicates, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH months AS (
+    SELECT 1 AS month
+    UNION SELECT 2 UNION SELECT 3 UNION SELECT 4
+    UNION SELECT 5 UNION SELECT 6 UNION SELECT 7 UNION SELECT 8
+    UNION SELECT 9 UNION SELECT 10 UNION SELECT 11 UNION SELECT 12
+),
+available_drivers AS (
+    SELECT
+        m.month,
+        COUNT(d.driver_id) AS available_count
+    FROM
+        months m
+    LEFT JOIN
+        Drivers d ON d.join_date <= LAST_DAY(CONCAT('2020-', m.month, '-01'))
+    GROUP BY
+        m.month
+),
+working_drivers AS (
+    SELECT
+        MONTH(r.requested_at) AS month,
+        COUNT(DISTINCT ar.driver_id) AS working_count
+    FROM
+        Rides r
+    INNER JOIN
+        AcceptedRides ar ON r.ride_id = ar.ride_id
+    WHERE
+        YEAR(r.requested_at) = 2020
+    GROUP BY
+        MONTH(r.requested_at)
+)
+SELECT
+    m.month,
+    ROUND(
+        CASE
+            WHEN COALESCE(ad.available_count, 0) = 0 THEN 0
+            ELSE (COALESCE(wd.working_count, 0) / ad.available_count) * 100
+        END,
+    2) AS working_percentage
+FROM
+    months m
+LEFT JOIN
+    available_drivers ad ON m.month = ad.month
+LEFT JOIN
+    working_drivers wd ON m.month = wd.month
+ORDER BY
+    m.month;
+```
