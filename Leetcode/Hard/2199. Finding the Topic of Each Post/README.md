@@ -24,3 +24,18 @@ Let's build the solution incrementally.
 ### Approach
 
 The reference SQL query solves this problem using outer joins to preserve unmatched rows, `GROUP BY` aggregation, `CASE WHEN` conditional logic, `DISTINCT` to eliminate duplicates, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    Posts.post_id,
+    CASE
+        WHEN GROUP_CONCAT(DISTINCT Keywords.topic_id ORDER BY Keywords.topic_id) IS NULL THEN 'Ambiguous!'
+        ELSE GROUP_CONCAT(DISTINCT Keywords.topic_id ORDER BY Keywords.topic_id)
+    END AS topic
+FROM Posts
+LEFT JOIN Keywords ON
+    LOWER(CONCAT(' ', Posts.content, ' ')) LIKE CONCAT('% ', LOWER(Keywords.word), ' %')
+GROUP BY Posts.post_id
+```
