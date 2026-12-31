@@ -35,3 +35,7 @@ SELECT class FROM (
 ) AS temp
 WHERE student_count >= 5;
 ```
+
+### Edge Cases & Review Notes
+
+- Use `COUNT(DISTINCT ...)` carefully when source tables can contain duplicate rows.
