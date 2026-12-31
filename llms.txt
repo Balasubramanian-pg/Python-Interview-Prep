@@ -210,7 +210,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [1225. Report Contiguous Dates](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/1225.%20Report%20Contiguous%20Dates/README.md)
 - [1336. Number Of Transactions Per Visit](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/1336.%20Number%20of%20Transactions%20per%20Visit/README.md)
 - [1369. Get The Second Most Recent Activity](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/1369.%20Get%20the%20Second%20Most%20Recent%20Activity/README.md)
-- [1384. Total Sales Amount By Year](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/1384.%20Total%20Sales%20Amount%20by%20Year.md)
+- [1384. Total Sales Amount By Year](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/1384.%20Total%20Sales%20Amount%20by%20Year/README.md)
 - [1412. Find The Quiet Students In All Exams](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/1412.%20Find%20the%20Quiet%20Students%20in%20All%20Exams.md)
 - [1479. Sales By Day Of The Week](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/1479.%20Sales%20by%20Day%20of%20the%20Week.md)
 - [1635. Hopper Company Queries I](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/1635.%20Hopper%20Company%20Queries%20I.md)
