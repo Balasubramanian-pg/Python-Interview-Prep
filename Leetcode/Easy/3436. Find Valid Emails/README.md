@@ -36,3 +36,8 @@ WHERE
     AND SUBSTRING_INDEX(email, '@', 1) REGEXP '^[A-Za-z0-9_]+$'
     AND SUBSTRING_INDEX(SUBSTRING_INDEX(email, '@', -1), '.', 1) REGEXP '^[A-Za-z]+$';
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
