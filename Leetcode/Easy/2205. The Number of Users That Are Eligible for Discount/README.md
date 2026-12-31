@@ -19,3 +19,13 @@ We need to count distinct users who meet both conditions.
 ### Approach
 
 The reference SQL query solves this problem using `DISTINCT` to eliminate duplicates.
+
+### Reference SQL Solution
+
+```sql
+SELECT COUNT(DISTINCT user_id) AS user_cnt
+FROM Purchases
+WHERE amount >= minAmount
+AND time_stamp >= startDate
+AND time_stamp < DATE_ADD(endDate, INTERVAL 1 DAY)
+```
