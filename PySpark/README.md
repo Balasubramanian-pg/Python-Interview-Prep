@@ -139,7 +139,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2062]` **Questions In Second Quarter**](003%20Hard/2062%20questions%20in%20second%20quarter/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[9781]` **Processed Ticket Rate By Type**](002%20Medium/9781.%20Processed%20Ticket%20Rate%20By%20Type/README.md) — *Medium* (Joins & Relational Data)
 - [`[9791]` **Views Per Keyword**](003%20Hard/9791%20views%20per%20keyword/README.md) — *Hard* (Data Transformation & Analytics)
-- [`[10046]` **Top 5 States With 5 Star Businesses**](003%20Hard/10046%20top%205%20states%20with%205%20star%20businesses/README.md) — *Hard* (Window Functions & Ranking)
+- [`[10046]` **Top 5 States With 5 Star Businesses**](003%20Hard/10046.%20Top%205%20States%20With%205%20Star%20Businesses/README.md) — *Hard* (Window Functions & Ranking)
 - [`[10049]` **Reviews Of Categories**](002%20Medium/10049.%20Reviews%20Of%20Categories/README.md) — *Medium* (Aggregations & Grouping)
 - [`[10061]` **Popularity Of Hack**](001%20Easy/10061.%20Popularity%20Of%20Hack/README.md) — *Easy* (Date & Time Analytics)
 - [`[10065]` **Find Whether The Number Of Seniors Works At Meta Facebook**](002%20Medium/10065.%20Find%20Whether%20The%20Number%20Of%20Seniors%20Works%20At%20Meta%20F/README.md) — *Medium* (Joins & Relational Data)
@@ -345,7 +345,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2058]` **Total Shipment Weight**](001%20Easy/2058.%20Total%20Shipment%20Weight/README.md) — *Easy* (Tech Industry)
 - [`[2136]` **Customer Tracking**](003%20Hard/2136%20customer%20tracking/README.md) — *Hard* (Amazon)
 - [`[9892]` **Second Highest Salary**](002%20Medium/9892.%20Second%20Highest%20Salary/README.md) — *Medium* (Tech Industry)
-- [`[10046]` **Top 5 States With 5 Star Businesses**](003%20Hard/10046%20top%205%20states%20with%205%20star%20businesses/README.md) — *Hard* (Meta / Facebook)
+- [`[10046]` **Top 5 States With 5 Star Businesses**](003%20Hard/10046.%20Top%205%20States%20With%205%20Star%20Businesses/README.md) — *Hard* (Meta / Facebook)
 - [`[10090]` **Find The Percentage Of Shipable Orders**](002%20Medium/10090.%20Find%20The%20Percentage%20Of%20Shipable%20Orders/README.md) — *Medium* (City of Los Angeles)
 - [`[10148]` **Find The Top 5 Cities With The Most 5 Star Businesses**](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines/README.md) — *Hard* (Tech Industry)
 - [`[10159]` **Ranking Most Active Guests**](002%20Medium/10159.%20Ranking%20Most%20Active%20Guests/README.md) — *Medium* (Airbnb)
@@ -485,7 +485,7 @@ Essential reading for senior data engineering technical rounds:
 | `10006` | **Find The Averag Distance Traveled In Each Hour** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10006.%20Find%20The%20Averag%20Distance%20Traveled%20In%20Each%20Hour/README.md) |
 | `10026` | **Aroma-based Winery Search.** | 🔴 `Hard` | Tech Industry | Aggregations & Grouping | [View Solution](003%20Hard/10026.%20Aroma%20Based%20Winery%20Search/README.md) |
 | `10042` | **Top 3 Wineries In The World** | 🔴 `Hard` | Tech Industry | String & Text Processing | [View Solution](003%20Hard/10042.%20Top%203%20Wineries%20In%20The%20World/README.md) |
-| `10046` | **Top 5 States With 5 Star Businesses** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10046%20top%205%20states%20with%205%20star%20businesses/README.md) |
+| `10046` | **Top 5 States With 5 Star Businesses** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10046.%20Top%205%20States%20With%205%20Star%20Businesses/README.md) |
 | `10049` | **Reviews Of Categories** | 🟡 `Medium` | Meta / Facebook | Aggregations & Grouping | [View Solution](002%20Medium/10049.%20Reviews%20Of%20Categories/README.md) |
 | `10060` | **Top Cool Votes** | 🟡 `Medium` | Yelp | Data Transformation & Analytics | [View Solution](002%20Medium/10060.%20Top%20Cool%20Votes/README.md) |
 | `10061` | **Popularity Of Hack** | 🟢 `Easy` | Meta / Facebook | Date & Time Analytics | [View Solution](001%20Easy/10061.%20Popularity%20Of%20Hack/README.md) |
