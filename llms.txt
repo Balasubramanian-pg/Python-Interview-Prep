@@ -318,7 +318,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [1843. Suspicious Bank Accounts](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1843.%20Suspicious%20Bank%20Accounts/README.md)
 - [1867. Orders With Maximum Quantity Above Average](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1867.%20Orders%20With%20Maximum%20Quantity%20Above%20Average/README.md)
 - [1875. Group Employees Of The Same Salary](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1875.%20Group%20Employees%20of%20the%20Same%20Salary/README.md)
-- [1907. Count Salary Categories](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1907.%20Count%20Salary%20Categories.md)
+- [1907. Count Salary Categories](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1907.%20Count%20Salary%20Categories/README.md)
 - [1934. Confirmation Rate](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1934.%20Confirmation%20Rate.md)
 - [1949. Strong Friendship](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1949.%20Strong%20Friendship.md)
 - [1951. All The Pairs With The Maximum Number Of Common Followers](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1951.%20All%20the%20Pairs%20With%20the%20Maximum%20Number%20of%20Common%20Followers.md)
