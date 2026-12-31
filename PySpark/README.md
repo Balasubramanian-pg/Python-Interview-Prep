@@ -88,7 +88,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9613]` **Find The Date With The Highest Opening Stock Price**](002%20Medium/9613%20find%20the%20date%20with%20the%20highest%20opening%20stock%20price/README.md) — *Medium* (Aggregations & Grouping)
 - [`[9614]` **Find The Average Difference Between Booking And Check-in Dates**](001%20Easy/9614%20find%20the%20average%20difference%20between%20booking%20and%20ch/README.md) — *Easy* (Aggregations & Grouping)
 - [`[9615]` **Solo Apartment Search**](001%20Easy/9615%20solo%20apartment%20search/README.md) — *Easy* (Aggregations & Grouping)
-- [`[9650]` **Top 10 Songs 2010**](002%20Medium/9650%20top%2010%20songs%202010.md) — *Medium* (Date & Time Analytics)
+- [`[9650]` **Top 10 Songs 2010**](002%20Medium/9650%20top%2010%20songs%202010/README.md) — *Medium* (Date & Time Analytics)
 - [`[9653]` **Macbookpro User Event Count**](001%20Easy/9653%20macbookpro%20user%20event%20count/README.md) — *Easy* (Aggregations & Grouping)
 - [`[9669]` **Count The Number Of Speakers Per Each Language**](001%20Easy/9669%20count%20the%20number%20of%20speakers%20per%20each%20language/README.md) — *Easy* (Joins & Relational Data)
 - [`[9672]` **Count The Unique Origin Airports**](001%20Easy/9672%20count%20the%20unique%20origin%20airports/README.md) — *Easy* (Data Transformation & Analytics)
@@ -369,7 +369,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9610]` **Find Students At Median Writing**](002%20Medium/9610%20find%20students%20at%20median%20writing/README.md) — *Medium* (Tech Industry)
 - [`[9624]` **Accommodates-to-bed Ratio**](003%20Hard/9624%20accommodates%20to%20bed%20ratio.md) — *Hard* (Airbnb)
 - [`[9628]` **Reviews Bins On Reviews Number**](003%20Hard/9628%20reviews%20bins%20on%20reviews%20number.md) — *Hard* (Airbnb)
-- [`[9650]` **Top 10 Songs 2010**](002%20Medium/9650%20top%2010%20songs%202010.md) — *Medium* (Tech Industry)
+- [`[9650]` **Top 10 Songs 2010**](002%20Medium/9650%20top%2010%20songs%202010/README.md) — *Medium* (Tech Industry)
 - [`[9817]` **Count Occurrences Of Words In Drafts**](002%20Medium/9817%20count%20occurrences%20of%20words%20in%20drafts.md) — *Medium* (Google)
 - [`[10004]` **Find All Lyft Rides Which Happened On Rainy Days Before Noon**](001%20Easy/10004%20find%20all%20lyft%20rides%20which%20happened%20on%20rainy%20days%20b/README.md) — *Easy* (Lyft)
 - [`[10061]` **Popularity Of Hack**](001%20Easy/10061%20popularity%20of%20hack/README.md) — *Easy* (Meta / Facebook)
@@ -450,7 +450,7 @@ Essential reading for senior data engineering technical rounds:
 | `9633` | **City With Most Amenities** | 🔴 `Hard` | Airbnb | Aggregations & Grouping | [View Solution](003%20Hard/9633%20city%20with%20most%20amenities.md) |
 | `9636` | **Cheapest Neighborhoods With Real Beds And Internet** | 🔴 `Hard` | Airbnb | Filtering & Conditional Logic | [View Solution](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet.md) |
 | `9642` | **Find The Number Of Unique Properties** | 🔴 `Hard` | Airbnb | Data Transformation & Analytics | [View Solution](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties.md) |
-| `9650` | **Top 10 Songs 2010** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](002%20Medium/9650%20top%2010%20songs%202010.md) |
+| `9650` | **Top 10 Songs 2010** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](002%20Medium/9650%20top%2010%20songs%202010/README.md) |
 | `9653` | **Macbookpro User Event Count** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9653%20macbookpro%20user%20event%20count/README.md) |
 | `9669` | **Count The Number Of Speakers Per Each Language** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9669%20count%20the%20number%20of%20speakers%20per%20each%20language/README.md) |
 | `9672` | **Count The Unique Origin Airports** | 🟢 `Easy` | Tech Industry | Data Transformation & Analytics | [View Solution](001%20Easy/9672%20count%20the%20unique%20origin%20airports/README.md) |
