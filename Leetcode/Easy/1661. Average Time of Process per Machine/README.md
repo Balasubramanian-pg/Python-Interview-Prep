@@ -16,4 +16,6 @@ To solve this problem, I need to calculate the average time each machine takes t
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using table joins to combine related entities, `GROUP BY` aggregation.
