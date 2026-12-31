@@ -17,4 +17,6 @@ Return `date_id`, `make_name`, `unique_leads`, and `unique_partners` in any orde
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Group `DailySales` by `date_id` and `make_name`, counting distinct `lead_id` and distinct `partner_id`.
