@@ -24,3 +24,8 @@ def createBonusColumn(employees: pd.DataFrame) -> pd.DataFrame:
     employees['bonus'] = employees['salary'] * 2
     return employees
 ```
+
+### Edge Cases & Review Notes
+
+- Vectorized multiplication runs efficiently across large Series.
+- Works identically for integer and float salaries.
