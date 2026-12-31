@@ -19,4 +19,6 @@ Return `store_id`, `store_name`, `location`, `most_exp_product`, `cheapest_produ
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Rank each store's inventory by price ascending (cheapest) and descending (most expensive), verify the store has at least 3 products, and filter where `most_exp_qty < cheapest_qty`.
