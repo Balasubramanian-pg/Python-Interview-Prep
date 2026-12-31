@@ -11,4 +11,6 @@ To solve this problem, I need to calculate the current balance for each bank acc
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using table joins to combine related entities, `GROUP BY` aggregation, `HAVING` to filter aggregated groups.
