@@ -67,3 +67,35 @@ We need to calculate the fraction of players who logged in on the day immediatel
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, table joins to combine related entities, `GROUP BY` aggregation, `DISTINCT` to eliminate duplicates.
+
+### Reference SQL Solution
+
+```sql
+WITH FirstLogins AS (
+    SELECT 
+        player_id,
+        MIN(event_date) AS first_login
+    FROM 
+        Activity
+    GROUP BY 
+        player_id
+),
+
+ConsecutiveLogins AS (
+    SELECT 
+        COUNT(DISTINCT a.player_id) AS consecutive_players
+    FROM 
+        Activity a
+    JOIN 
+        FirstLogins fl ON a.player_id = fl.player_id
+    WHERE 
+        DATEDIFF(a.event_date, fl.first_login) = 1
+)
+
+SELECT 
+    ROUND(
+        (SELECT consecutive_players FROM ConsecutiveLogins) / 
+        (SELECT COUNT(DISTINCT player_id) FROM Activity),
+        2
+    ) AS fraction;
+```
