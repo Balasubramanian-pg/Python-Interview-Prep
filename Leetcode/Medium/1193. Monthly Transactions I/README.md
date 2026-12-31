@@ -38,3 +38,8 @@ SELECT
 FROM Transactions
 GROUP BY month, country;
 ```
+
+### Edge Cases & Review Notes
+
+- Handle months/countries with zero approved transactions (returns `0`, not `NULL`, via `ELSE 0`).
+- `country` can be `NULL` in some test cases; `GROUP BY` groups `NULL`s together.
