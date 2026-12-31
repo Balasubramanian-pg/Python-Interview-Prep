@@ -224,7 +224,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2377. Sort The Olympic Table](Leetcode/Easy/2377.%20Sort%20the%20Olympic%20Table/README.md)
 - [2480. Form A Chemical Bond](Leetcode/Easy/2480.%20Form%20a%20Chemical%20Bond/README.md)
 - [2504. Concatenate The Name And The Profession](Leetcode/Easy/2504.%20Concatenate%20the%20Name%20and%20the%20Profession/README.md)
-- [2668. Find Latest Salaries](Leetcode/Easy/2668.%20Find%20Latest%20Salaries.md)
+- [2668. Find Latest Salaries](Leetcode/Easy/2668.%20Find%20Latest%20Salaries/README.md)
 - [2669. Count Artist Occurrences On Spotify Ranking List](Leetcode/Easy/2669.%20Count%20Artist%20Occurrences%20On%20Spotify%20Ranking%20List.md)
 - [2687. Bikes Last Time Used](Leetcode/Easy/2687.%20Bikes%20Last%20Time%20Used.md)
 - [2830. Total Traveled Distance](Leetcode/Easy/2830.%20Total%20Traveled%20Distance.md)
