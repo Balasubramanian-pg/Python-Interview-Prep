@@ -103,3 +103,8 @@ JOIN
 ORDER BY
     c.user_id ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Check rounding precision and guard against division by zero on empty groups.
+- Confirm tie-breaker sort columns and directions match the specification.
