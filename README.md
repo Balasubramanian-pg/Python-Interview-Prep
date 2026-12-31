@@ -157,7 +157,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1083. Sales Analysis Ii](Leetcode/Easy/1083.%20Sales%20Analysis%20II/README.md)
 - [1084. Sales Analysis Iii](Leetcode/Easy/1084.%20Sales%20Analysis%20III/README.md)
 - [1113. Reported Posts](Leetcode/Easy/1113.%20Reported%20Posts/README.md)
-- [1141. User Activity For The Past 30 Days I](Leetcode/Easy/1141.%20User%20Activity%20for%20the%20Past%2030%20Days%20I.md)
+- [1141. User Activity For The Past 30 Days I](Leetcode/Easy/1141.%20User%20Activity%20for%20the%20Past%2030%20Days%20I/README.md)
 - [1142. User Activity For The Past 30 Days Ii](Leetcode/Easy/1142.%20User%20Activity%20for%20the%20Past%2030%20Days%20II.md)
 - [1148. Article Views I](Leetcode/Easy/1148.%20Article%20Views%20I.md)
 - [1173. Immediate Food Delivery I](Leetcode/Easy/1173.%20Immediate%20Food%20Delivery%20I.md)
