@@ -11,4 +11,6 @@ Given a pandas `DataFrame` named `employees` with columns `name` and `salary`, a
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Assign a vectorized column `employees['bonus'] = employees['salary'] * 2` and return the DataFrame.
