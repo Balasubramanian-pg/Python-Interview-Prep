@@ -124,7 +124,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10183]` **Total Cost Of Orders**](001%20Easy/10183.%20Total%20Cost%20Of%20Orders/README.md) — *Easy* (Joins & Relational Data)
 - [`[10283]` **Find The Top-ranked Songs For The Past 30 Years.**](002%20Medium/10283%20find%20the%20top%20ranked%20songs%20for%20the%20past%2030%20years/README.md) — *Medium* (Date & Time Analytics)
 - [`[10303]` **Top Percentile Fraud**](003%20Hard/10303%20top%20percentile%20fraud/README.md) — *Hard* (Window Functions & Ranking)
-- [`[10308]` **Salaries Differences**](001%20Easy/10308%20salaries%20differences/README.md) — *Easy* (Joins & Relational Data)
+- [`[10308]` **Salaries Differences**](001%20Easy/10308.%20Salaries%20Differences/README.md) — *Easy* (Joins & Relational Data)
 - [`[10310]` **Class Performance**](003%20Hard/10310%20class%20performance/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[10315]` **Cities With The Most Expensive Homes**](002%20Medium/10315%20cities%20with%20the%20most%20expensive%20homes/README.md) — *Medium* (Filtering & Conditional Logic)
 - [`[10318]` **New Products**](002%20Medium/10318%20new%20products/README.md) — *Medium* (Joins & Relational Data)
@@ -266,7 +266,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10285]` **Acceptance Rate By Date**](002%20Medium/10285%20acceptance%20rate%20by%20date/README.md) — *Medium* (Meta / Facebook)
 - [`[10297]` **Comments Distribution**](003%20Hard/10297%20comments%20distribution/README.md) — *Hard* (Meta / Facebook)
 - [`[10300]` **Premium Vs Freemium**](002%20Medium/10300%20premium%20vs%20freemium/README.md) — *Medium* (Microsoft)
-- [`[10308]` **Salaries Differences**](001%20Easy/10308%20salaries%20differences/README.md) — *Easy* (Tech Industry)
+- [`[10308]` **Salaries Differences**](001%20Easy/10308.%20Salaries%20Differences/README.md) — *Easy* (Tech Industry)
 - [`[10318]` **New Products**](002%20Medium/10318%20new%20products/README.md) — *Medium* (Tech Industry)
 - [`[10353]` **Workers With The Highest Salaries**](001%20Easy/10353%20workers%20with%20the%20highest%20salaries/README.md) — *Easy* (Tech Industry)
 
@@ -522,7 +522,7 @@ Essential reading for senior data engineering technical rounds:
 | `10302` | **Distance Per Dollar** | 🔴 `Hard` | Uber | Date & Time Analytics | [View Solution](003%20Hard/10302%20distance%20per%20dollar/README.md) |
 | `10303` | **Top Percentile Fraud** | 🔴 `Hard` | Tech Industry | Window Functions & Ranking | [View Solution](003%20Hard/10303%20top%20percentile%20fraud/README.md) |
 | `10304` | **Risky Projects** | 🔴 `Hard` | LinkedIn | Data Transformation & Analytics | [View Solution](003%20Hard/10304%20risky%20projects/README.md) |
-| `10308` | **Salaries Differences** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/10308%20salaries%20differences/README.md) |
+| `10308` | **Salaries Differences** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/10308.%20Salaries%20Differences/README.md) |
 | `10310` | **Class Performance** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/10310%20class%20performance/README.md) |
 | `10315` | **Cities With The Most Expensive Homes** | 🟡 `Medium` | Tech Industry | Filtering & Conditional Logic | [View Solution](002%20Medium/10315%20cities%20with%20the%20most%20expensive%20homes/README.md) |
 | `10318` | **New Products** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/10318%20new%20products/README.md) |
