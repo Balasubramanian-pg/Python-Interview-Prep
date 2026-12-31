@@ -112,3 +112,20 @@ The output table shows the `buyer_id`, `join_date`, and the count of orders plac
 ### Approach
 
 The reference SQL query solves this problem using outer joins to preserve unmatched rows, `GROUP BY` aggregation, `CASE WHEN` conditional logic, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT 
+    u.user_id AS buyer_id,
+    u.join_date,
+    COUNT(CASE WHEN YEAR(o.order_date) = 2019 THEN 1 ELSE NULL END) AS orders_in_2019
+FROM 
+    Users u
+LEFT JOIN 
+    Orders o ON u.user_id = o.buyer_id AND YEAR(o.order_date) = 2019
+GROUP BY 
+    u.user_id, u.join_date
+ORDER BY 
+    u.user_id;
+```
