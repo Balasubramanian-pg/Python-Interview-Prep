@@ -82,3 +82,7 @@ FROM combined_stats c
 JOIN Teams t ON c.team_id = t.team_id
 ORDER BY c.points DESC, c.goal_diff DESC, t.team_name ASC
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
