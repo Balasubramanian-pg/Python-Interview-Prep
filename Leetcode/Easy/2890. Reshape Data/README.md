@@ -25,3 +25,8 @@ def meltTable(report: pd.DataFrame) -> pd.DataFrame:
         value_name='sales',
     )
 ```
+
+### Edge Cases & Review Notes
+
+- Explicitly naming `var_name` and `value_name` keeps the output schema deterministic.
+- Preserves all quarter rows including `NaN` sales if present.
