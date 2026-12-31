@@ -23,3 +23,7 @@ FROM ActorDirector
 GROUP BY actor_id, director_id
 HAVING COUNT(*) >= 3;
 ```
+
+### Edge Cases & Review Notes
+
+- Keep row-level filters in `WHERE` and group-level filters in `HAVING`.
