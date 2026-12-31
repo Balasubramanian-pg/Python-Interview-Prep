@@ -337,7 +337,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1934. Confirmation Rate](Leetcode/Medium/1934.%20Confirmation%20Rate/README.md)
 - [1949. Strong Friendship](Leetcode/Medium/1949.%20Strong%20Friendship/README.md)
 - [1951. All The Pairs With The Maximum Number Of Common Followers](Leetcode/Medium/1951.%20All%20the%20Pairs%20With%20the%20Maximum%20Number%20of%20Common%20Followers/README.md)
-- [1988. Find Cutoff Score For Each School](Leetcode/Medium/1988.%20Find%20Cutoff%20Score%20for%20Each%20School.md)
+- [1988. Find Cutoff Score For Each School](Leetcode/Medium/1988.%20Find%20Cutoff%20Score%20for%20Each%20School/README.md)
 - [1990. Count The Number Of Experiments](Leetcode/Medium/1990.%20Count%20the%20Number%20of%20Experiments.md)
 - [2020. Number Of Accounts That Did Not Stream](Leetcode/Medium/2020.%20Number%20of%20Accounts%20That%20Did%20Not%20Stream.md)
 - [2041. Accepted Candidates From The Interviews](Leetcode/Medium/2041.%20Accepted%20Candidates%20From%20the%20Interviews.md)
