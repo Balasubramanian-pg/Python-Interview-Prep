@@ -38,3 +38,8 @@ GROUP BY
 ORDER BY
     s.student_id, sub.subject_name;
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
+- Confirm tie-breaker sort columns and directions match the specification.
