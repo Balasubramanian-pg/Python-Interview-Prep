@@ -17,4 +17,6 @@ Return `user_id` and `followers_count`, ordered by `user_id ASC`.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Group `Followers` by `user_id`, count followers with `COUNT(follower_id)`, and order by `user_id ASC`.
