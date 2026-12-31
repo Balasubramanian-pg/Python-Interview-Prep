@@ -29,3 +29,32 @@ The important points to note:
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, outer joins to preserve unmatched rows, `GROUP BY` aggregation, `DISTINCT` to eliminate duplicates.
+
+### Reference SQL Solution
+
+```sql
+WITH DailySpamStats AS (
+    SELECT
+        a.action_date,
+        COUNT(DISTINCT a.post_id) AS total_spam_reports,
+        COUNT(DISTINCT r.post_id) AS removed_spam_reports
+    FROM
+        Actions a
+        LEFT JOIN Removals r ON a.post_id = r.post_id
+    WHERE
+        a.action = 'report' AND a.extra = 'spam'
+    GROUP BY
+        a.action_date
+),
+DailyPercentages AS (
+    SELECT
+        (removed_spam_reports * 100.0 / total_spam_reports) AS daily_percent
+    FROM
+        DailySpamStats
+)
+
+SELECT
+    ROUND(AVG(daily_percent), 2) AS average_daily_percent
+FROM
+    DailyPercentages
+```
