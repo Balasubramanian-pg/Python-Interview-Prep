@@ -17,3 +17,17 @@ To solve this problem, I need to identify employees who have either:
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `HAVING` to filter aggregated groups, `UNION` to combine result sets, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT employee_id
+FROM (
+    SELECT employee_id FROM Employees
+    UNION ALL
+    SELECT employee_id FROM Salaries
+) AS combined
+GROUP BY employee_id
+HAVING COUNT(*) = 1
+ORDER BY employee_id;
+```
