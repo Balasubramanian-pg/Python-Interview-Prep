@@ -2,3 +2,23 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 3415. Find Products with Three Consecutive Digits
+
+## Finding Products with Exactly Three Consecutive Digits
+
+## Overview
+
+> [!NOTE]  
+> This problem requires identifying product names containing exactly three consecutive digits, not part of a longer digit sequence.
+
+## 1. Problem Description
+
+### 1.1 Table Structure
+
+> [!TIP]  
+> The Products table contains product information with names that may include digit sequences.
+
+## Solution
+
+*Solution coming soon.*
