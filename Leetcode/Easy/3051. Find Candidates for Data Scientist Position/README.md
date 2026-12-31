@@ -24,3 +24,14 @@ Date: 2025-07-29
 ### Approach
 
 The reference SQL query solves this problem using `DISTINCT` to eliminate duplicates, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT DISTINCT c1.candidate_id
+FROM Candidates c1
+WHERE EXISTS (SELECT 1 FROM Candidates c2 WHERE c2.candidate_id = c1.candidate_id AND c2.skill = 'Python')
+  AND EXISTS (SELECT 1 FROM Candidates c3 WHERE c3.candidate_id = c1.candidate_id AND c3.skill = 'Tableau')
+  AND EXISTS (SELECT 1 FROM Candidates c4 WHERE c4.candidate_id = c1.candidate_id AND c4.skill = 'PostgreSQL')
+ORDER BY c1.candidate_id;
+```
