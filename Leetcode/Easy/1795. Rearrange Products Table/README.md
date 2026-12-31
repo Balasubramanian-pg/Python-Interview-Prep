@@ -11,4 +11,6 @@ To solve this problem, I need to transform the wide format table (with store col
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using `UNION` to combine result sets, `ORDER BY` to match required output ordering.
