@@ -36,3 +36,22 @@ The goal is to find all numbers that appear at least three times consecutively i
 ### Approach
 
 The reference SQL query solves this problem using window functions for ranking or row-to-row comparisons, `DISTINCT` to eliminate duplicates, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT DISTINCT
+    num AS ConsecutiveNums
+FROM (
+    SELECT
+        num,
+        id,
+        LEAD(num, 1) OVER (ORDER BY id) AS next_num,
+        LEAD(num, 2) OVER (ORDER BY id) AS next_next_num
+    FROM
+        Logs
+) subquery
+WHERE
+    num = next_num
+    AND num = next_next_num;
+```
