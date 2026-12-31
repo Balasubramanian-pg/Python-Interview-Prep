@@ -126,7 +126,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10303]` **Top Percentile Fraud**](003%20Hard/10303%20top%20percentile%20fraud.md) — *Hard* (Window Functions & Ranking)
 - [`[10308]` **Salaries Differences**](001%20Easy/10308%20salaries%20differences/README.md) — *Easy* (Joins & Relational Data)
 - [`[10310]` **Class Performance**](003%20Hard/10310%20class%20performance.md) — *Hard* (Data Transformation & Analytics)
-- [`[10315]` **Cities With The Most Expensive Homes**](002%20Medium/10315%20cities%20with%20the%20most%20expensive%20homes.md) — *Medium* (Filtering & Conditional Logic)
+- [`[10315]` **Cities With The Most Expensive Homes**](002%20Medium/10315%20cities%20with%20the%20most%20expensive%20homes/README.md) — *Medium* (Filtering & Conditional Logic)
 - [`[10318]` **New Products**](002%20Medium/10318%20new%20products.md) — *Medium* (Joins & Relational Data)
 - [`[10353]` **Workers With The Highest Salaries**](001%20Easy/10353%20workers%20with%20the%20highest%20salaries/README.md) — *Easy* (Joins & Relational Data)
 - [`[10354]` **Most Profitable Companies**](003%20Hard/10354%20most%20profitable%20companies.md) — *Hard* (Data Transformation & Analytics)
@@ -383,7 +383,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2036]` **Lowest Revenue Generated Restaurants**](003%20Hard/2036%20lowest%20revenue%20generated%20restaurants.md) — *Hard* (DoorDash)
 - [`[2079]` **City With Most Customers**](003%20Hard/2079%20city%20with%20most%20customers.md) — *Hard* (Lyft)
 - [`[9636]` **Cheapest Neighborhoods With Real Beds And Internet**](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet.md) — *Hard* (Airbnb)
-- [`[10315]` **Cities With The Most Expensive Homes**](002%20Medium/10315%20cities%20with%20the%20most%20expensive%20homes.md) — *Medium* (Tech Industry)
+- [`[10315]` **Cities With The Most Expensive Homes**](002%20Medium/10315%20cities%20with%20the%20most%20expensive%20homes/README.md) — *Medium* (Tech Industry)
 
 ### String & Text Processing (1 Questions)
 - [`[10042]` **Top 3 Wineries In The World**](003%20Hard/10042%20top%203%20wineries%20in%20the%20world.md) — *Hard* (Tech Industry)
@@ -524,7 +524,7 @@ Essential reading for senior data engineering technical rounds:
 | `10304` | **Risky Projects** | 🔴 `Hard` | LinkedIn | Data Transformation & Analytics | [View Solution](003%20Hard/10304%20risky%20projects.md) |
 | `10308` | **Salaries Differences** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/10308%20salaries%20differences/README.md) |
 | `10310` | **Class Performance** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/10310%20class%20performance.md) |
-| `10315` | **Cities With The Most Expensive Homes** | 🟡 `Medium` | Tech Industry | Filtering & Conditional Logic | [View Solution](002%20Medium/10315%20cities%20with%20the%20most%20expensive%20homes.md) |
+| `10315` | **Cities With The Most Expensive Homes** | 🟡 `Medium` | Tech Industry | Filtering & Conditional Logic | [View Solution](002%20Medium/10315%20cities%20with%20the%20most%20expensive%20homes/README.md) |
 | `10318` | **New Products** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/10318%20new%20products.md) |
 | `10319` | **Monthly Percentage Difference** | 🔴 `Hard` | Salesforce | Window Functions & Ranking | [View Solution](003%20Hard/10319%20monthly%20percentage%20difference.md) |
 | `10322` | **Finding User Purchases** | 🟡 `Medium` | Amazon | Window Functions & Ranking | [View Solution](002%20Medium/10322%20finding%20user%20purchases.md) |
