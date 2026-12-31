@@ -553,7 +553,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 10090 - Find The Percentage Of Shipable Orders](PySpark/002%20Medium/10090%20find%20the%20percentage%20of%20shipable%20orders/README.md)
 - [StrataScratch Question ID: 10134 - Spam Posts](PySpark/002%20Medium/10134%20spam%20posts/README.md)
 - [StrataScratch Question ID: 10142 - No Order Customers](PySpark/002%20Medium/10142%20no%20order%20customers/README.md)
-- [StrataScratch Question ID: 10159 - Ranking Most Active Guests](PySpark/002%20Medium/10159%20ranking%20most%20active%20guests.md)
+- [StrataScratch Question ID: 10159 - Ranking Most Active Guests](PySpark/002%20Medium/10159%20ranking%20most%20active%20guests/README.md)
 - [StrataScratch Question ID: 10161 - Ranking Hosts By Beds](PySpark/002%20Medium/10161%20ranking%20hosts%20by%20beds.md)
 - [StrataScratch Question ID: 10182 - Number Of Streets Per Zip Code](PySpark/002%20Medium/10182%20number%20of%20streets%20per%20zip%20code.md)
 - [StrataScratch Question ID: 10283 - Find The Top-ranked Songs For The Past 30 Years.](PySpark/002%20Medium/10283%20find%20the%20top%20ranked%20songs%20for%20the%20past%2030%20years.md)
