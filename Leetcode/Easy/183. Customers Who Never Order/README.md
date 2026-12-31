@@ -14,3 +14,12 @@ To solve this problem, I need to identify customers who have never placed any or
 ### Approach
 
 The reference SQL query solves this problem using outer joins to preserve unmatched rows.
+
+### Reference SQL Solution
+
+```sql
+SELECT c.name AS Customers
+FROM Customers c
+LEFT JOIN Orders o ON c.id = o.customerId
+WHERE o.id IS NULL;
+```
