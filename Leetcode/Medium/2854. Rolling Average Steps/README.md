@@ -47,3 +47,7 @@ WITH RollingCalculations AS (
 )
 -- This CTE calculates the sum and count of steps within the 3-day rolling window for each transaction date.
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
