@@ -2,3 +2,53 @@
 Difficulty: Medium
 Date: 2025-07-29
 ---
+
+# 177. Nth Highest Salary
+
+## Problem Statement
+
+The goal is to find the nth highest distinct salary from the `Employee` table. If there are fewer than n distinct salaries, return `null`.
+
+## Example
+
+### Example 1
+
+**Input:**
+
+**Employee Table:**
+
+| id | salary |
+|----|--------|
+| 1  | 100    |
+| 2  | 200    |
+| 3  | 300    |
+
+**n = 2**
+
+**Output:**
+
+| getNthHighestSalary(2) |
+|------------------------|
+| 200                    |
+
+### Example 2
+
+**Input:**
+
+**Employee Table:**
+
+| id | salary |
+|----|--------|
+| 1  | 100    |
+
+**n = 2**
+
+**Output:**
+
+| getNthHighestSalary(2) |
+|------------------------|
+| null                   |
+
+## Solution
+
+*Solution coming soon.*
