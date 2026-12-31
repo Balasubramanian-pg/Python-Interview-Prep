@@ -43,3 +43,7 @@ FROM Flights f
 LEFT JOIN PassengerCounts pc ON f.flight_id = pc.flight_id;
 -- This adds the calculated number of waitlisted passengers.
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
