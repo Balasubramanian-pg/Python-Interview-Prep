@@ -349,7 +349,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [2738. Count Occurrences In Text](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2738.%20Count%20Occurrences%20in%20Text/README.md)
 - [2783. Flight Occupancy And Waitlist Analysis](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2783.%20Flight%20Occupancy%20and%20Waitlist%20Analysis/README.md)
 - [2820. Election Results](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2820.%20Election%20Results/README.md)
-- [2854. Rolling Average Steps](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2854.%20Rolling%20Average%20Steps.md)
+- [2854. Rolling Average Steps](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2854.%20Rolling%20Average%20Steps/README.md)
 - [2922. Market Analysis Iii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2922.%20Market%20Analysis%20III.md)
 - [2978. Symmetric Coordinates](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2978.%20Symmetric%20Coordinates.md)
 - [2984. Find Peak Calling Hours For Each City](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2984.%20Find%20Peak%20Calling%20Hours%20for%20Each%20City.md)
