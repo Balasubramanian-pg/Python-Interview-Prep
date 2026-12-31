@@ -22,3 +22,20 @@ Return `employee_id` and `department_id` in any order.
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `HAVING` to filter aggregated groups, `UNION` to combine result sets, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT employee_id, department_id
+FROM Employee
+WHERE primary_flag = 'Y'
+
+UNION
+
+SELECT employee_id, department_id
+FROM Employee
+GROUP BY employee_id
+HAVING COUNT(*) = 1
+
+ORDER BY employee_id;
+```
