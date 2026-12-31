@@ -18,3 +18,18 @@ To solve this problem, I need to calculate bonuses for employees based on two co
 ### Approach
 
 The reference SQL query solves this problem using `CASE WHEN` conditional logic, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    employee_id,
+    CASE
+        WHEN employee_id % 2 = 1 AND name NOT LIKE 'M%' THEN salary
+        ELSE 0
+    END AS bonus
+FROM
+    Employees
+ORDER BY
+    employee_id;
+```
