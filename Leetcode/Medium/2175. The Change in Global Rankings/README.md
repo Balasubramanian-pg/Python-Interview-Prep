@@ -24,3 +24,31 @@ Global ranking rules:
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, table joins to combine related entities, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH OriginalRanking AS (
+    SELECT
+        team_id,
+        name,
+        points,
+        ROW_NUMBER() OVER (ORDER BY points DESC, name ASC) AS original_rank
+    FROM TeamPoints
+),
+NewRanking AS (
+    SELECT
+        tp.team_id,
+        tp.name,
+        tp.points + pc.points_change AS new_points,
+        ROW_NUMBER() OVER (ORDER BY (tp.points + pc.points_change) DESC, tp.name ASC) AS new_rank
+    FROM TeamPoints tp
+    JOIN PointsChange pc ON tp.team_id = pc.team_id
+)
+SELECT
+    nr.team_id,
+    nr.name,
+    or.original_rank - nr.new_rank AS rank_diff
+FROM NewRanking nr
+JOIN OriginalRanking or ON nr.team_id = or.team_id
+```
