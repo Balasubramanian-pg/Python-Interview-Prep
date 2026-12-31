@@ -11,4 +11,6 @@ Given a pandas `DataFrame` named `animals` with columns `name`, `species`, `age`
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Chain filtering (`weight > 100`), sorting (`weight` descending), and selecting the single-column DataFrame `[['name']]`.
