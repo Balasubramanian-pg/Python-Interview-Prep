@@ -17,4 +17,6 @@ Return `id`, `visit_date`, and `people`, ordered by `visit_date ASC`.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Filter rows with `people >= 100`, apply the gaps-and-islands trick (`id - ROW_NUMBER()`), and keep islands with at least 3 rows.
