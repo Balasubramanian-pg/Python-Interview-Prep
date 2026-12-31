@@ -18,3 +18,13 @@ This problem asks us to find each driver and count how many times they were a pa
 ### Approach
 
 The reference SQL query solves this problem using outer joins to preserve unmatched rows, `GROUP BY` aggregation, `DISTINCT` to eliminate duplicates.
+
+### Reference SQL Solution
+
+```sql
+SELECT DISTINCT r1.driver_id,
+       COUNT(r2.ride_id) AS cnt
+FROM Rides r1
+LEFT JOIN Rides r2 ON r1.driver_id = r2.passenger_id
+GROUP BY r1.driver_id
+```
