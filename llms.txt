@@ -306,7 +306,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [1709. Biggest Window Between Visits](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1709.%20Biggest%20Window%20Between%20Visits/README.md)
 - [1715. Count Apples And Oranges](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1715.%20Count%20Apples%20and%20Oranges/README.md)
 - [1747. Leetflex Banned Accounts](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1747.%20Leetflex%20Banned%20Accounts/README.md)
-- [176. Second Highest Salary](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/176.%20Second%20Highest%20Salary.md)
+- [176. Second Highest Salary](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/176.%20Second%20Highest%20Salary/README.md)
 - [177. Nth Highest Salary](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/177.%20Nth%20Highest%20Salary.md)
 - [178. Rank Scores](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/178.%20Rank%20Scores.md)
 - [1783. Grand Slam Titles](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1783.%20Grand%20Slam%20Titles.md)
