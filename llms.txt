@@ -357,7 +357,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [2988. Manager Of The Largest Department](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2988.%20Manager%20of%20the%20Largest%20Department/README.md)
 - [2989. Class Performance](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2989.%20Class%20Performance/README.md)
 - [2993. Friday Purchases I](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2993.%20Friday%20Purchases%20I/README.md)
-- [3050. Pizza Toppings Cost Analysis](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3050.%20Pizza%20Toppings%20Cost%20Analysis.md)
+- [3050. Pizza Toppings Cost Analysis](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3050.%20Pizza%20Toppings%20Cost%20Analysis/README.md)
 - [3054. Binary Tree Nodes](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3054.%20Binary%20Tree%20Nodes.md)
 - [3055. Top Percentile Fraud](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3055.%20Top%20Percentile%20Fraud.md)
 - [3056. Snaps Analysis](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3056.%20Snaps%20Analysis.md)
