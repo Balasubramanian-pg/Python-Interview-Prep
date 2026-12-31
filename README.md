@@ -512,7 +512,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 10164 - Total Adwords Earnings](PySpark/001%20Easy/10164.%20Total%20Adwords%20Earnings/README.md)
 - [StrataScratch Question ID: 10167 - Total Number Of Housing Units](PySpark/001%20Easy/10167.%20Total%20Number%20Of%20Housing%20Units/README.md)
 - [StrataScratch Question ID: 10170 - Gende With Most Doctor Appointments](PySpark/001%20Easy/10170.%20Gende%20With%20Most%20Doctor%20Appointments/README.md)
-- [StrataScratch Question ID: 10176 - Bikes Last Used](PySpark/001%20Easy/10176%20bikes%20last%20used/README.md)
+- [StrataScratch Question ID: 10176 - Bikes Last Used](PySpark/001%20Easy/10176.%20Bikes%20Last%20Used/README.md)
 - [StrataScratch Question ID: 10183 - Total Cost Of Orders](PySpark/001%20Easy/10183%20total%20cost%20of%20orders/README.md)
 - [StrataScratch Question ID: 10299 - Finding Updated Records](PySpark/001%20Easy/10299%20finding%20updated%20records/README.md)
 - [StrataScratch Question ID: 10308 - Salaries Differences](PySpark/001%20Easy/10308%20salaries%20differences/README.md)
