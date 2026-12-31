@@ -52,3 +52,8 @@ SELECT
 FROM NewRanking nr
 JOIN OriginalRanking or ON nr.team_id = or.team_id
 ```
+
+### Edge Cases & Review Notes
+
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Confirm tie-breaker sort columns and directions match the specification.
