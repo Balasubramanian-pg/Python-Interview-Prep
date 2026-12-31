@@ -36,3 +36,8 @@ LEFT JOIN (
 WHERE o.seller_id IS NULL
 ORDER BY s.seller_name;
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
+- Confirm tie-breaker sort columns and directions match the specification.
