@@ -192,7 +192,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [512. Game Play Analysis Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/512.%20Game%20Play%20Analysis%20II/README.md)
 - [577. Employee Bonus](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/577.%20Employee%20Bonus/README.md)
 - [584. Find Customer Referee](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/584.%20Find%20Customer%20Referee/README.md)
-- [586. Customer Placing The Largest Number Of Orders](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/586.%20Customer%20Placing%20the%20Largest%20Number%20of%20Orders.md)
+- [586. Customer Placing The Largest Number Of Orders](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/586.%20Customer%20Placing%20the%20Largest%20Number%20of%20Orders/README.md)
 - [595. Big Countries](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/595.%20Big%20Countries.md)
 - [596. Classes With At Least 5 Students](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/596.%20Classes%20With%20at%20Least%205%20Students.md)
 - [597. Friend Requests I](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/597.%20Friend%20Requests%20I.md)
