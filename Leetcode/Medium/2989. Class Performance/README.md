@@ -30,3 +30,8 @@ FROM Scores;
 -- This calculates the difference between the maximum and minimum total scores and takes the absolute value.
 -- The result column is named as required.
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
