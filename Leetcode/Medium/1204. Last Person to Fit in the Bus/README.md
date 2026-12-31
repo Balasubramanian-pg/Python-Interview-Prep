@@ -42,3 +42,7 @@ ORDER BY
     turn DESC
 LIMIT 1;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
