@@ -14,3 +14,19 @@ The task is to find the total score for each gender on each day, with results or
 ### Approach
 
 The reference SQL query solves this problem using table joins to combine related entities, `GROUP BY` aggregation, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    s1.gender,
+    s1.day,
+    SUM(s2.score_points) AS total
+FROM
+    Scores s1
+    JOIN Scores s2 ON s1.gender = s2.gender AND s2.day <= s1.day
+GROUP BY
+    s1.gender, s1.day
+ORDER BY
+    s1.gender, s1.day;
+```
