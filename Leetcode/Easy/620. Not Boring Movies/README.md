@@ -24,3 +24,12 @@ Date: 2025-07-29
 ### Approach
 
 The reference SQL query solves this problem using `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT id, movie, description, rating
+FROM Cinema
+WHERE id % 2 = 1 AND LOWER(description) != 'boring'
+ORDER BY rating DESC;
+```
