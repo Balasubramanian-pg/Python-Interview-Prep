@@ -48,3 +48,8 @@ FROM first_logins, date_parameters
 WHERE login_date BETWEEN earliest_date AND today
 GROUP BY login_date;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
