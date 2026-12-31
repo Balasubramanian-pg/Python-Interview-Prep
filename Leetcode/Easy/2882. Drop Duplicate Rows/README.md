@@ -14,3 +14,12 @@ Given a pandas `DataFrame` named `customers` with columns `customer_id`, `name`,
 ### Approach
 
 Call `drop_duplicates(subset='email', keep='first')` to keep only the first occurrence of each email.
+
+### Python (Pandas) Solution
+
+```python
+import pandas as pd
+
+def dropDuplicateEmails(customers: pd.DataFrame) -> pd.DataFrame:
+    return customers.drop_duplicates(subset='email', keep='first')
+```
