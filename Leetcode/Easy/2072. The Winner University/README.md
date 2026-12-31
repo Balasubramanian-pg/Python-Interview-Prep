@@ -22,3 +22,17 @@ Let's build the solution incrementally:
 ### Approach
 
 The reference SQL query solves this problem using `CASE WHEN` conditional logic.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    CASE
+        WHEN ny.excellent_count > cal.excellent_count THEN 'New York University'
+        WHEN ny.excellent_count < cal.excellent_count THEN 'California University'
+        ELSE 'No Winner'
+    END AS winner
+FROM
+    (SELECT COUNT(*) AS excellent_count FROM NewYork WHERE score >= 90) AS ny,
+    (SELECT COUNT(*) AS excellent_count FROM California WHERE score >= 90) AS cal;
+```
