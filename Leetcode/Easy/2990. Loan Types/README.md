@@ -20,3 +20,19 @@ Table: `Loans`
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `HAVING` to filter aggregated groups, `CASE WHEN` conditional logic.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    user_id
+FROM Loans
+GROUP BY user_id
+HAVING
+    -- Check if the user has at least one 'Refinance' loan
+    SUM(CASE WHEN loan_type = 'Refinance' THEN 1 ELSE 0 END) > 0
+    AND
+    -- Check if the user has at least one 'Mortgage' loan
+    SUM(CASE WHEN loan_type = 'Mortgage' THEN 1 ELSE 0 END) > 0;
+-- This filters the user groups. Only users who have recorded both a 'Refinance' AND a 'Mortgage' loan are kept.
+```
