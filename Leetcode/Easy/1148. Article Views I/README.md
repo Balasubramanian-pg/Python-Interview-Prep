@@ -20,3 +20,12 @@ Return distinct `id` (the `author_id`), ordered by `id ASC`.
 ### Approach
 
 Filter rows where `author_id = viewer_id`, take `DISTINCT author_id AS id`, and sort ascending.
+
+### Reference SQL Solution
+
+```sql
+SELECT DISTINCT author_id AS id
+FROM Views
+WHERE author_id = viewer_id
+ORDER BY id ASC;
+```
