@@ -11,4 +11,6 @@ Given a pandas `DataFrame` named `students` with columns `student_id`, `name`, a
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Filter rows with boolean indexing `students['student_id'] == 101` and select `['name', 'age']` via `.loc`.
