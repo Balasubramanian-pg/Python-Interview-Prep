@@ -17,4 +17,6 @@ Return distinct `user_id` values in any order.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Use `LAG(created_at)` partitioned by `user_id` ordered by `created_at` and filter for users with consecutive purchases `<= 7` days apart.
