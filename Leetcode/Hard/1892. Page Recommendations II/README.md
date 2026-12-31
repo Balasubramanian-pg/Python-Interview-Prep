@@ -40,3 +40,8 @@ LEFT JOIN Likes user_likes ON f.user_id = user_likes.user_id AND l.page_id = use
 WHERE user_likes.user_id IS NULL
 GROUP BY f.user_id, l.page_id
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
+- Use `COUNT(DISTINCT ...)` carefully when source tables can contain duplicate rows.
