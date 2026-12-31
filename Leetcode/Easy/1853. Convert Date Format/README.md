@@ -16,4 +16,6 @@ We need to use SQL date formatting functions to achieve this.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query filters and projects the required columns directly from the source table(s).
