@@ -16,4 +16,6 @@ Let's build the solution incrementally:
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using `DISTINCT` to eliminate duplicates.
