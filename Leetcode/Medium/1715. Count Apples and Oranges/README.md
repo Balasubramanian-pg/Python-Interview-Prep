@@ -32,3 +32,7 @@ FROM
 LEFT JOIN
     Chests c ON b.chest_id = c.chest_id;
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
