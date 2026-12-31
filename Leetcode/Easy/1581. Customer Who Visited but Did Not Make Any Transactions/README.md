@@ -2,3 +2,13 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 1581. Customer Who Visited but Did Not Make Any Transactions
+
+## Finding Customers Who Visited Without Making Transactions
+
+To solve this problem, I need to identify customers who visited the mall but didn't make any transactions, and count how many such visits they had.
+
+## Solution
+
+*Solution coming soon.*
