@@ -17,3 +17,16 @@ To solve this problem, I need to calculate two metrics for each query_name:
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `CASE WHEN` conditional logic.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    query_name,
+    ROUND(AVG(rating / position), 2) AS quality,
+    ROUND(SUM(CASE WHEN rating < 3 THEN 1 ELSE 0 END) * 100.0 / COUNT(*), 2) AS poor_query_percentage
+FROM
+    Queries
+GROUP BY
+    query_name;
+```
