@@ -426,7 +426,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [StrataScratch Question ID: 2050 - Daily Active Users](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/2050.%20Daily%20Active%20Users/README.md)
 - [StrataScratch Question ID: 2058 - Total Shipment Weight](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/2058.%20Total%20Shipment%20Weight/README.md)
 - [StrataScratch Question ID: 2072 - Active Users Per Platform](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/2072.%20Active%20Users%20Per%20Platform/README.md)
-- [StrataScratch Question ID: 2160 - Oregon's Prior Month's Sales](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/2160%20oregon%20s%20prior%20month%20s%20sales/README.md)
+- [StrataScratch Question ID: 2160 - Oregon's Prior Month's Sales](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/2160.%20Oregon%20S%20Prior%20Month%20S%20Sales/README.md)
 - [StrataScratch Question ID: 9614 - Find The Average Difference Between Booking And Check-in Dates](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/9614%20find%20the%20average%20difference%20between%20booking%20and%20ch/README.md)
 - [StrataScratch Question ID: 9615 - Solo Apartment Search](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/9615%20solo%20apartment%20search/README.md)
 - [StrataScratch Question ID: 9653 - Macbookpro User Event Count](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/9653%20macbookpro%20user%20event%20count/README.md)
