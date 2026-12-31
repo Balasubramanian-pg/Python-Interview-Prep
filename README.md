@@ -439,7 +439,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1645. Hopper Company Queries Ii](Leetcode/Hard/1645.%20Hopper%20Company%20Queries%20II/README.md)
 - [1651. Hopper Company Queries Iii](Leetcode/Hard/1651.%20Hopper%20Company%20Queries%20III/README.md)
 - [1767. Find The Subtasks That Did Not Execute](Leetcode/Hard/1767.%20Find%20the%20Subtasks%20That%20Did%20Not%20Execute/README.md)
-- [185. Department Top Three Salaries](Leetcode/Hard/185.%20Department%20Top%20Three%20Salaries.md)
+- [185. Department Top Three Salaries](Leetcode/Hard/185.%20Department%20Top%20Three%20Salaries/README.md)
 - [1892. Page Recommendations Ii](Leetcode/Hard/1892.%20Page%20Recommendations%20II.md)
 - [1917. Leetcodify Friends Recommendations](Leetcode/Hard/1917.%20Leetcodify%20Friends%20Recommendations.md)
 - [1919. Leetcodify Similar Friends](Leetcode/Hard/1919.%20Leetcodify%20Similar%20Friends.md)
