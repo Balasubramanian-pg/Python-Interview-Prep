@@ -200,7 +200,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10301]` **Expensive Projects**](003%20Hard/10301%20expensive%20projects/README.md) — *Hard* (Data Transformation & Analytics)
 
 ### DoorDash (2 Questions)
-- [`[2035]` **Avg Order Cost During Rush Hours**](003%20Hard/2035%20avg%20order%20cost%20during%20rush%20hours.md) — *Hard* (Date & Time Analytics)
+- [`[2035]` **Avg Order Cost During Rush Hours**](003%20Hard/2035%20avg%20order%20cost%20during%20rush%20hours/README.md) — *Hard* (Date & Time Analytics)
 - [`[2036]` **Lowest Revenue Generated Restaurants**](003%20Hard/2036%20lowest%20revenue%20generated%20restaurants.md) — *Hard* (Filtering & Conditional Logic)
 
 ### Uber (2 Questions)
@@ -361,7 +361,7 @@ Essential reading for senior data engineering technical rounds:
 
 ### Date & Time Analytics (17 Questions)
 - [`[2018]` **Inactive Free Users**](003%20Hard/2018%20inactive%20free%20users/README.md) — *Hard* (Tech Industry)
-- [`[2035]` **Avg Order Cost During Rush Hours**](003%20Hard/2035%20avg%20order%20cost%20during%20rush%20hours.md) — *Hard* (DoorDash)
+- [`[2035]` **Avg Order Cost During Rush Hours**](003%20Hard/2035%20avg%20order%20cost%20during%20rush%20hours/README.md) — *Hard* (DoorDash)
 - [`[2057]` **Weight For First Shipment**](003%20Hard/2057%20weight%20for%20first%20shipment.md) — *Hard* (Amazon)
 - [`[2059]` **Player With Longest Streak**](003%20Hard/2059%20player%20with%20longest%20streak.md) — *Hard* (Tech Industry)
 - [`[2063]` **Change Of Currency Exchange Rates**](003%20Hard/2063%20change%20of%20currency%20exchange%20rates.md) — *Hard* (Salesforce)
@@ -411,7 +411,7 @@ Essential reading for senior data engineering technical rounds:
 | `2029` | **Most Popular Client For Calls** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](003%20Hard/2029%20most%20popular%20client%20for%20calls/README.md) |
 | `2032` | **Signups By Billing Cycle** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2032%20signups%20by%20billing%20cycle/README.md) |
 | `2033` | **Find The Most Profitable Location** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2033%20find%20the%20most%20profitable%20location/README.md) |
-| `2035` | **Avg Order Cost During Rush Hours** | 🔴 `Hard` | DoorDash | Date & Time Analytics | [View Solution](003%20Hard/2035%20avg%20order%20cost%20during%20rush%20hours.md) |
+| `2035` | **Avg Order Cost During Rush Hours** | 🔴 `Hard` | DoorDash | Date & Time Analytics | [View Solution](003%20Hard/2035%20avg%20order%20cost%20during%20rush%20hours/README.md) |
 | `2036` | **Lowest Revenue Generated Restaurants** | 🔴 `Hard` | DoorDash | Filtering & Conditional Logic | [View Solution](003%20Hard/2036%20lowest%20revenue%20generated%20restaurants.md) |
 | `2039` | **Products Report Summary** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2039%20products%20report%20summary/README.md) |
 | `2049` | **Total Order Per Status Per Service** | 🔴 `Hard` | Uber | Data Transformation & Analytics | [View Solution](003%20Hard/2049%20total%20order%20per%20status%20per%20service.md) |
