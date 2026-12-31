@@ -51,4 +51,6 @@ The goal is to find the nth highest distinct salary from the `Employee` table. I
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using `DISTINCT` to eliminate duplicates, `ORDER BY` to match required output ordering.
