@@ -2,3 +2,22 @@
 Difficulty: Medium
 Date: 2025-07-29
 ---
+
+# 1907. Count Salary Categories
+
+## Problem
+
+Count the number of bank accounts in each salary category, ensuring all three categories appear in the output (with `0` if empty):
+- **`"Low Salary"`**: `income < 20000`
+- **`"Average Salary"`**: `20000 <= income <= 50000`
+- **`"High Salary"`**: `income > 50000`
+
+**Table:**
+- **`Accounts`**: `account_id` (`int`, PK), `income` (`int`)
+
+**Output:**
+Return `category` and `accounts_count`.
+
+## Solution
+
+*Solution coming soon.*
