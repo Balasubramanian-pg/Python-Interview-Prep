@@ -48,3 +48,8 @@ FROM RankedHourlyCounts
 WHERE rnk = 1
 ORDER BY peak_calling_hour DESC, city DESC;
 ```
+
+### Edge Cases & Review Notes
+
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Confirm tie-breaker sort columns and directions match the specification.
