@@ -37,3 +37,8 @@ WHERE
     AND l1.login <= l2.logout
     AND l2.login <= l1.logout;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
