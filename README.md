@@ -253,7 +253,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [3150. Invalid Tweets Ii](Leetcode/Easy/3150.%20Invalid%20Tweets%20II/README.md)
 - [3172. Second Day Verification](Leetcode/Easy/3172.%20Second%20Day%20Verification/README.md)
 - [3198. Find Cities In Each State](Leetcode/Easy/3198.%20Find%20Cities%20in%20Each%20State/README.md)
-- [3246. Premier League Table Ranking](Leetcode/Easy/3246.%20Premier%20League%20Table%20Ranking.md)
+- [3246. Premier League Table Ranking](Leetcode/Easy/3246.%20Premier%20League%20Table%20Ranking/README.md)
 - [3358. Books With Null Ratings](Leetcode/Easy/3358.%20Books%20with%20NULL%20Ratings.md)
 - [3415. Find Products With Three Consecutive Digits](Leetcode/Easy/3415.%20Find%20Products%20with%20Three%20Consecutive%20Digits.md)
 - [3436. Find Valid Emails](Leetcode/Easy/3436.%20Find%20Valid%20Emails.md)
