@@ -266,7 +266,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [586. Customer Placing The Largest Number Of Orders](Leetcode/Easy/586.%20Customer%20Placing%20the%20Largest%20Number%20of%20Orders/README.md)
 - [595. Big Countries](Leetcode/Easy/595.%20Big%20Countries/README.md)
 - [596. Classes With At Least 5 Students](Leetcode/Easy/596.%20Classes%20With%20at%20Least%205%20Students/README.md)
-- [597. Friend Requests I](Leetcode/Easy/597.%20Friend%20Requests%20I.md)
+- [597. Friend Requests I](Leetcode/Easy/597.%20Friend%20Requests%20I/README.md)
 - [603. Consecutive Available Seats](Leetcode/Easy/603.%20Consecutive%20Available%20Seats.md)
 - [607. Sales Person](Leetcode/Easy/607.%20Sales%20Person.md)
 - [610. Triangle Judgement](Leetcode/Easy/610.%20Triangle%20Judgement.md)
