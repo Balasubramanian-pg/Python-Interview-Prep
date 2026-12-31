@@ -21,3 +21,19 @@ Table: `Failed`
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, `UNION` to combine result sets.
+
+### Reference SQL Solution
+
+```sql
+WITH T AS (
+    SELECT fail_date AS dt, 'failed' AS st
+    FROM Failed
+    WHERE YEAR(fail_date) = 2019
+
+    UNION ALL
+
+    SELECT success_date AS dt, 'succeeded' AS st
+    FROM Succeeded
+    WHERE YEAR(success_date) = 2019
+)
+```
