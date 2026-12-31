@@ -68,3 +68,7 @@ SELECT
 FROM Schools s
 LEFT JOIN MinScores ms ON s.school_id = ms.school_id
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
