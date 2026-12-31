@@ -26,3 +26,8 @@ SELECT
     (SELECT BIT_AND(permissions) FROM user_permissions) AS common_perms,
     (SELECT BIT_OR(permissions) FROM user_permissions) AS any_perms;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
