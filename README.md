@@ -301,7 +301,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1285. Find The Start And End Number Of Continuous Ranges](Leetcode/Medium/1285.%20Find%20the%20Start%20and%20End%20Number%20of%20Continuous%20Ranges/README.md)
 - [1308. Running Total For Different Genders](Leetcode/Medium/1308.%20Running%20Total%20for%20Different%20Genders/README.md)
 - [1321. Restaurant Growth](Leetcode/Medium/1321.%20Restaurant%20Growth/README.md)
-- [1341. Movie Rating](Leetcode/Medium/1341.%20Movie%20Rating.md)
+- [1341. Movie Rating](Leetcode/Medium/1341.%20Movie%20Rating/README.md)
 - [1355. Activity Participants](Leetcode/Medium/1355.%20Activity%20Participants.md)
 - [1364. Number Of Trusted Contacts Of A Customer](Leetcode/Medium/1364.%20Number%20of%20Trusted%20Contacts%20of%20a%20Customer.md)
 - [1393. Capital Gain Loss](Leetcode/Medium/1393.%20Capital%20Gain-Loss.md)
