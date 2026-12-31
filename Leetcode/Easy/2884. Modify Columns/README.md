@@ -24,3 +24,8 @@ def modifySalaryColumn(employees: pd.DataFrame) -> pd.DataFrame:
     employees['salary'] = employees['salary'] * 2
     return employees
 ```
+
+### Edge Cases & Review Notes
+
+- Preserves column order and other columns.
+- Vectorized operation is much faster than `apply`.
