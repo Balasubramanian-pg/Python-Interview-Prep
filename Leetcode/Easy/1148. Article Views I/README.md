@@ -29,3 +29,8 @@ FROM Views
 WHERE author_id = viewer_id
 ORDER BY id ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- An author who viewed their own article multiple times should appear only once.
+- Ensure the output column is aliased as `id` and sorted ascending.
