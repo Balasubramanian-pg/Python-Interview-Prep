@@ -34,3 +34,7 @@ FROM Products
 WHERE name REGEXP '[[:<:]][0-9]{3}[[:>:]]'
 ORDER BY product_id;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
