@@ -321,7 +321,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1709. Biggest Window Between Visits](Leetcode/Medium/1709.%20Biggest%20Window%20Between%20Visits/README.md)
 - [1715. Count Apples And Oranges](Leetcode/Medium/1715.%20Count%20Apples%20and%20Oranges/README.md)
 - [1747. Leetflex Banned Accounts](Leetcode/Medium/1747.%20Leetflex%20Banned%20Accounts/README.md)
-- [176. Second Highest Salary](Leetcode/Medium/176.%20Second%20Highest%20Salary.md)
+- [176. Second Highest Salary](Leetcode/Medium/176.%20Second%20Highest%20Salary/README.md)
 - [177. Nth Highest Salary](Leetcode/Medium/177.%20Nth%20Highest%20Salary.md)
 - [178. Rank Scores](Leetcode/Medium/178.%20Rank%20Scores.md)
 - [1783. Grand Slam Titles](Leetcode/Medium/1783.%20Grand%20Slam%20Titles.md)
