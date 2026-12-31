@@ -169,7 +169,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1294. Weather Type In Each Country](Leetcode/Easy/1294.%20Weather%20Type%20in%20Each%20Country/README.md)
 - [1303. Find The Team Size](Leetcode/Easy/1303.%20Find%20the%20Team%20Size/README.md)
 - [1322. Ads Performance](Leetcode/Easy/1322.%20Ads%20Performance/README.md)
-- [1327. List The Products Ordered In A Period](Leetcode/Easy/1327.%20List%20the%20Products%20Ordered%20in%20a%20Period.md)
+- [1327. List The Products Ordered In A Period](Leetcode/Easy/1327.%20List%20the%20Products%20Ordered%20in%20a%20Period/README.md)
 - [1350. Students With Invalid Departments](Leetcode/Easy/1350.%20Students%20With%20Invalid%20Departments.md)
 - [1378. Replace Employee Id With The Unique Identifier](Leetcode/Easy/1378.%20Replace%20Employee%20ID%20With%20The%20Unique%20Identifier.md)
 - [1407. Top Travellers](Leetcode/Easy/1407.%20Top%20Travellers.md)
