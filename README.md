@@ -184,7 +184,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1571. Warehouse Manager](Leetcode/Easy/1571.%20Warehouse%20Manager/README.md)
 - [1581. Customer Who Visited But Did Not Make Any Transactions](Leetcode/Easy/1581.%20Customer%20Who%20Visited%20but%20Did%20Not%20Make%20Any%20Transactions/README.md)
 - [1587. Bank Account Summary Ii](Leetcode/Easy/1587.%20Bank%20Account%20Summary%20II/README.md)
-- [1607. Sellers With No Sales](Leetcode/Easy/1607.%20Sellers%20With%20No%20Sales.md)
+- [1607. Sellers With No Sales](Leetcode/Easy/1607.%20Sellers%20With%20No%20Sales/README.md)
 - [1623. All Valid Triplets That Can Represent A Country](Leetcode/Easy/1623.%20All%20Valid%20Triplets%20That%20Can%20Represent%20a%20Country.md)
 - [1633. Percentage Of Users Attended A Contest](Leetcode/Easy/1633.%20Percentage%20of%20Users%20Attended%20a%20Contest.md)
 - [1661. Average Time Of Process Per Machine](Leetcode/Easy/1661.%20Average%20Time%20of%20Process%20per%20Machine.md)
