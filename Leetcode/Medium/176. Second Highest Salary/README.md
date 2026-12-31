@@ -47,4 +47,6 @@ The goal is to find the second highest distinct salary from the `Employee` table
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query filters and projects the required columns directly from the source table(s).
