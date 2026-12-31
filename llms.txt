@@ -228,7 +228,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [2153. The Number Of Passengers In Each Bus Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2153.%20The%20Number%20of%20Passengers%20in%20Each%20Bus%20II/README.md)
 - [2173. Longest Winning Streak](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2173.%20Longest%20Winning%20Streak/README.md)
 - [2199. Finding The Topic Of Each Post](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2199.%20Finding%20the%20Topic%20of%20Each%20Post/README.md)
-- [2252. Dynamic Pivoting Of A Table](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2252.%20Dynamic%20Pivoting%20of%20a%20Table.md)
+- [2252. Dynamic Pivoting Of A Table](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2252.%20Dynamic%20Pivoting%20of%20a%20Table/README.md)
 - [2253. Dynamic Unpivoting Of A Table](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2253.%20Dynamic%20Unpivoting%20of%20a%20Table.md)
 - [2362. Generate The Invoice](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2362.%20Generate%20the%20Invoice.md)
 - [2474. Customers With Strictly Increasing Purchases](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2474.%20Customers%20With%20Strictly%20Increasing%20Purchases.md)
