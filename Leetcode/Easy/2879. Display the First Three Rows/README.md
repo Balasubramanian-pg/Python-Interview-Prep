@@ -11,4 +11,6 @@ Given a pandas `DataFrame` named `employees`, return a `DataFrame` containing on
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Use `DataFrame.head(3)` to slice the first three rows cleanly.
