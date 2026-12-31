@@ -169,7 +169,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2053]` **Retention Rate**](003%20Hard/2053%20retention%20rate/README.md) — *Hard* (Window Functions & Ranking)
 - [`[2054]` **Consecutive Days**](003%20Hard/2054%20consecutive%20days/README.md) — *Hard* (Window Functions & Ranking)
 - [`[2063]` **Change Of Currency Exchange Rates**](003%20Hard/2063%20change%20of%20currency%20exchange%20rates/README.md) — *Hard* (Date & Time Analytics)
-- [`[9905]` **Highest Target Under Manager**](001%20Easy/9905%20highest%20target%20under%20manager/README.md) — *Easy* (Aggregations & Grouping)
+- [`[9905]` **Highest Target Under Manager**](001%20Easy/9905.%20Highest%20Target%20Under%20Manager/README.md) — *Easy* (Aggregations & Grouping)
 - [`[10077]` **Income By Title And Gender**](002%20Medium/10077%20income%20by%20title%20and%20gender/README.md) — *Medium* (Joins & Relational Data)
 - [`[10182]` **Number Of Streets Per Zip Code**](002%20Medium/10182%20number%20of%20streets%20per%20zip%20code/README.md) — *Medium* (Aggregations & Grouping)
 - [`[10319]` **Monthly Percentage Difference**](003%20Hard/10319%20monthly%20percentage%20difference/README.md) — *Hard* (Window Functions & Ranking)
@@ -291,7 +291,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9814]` **Counting Instances In Text**](003%20Hard/9814%20counting%20instances%20in%20text/README.md) — *Hard* (Google)
 - [`[9870]` **Highest Salary**](002%20Medium/9870%20highest%20salary/README.md) — *Medium* (Tech Industry)
 - [`[9895]` **Duplicate Emails**](001%20Easy/9895.%20Duplicate%20Emails/README.md) — *Easy* (Tech Industry)
-- [`[9905]` **Highest Target Under Manager**](001%20Easy/9905%20highest%20target%20under%20manager/README.md) — *Easy* (Salesforce)
+- [`[9905]` **Highest Target Under Manager**](001%20Easy/9905.%20Highest%20Target%20Under%20Manager/README.md) — *Easy* (Salesforce)
 - [`[9924]` **Email Preference Missing**](001%20Easy/9924%20email%20preference%20missing/README.md) — *Easy* (Tech Industry)
 - [`[9942]` **Largest Olympics**](003%20Hard/9942%20largest%20olympics/README.md) — *Hard* (ESPN)
 - [`[10005]` **Hour Of Highest Gas Expense**](001%20Easy/10005.%20Hour%20Of%20Highest%20Gas%20Expense/README.md) — *Easy* (Tech Industry)
@@ -473,7 +473,7 @@ Essential reading for senior data engineering technical rounds:
 | `9895` | **Duplicate Emails** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9895.%20Duplicate%20Emails/README.md) |
 | `9897` | **Highest Salary In Department** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](003%20Hard/9897%20highest%20salary%20in%20department/README.md) |
 | `9900` | **Median Salary** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/9900%20median%20salary/README.md) |
-| `9905` | **Highest Target Under Manager** | 🟢 `Easy` | Salesforce | Aggregations & Grouping | [View Solution](001%20Easy/9905%20highest%20target%20under%20manager/README.md) |
+| `9905` | **Highest Target Under Manager** | 🟢 `Easy` | Salesforce | Aggregations & Grouping | [View Solution](001%20Easy/9905.%20Highest%20Target%20Under%20Manager/README.md) |
 | `9908` | **Customer Orders And Details** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/9908%20customer%20orders%20and%20details/README.md) |
 | `9909` | **Highest Number Of Orders** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/9909%20highest%20number%20of%20orders/README.md) |
 | `9913` | **Order Details** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9913%20order%20details/README.md) |
