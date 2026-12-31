@@ -527,7 +527,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 9614 - Find The Average Difference Between Booking And Check-in Dates](PySpark/001%20Easy/9614.%20Find%20The%20Average%20Difference%20Between%20Booking%20And%20Ch/README.md)
 - [StrataScratch Question ID: 9615 - Solo Apartment Search](PySpark/001%20Easy/9615.%20Solo%20Apartment%20Search/README.md)
 - [StrataScratch Question ID: 9653 - Macbookpro User Event Count](PySpark/001%20Easy/9653.%20Macbookpro%20User%20Event%20Count/README.md)
-- [StrataScratch Question ID: 9669 - Count The Number Of Speakers Per Each Language](PySpark/001%20Easy/9669%20count%20the%20number%20of%20speakers%20per%20each%20language/README.md)
+- [StrataScratch Question ID: 9669 - Count The Number Of Speakers Per Each Language](PySpark/001%20Easy/9669.%20Count%20The%20Number%20Of%20Speakers%20Per%20Each%20Language/README.md)
 - [StrataScratch Question ID: 9672 - Count The Unique Origin Airports](PySpark/001%20Easy/9672%20count%20the%20unique%20origin%20airports/README.md)
 - [StrataScratch Question ID: 9845 - April Admin Employees](PySpark/001%20Easy/9845%20april%20admin%20employees/README.md)
 - [StrataScratch Question ID: 9847 - Workers By Department Since April](PySpark/001%20Easy/9847%20workers%20by%20department%20since%20april/README.md)
