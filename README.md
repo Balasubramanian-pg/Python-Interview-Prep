@@ -230,7 +230,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2830. Total Traveled Distance](Leetcode/Easy/2830.%20Total%20Traveled%20Distance/README.md)
 - [2853. Highest Salaries Difference](Leetcode/Easy/2853.%20Highest%20Salaries%20Difference/README.md)
 - [2877. Create A Dataframe From List](Leetcode/Easy/2877.%20Create%20a%20DataFrame%20from%20List/README.md)
-- [2878. Get The Size Of A Dataframe](Leetcode/Easy/2878.%20Get%20the%20Size%20of%20a%20DataFrame.md)
+- [2878. Get The Size Of A Dataframe](Leetcode/Easy/2878.%20Get%20the%20Size%20of%20a%20DataFrame/README.md)
 - [2879. Display The First Three Rows](Leetcode/Easy/2879.%20Display%20the%20First%20Three%20Rows.md)
 - [2880. Select Data](Leetcode/Easy/2880.%20Select%20Data.md)
 - [2881. Create A New Column](Leetcode/Easy/2881.%20Create%20a%20New%20Column.md)
