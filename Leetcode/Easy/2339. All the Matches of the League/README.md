@@ -21,3 +21,11 @@ Table: `Teams`
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results.
+
+### Reference SQL Solution
+
+```sql
+-- We need to find all possible match combinations between teams
+-- Each pair of teams plays twice: once with team A as home and team B as away, and vice versa
+-- For n teams, there will be n*(n-1) total matches
+```
