@@ -20,3 +20,22 @@ Table: `cities`
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `HAVING` to filter aggregated groups, `CASE WHEN` conditional logic, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT 
+    state, 
+    GROUP_CONCAT(city ORDER BY city SEPARATOR ', ') AS cities,
+    SUM(CASE WHEN LOWER(LEFT(city, 1)) = LOWER(LEFT(state, 1)) THEN 1 ELSE 0 END) AS matching_letter_count
+FROM 
+    cities
+GROUP BY 
+    state
+HAVING 
+    COUNT(*) >= 3 
+    AND SUM(CASE WHEN LOWER(LEFT(city, 1)) = LOWER(LEFT(state, 1)) THEN 1 ELSE 0 END) >= 1
+ORDER BY 
+    matching_letter_count DESC, 
+    state ASC;
+```
