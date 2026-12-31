@@ -22,3 +22,27 @@ Return `category1`, `category2`, and `customer_count`, ordered by `customer_coun
 ### Approach
 
 First find each user's distinct purchased categories, then self-join on `user_id` with `category1 < category2`, group by category pair, and keep pairs with `>= 3` unique customers.
+
+### Reference SQL Solution
+
+```sql
+WITH UserCategories AS (
+    SELECT DISTINCT
+        pp.user_id,
+        pi.category
+    FROM ProductPurchases pp
+    JOIN ProductInfo pi
+      ON pp.product_id = pi.product_id
+)
+SELECT
+    c1.category AS category1,
+    c2.category AS category2,
+    COUNT(DISTINCT c1.user_id) AS customer_count
+FROM UserCategories c1
+JOIN UserCategories c2
+  ON c1.user_id = c2.user_id
+ AND c1.category < c2.category
+GROUP BY c1.category, c2.category
+HAVING COUNT(DISTINCT c1.user_id) >= 3
+ORDER BY customer_count DESC, category1 ASC, category2 ASC;
+```
