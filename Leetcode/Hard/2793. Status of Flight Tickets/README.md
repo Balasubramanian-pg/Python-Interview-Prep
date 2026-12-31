@@ -44,3 +44,8 @@ FROM PassengerFlightDetails;
 -- This calculates the booking rank for each passenger on their specific flight.
 -- Rank 1 is the earliest booking, Rank 2 is the second earliest, etc.
 ```
+
+### Edge Cases & Review Notes
+
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Confirm tie-breaker sort columns and directions match the specification.
