@@ -172,7 +172,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1327. List The Products Ordered In A Period](Leetcode/Easy/1327.%20List%20the%20Products%20Ordered%20in%20a%20Period/README.md)
 - [1350. Students With Invalid Departments](Leetcode/Easy/1350.%20Students%20With%20Invalid%20Departments/README.md)
 - [1378. Replace Employee Id With The Unique Identifier](Leetcode/Easy/1378.%20Replace%20Employee%20ID%20With%20The%20Unique%20Identifier/README.md)
-- [1407. Top Travellers](Leetcode/Easy/1407.%20Top%20Travellers.md)
+- [1407. Top Travellers](Leetcode/Easy/1407.%20Top%20Travellers/README.md)
 - [1421. Npv Queries](Leetcode/Easy/1421.%20NPV%20Queries.md)
 - [1435. Create A Session Bar Chart](Leetcode/Easy/1435.%20Create%20a%20Session%20Bar%20Chart.md)
 - [1484. Group Sold Products By The Date](Leetcode/Easy/1484.%20Group%20Sold%20Products%20By%20The%20Date.md)
