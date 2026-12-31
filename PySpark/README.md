@@ -161,7 +161,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9636]` **Cheapest Neighborhoods With Real Beds And Internet**](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet.md) — *Hard* (Filtering & Conditional Logic)
 - [`[9642]` **Find The Number Of Unique Properties**](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties.md) — *Hard* (Data Transformation & Analytics)
 - [`[10073]` **Favorite Host Nationality**](002%20Medium/10073%20favorite%20host%20nationality/README.md) — *Medium* (Data Transformation & Analytics)
-- [`[10078]` **Matching Similar Hosts And Guests**](002%20Medium/10078%20matching%20similar%20hosts%20and%20guests.md) — *Medium* (Joins & Relational Data)
+- [`[10078]` **Matching Similar Hosts And Guests**](002%20Medium/10078%20matching%20similar%20hosts%20and%20guests/README.md) — *Medium* (Joins & Relational Data)
 - [`[10159]` **Ranking Most Active Guests**](002%20Medium/10159%20ranking%20most%20active%20guests.md) — *Medium* (Window Functions & Ranking)
 
 ### Salesforce (8 Questions)
@@ -257,7 +257,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9915]` **Highest Cost Orders**](001%20Easy/9915%20highest%20cost%20orders/README.md) — *Easy* (Tech Industry)
 - [`[10065]` **Find Whether The Number Of Seniors Works At Meta Facebook**](002%20Medium/10065%20find%20whether%20the%20number%20of%20seniors%20works%20at%20meta%20f/README.md) — *Medium* (Meta / Facebook)
 - [`[10077]` **Income By Title And Gender**](002%20Medium/10077%20income%20by%20title%20and%20gender/README.md) — *Medium* (Salesforce)
-- [`[10078]` **Matching Similar Hosts And Guests**](002%20Medium/10078%20matching%20similar%20hosts%20and%20guests.md) — *Medium* (Airbnb)
+- [`[10078]` **Matching Similar Hosts And Guests**](002%20Medium/10078%20matching%20similar%20hosts%20and%20guests/README.md) — *Medium* (Airbnb)
 - [`[10087]` **Find All Posts Which Were Reacted To With A Heart**](002%20Medium/10087%20find%20all%20posts%20which%20were%20reacted%20to%20with%20a%20heart.md) — *Medium* (Meta / Facebook)
 - [`[10142]` **No Order Customers**](002%20Medium/10142%20no%20order%20customers.md) — *Medium* (City of Los Angeles)
 - [`[10171]` **Find The Genre Of The Person With The Most Number Of Oscar Winnings**](003%20Hard/10171%20find%20the%20genre%20of%20the%20person%20with%20the%20most%20number%20.md) — *Hard* (Netflix)
@@ -493,7 +493,7 @@ Essential reading for senior data engineering technical rounds:
 | `10068` | **User Email Labels** | 🟡 `Medium` | Google | Data Transformation & Analytics | [View Solution](002%20Medium/10068%20user%20email%20labels/README.md) |
 | `10073` | **Favorite Host Nationality** | 🟡 `Medium` | Airbnb | Data Transformation & Analytics | [View Solution](002%20Medium/10073%20favorite%20host%20nationality/README.md) |
 | `10077` | **Income By Title And Gender** | 🟡 `Medium` | Salesforce | Joins & Relational Data | [View Solution](002%20Medium/10077%20income%20by%20title%20and%20gender/README.md) |
-| `10078` | **Matching Similar Hosts And Guests** | 🟡 `Medium` | Airbnb | Joins & Relational Data | [View Solution](002%20Medium/10078%20matching%20similar%20hosts%20and%20guests.md) |
+| `10078` | **Matching Similar Hosts And Guests** | 🟡 `Medium` | Airbnb | Joins & Relational Data | [View Solution](002%20Medium/10078%20matching%20similar%20hosts%20and%20guests/README.md) |
 | `10087` | **Find All Posts Which Were Reacted To With A Heart** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/10087%20find%20all%20posts%20which%20were%20reacted%20to%20with%20a%20heart.md) |
 | `10090` | **Find The Percentage Of Shipable Orders** | 🟡 `Medium` | City of Los Angeles | Window Functions & Ranking | [View Solution](002%20Medium/10090%20find%20the%20percentage%20of%20shipable%20orders.md) |
 | `10128` | **Abigail Breslin Nominations** | 🟢 `Easy` | Tech Industry | Date & Time Analytics | [View Solution](001%20Easy/10128%20abigail%20breslin%20nominations/README.md) |
