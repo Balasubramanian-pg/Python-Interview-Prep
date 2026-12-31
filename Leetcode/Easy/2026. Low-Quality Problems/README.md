@@ -20,3 +20,13 @@ Let's break down the solution.
 ### Approach
 
 The reference SQL query filters and projects the required columns directly from the source table(s).
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    problem_id,
+    (likes * 100.0) / (likes + dislikes) AS like_percentage
+FROM Problems
+WHERE (likes * 100.0) / (likes + dislikes) < 60
+```
