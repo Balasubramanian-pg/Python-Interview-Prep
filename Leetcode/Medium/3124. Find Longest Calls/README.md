@@ -18,4 +18,6 @@ Return `first_name`, `type`, and `duration_formatted`, ordered by `type DESC`, `
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Join `Calls` with `Contacts`, rank durations descending within each call `type` using `ROW_NUMBER()`, keep top 3 per type, and format duration as `HH:MM:SS`.
