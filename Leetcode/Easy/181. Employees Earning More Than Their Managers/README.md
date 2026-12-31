@@ -14,3 +14,12 @@ To solve this problem, I need to find employees whose salary is higher than thei
 ### Approach
 
 The reference SQL query solves this problem using table joins to combine related entities.
+
+### Reference SQL Solution
+
+```sql
+SELECT e.name AS Employee
+FROM Employee e
+JOIN Employee m ON e.managerId = m.id
+WHERE e.salary > m.salary;
+```
