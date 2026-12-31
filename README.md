@@ -563,7 +563,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 10315 - Cities With The Most Expensive Homes](PySpark/002%20Medium/10315%20cities%20with%20the%20most%20expensive%20homes/README.md)
 - [StrataScratch Question ID: 10318 - New Products](PySpark/002%20Medium/10318%20new%20products/README.md)
 - [StrataScratch Question ID: 10322 - Finding User Purchases](PySpark/002%20Medium/10322%20finding%20user%20purchases/README.md)
-- [StrataScratch Question ID: 10351 - Activity Rank](PySpark/002%20Medium/10351%20activity%20rank.md)
+- [StrataScratch Question ID: 10351 - Activity Rank](PySpark/002%20Medium/10351%20activity%20rank/README.md)
 - [StrataScratch Question ID: 10553 - Finding Purchases](PySpark/002%20Medium/10553%20finding%20purchases.md)
 - [StrataScratch Question ID: 2032 - Signups By Billing Cycle](PySpark/002%20Medium/2032%20signups%20by%20billing%20cycle.md)
 - [StrataScratch Question ID: 2039 - Products Report Summary](PySpark/002%20Medium/2039%20products%20report%20summary.md)
