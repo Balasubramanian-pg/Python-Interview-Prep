@@ -302,7 +302,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1308. Running Total For Different Genders](Leetcode/Medium/1308.%20Running%20Total%20for%20Different%20Genders/README.md)
 - [1321. Restaurant Growth](Leetcode/Medium/1321.%20Restaurant%20Growth/README.md)
 - [1341. Movie Rating](Leetcode/Medium/1341.%20Movie%20Rating/README.md)
-- [1355. Activity Participants](Leetcode/Medium/1355.%20Activity%20Participants.md)
+- [1355. Activity Participants](Leetcode/Medium/1355.%20Activity%20Participants/README.md)
 - [1364. Number Of Trusted Contacts Of A Customer](Leetcode/Medium/1364.%20Number%20of%20Trusted%20Contacts%20of%20a%20Customer.md)
 - [1393. Capital Gain Loss](Leetcode/Medium/1393.%20Capital%20Gain-Loss.md)
 - [1398. Customers Who Bought Products A And B But Not C](Leetcode/Medium/1398.%20Customers%20Who%20Bought%20Products%20A%20and%20B%20but%20Not%20C.md)
