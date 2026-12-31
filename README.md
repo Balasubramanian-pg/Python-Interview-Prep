@@ -294,7 +294,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1174. Immediate Food Delivery Ii](Leetcode/Medium/1174.%20Immediate%20Food%20Delivery%20II/README.md)
 - [1193. Monthly Transactions I](Leetcode/Medium/1193.%20Monthly%20Transactions%20I/README.md)
 - [1204. Last Person To Fit In The Bus](Leetcode/Medium/1204.%20Last%20Person%20to%20Fit%20in%20the%20Bus/README.md)
-- [1205. Monthly Transactions Ii](Leetcode/Medium/1205.%20Monthly%20Transactions%20II.md)
+- [1205. Monthly Transactions Ii](Leetcode/Medium/1205.%20Monthly%20Transactions%20II/README.md)
 - [1212. Team Scores In Football Tournament](Leetcode/Medium/1212.%20Team%20Scores%20in%20Football%20Tournament.md)
 - [1264. Page Recommendations](Leetcode/Medium/1264.%20Page%20Recommendations.md)
 - [1270. All People Report To The Given Manager](Leetcode/Medium/1270.%20All%20People%20Report%20to%20the%20Given%20Manager.md)
