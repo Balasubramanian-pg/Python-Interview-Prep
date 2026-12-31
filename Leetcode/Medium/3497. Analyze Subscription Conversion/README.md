@@ -57,3 +57,49 @@ The result should be a table ordered by `user_id` in ascending order.
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, table joins to combine related entities, `GROUP BY` aggregation, `DISTINCT` to eliminate duplicates, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH converting_users AS (
+    SELECT DISTINCT user_id
+    FROM UserActivity
+    WHERE activity_type = 'paid'
+    AND user_id IN (
+        SELECT DISTINCT user_id
+        FROM UserActivity
+        WHERE activity_type = 'free_trial'
+    )
+),
+
+trial_avg AS (
+    SELECT
+        user_id,
+        ROUND(AVG(activity_duration), 2) AS trial_avg_duration
+    FROM UserActivity
+    WHERE activity_type = 'free_trial'
+    GROUP BY user_id
+),
+
+paid_avg AS (
+    SELECT
+        user_id,
+        ROUND(AVG(activity_duration), 2) AS paid_avg_duration
+    FROM UserActivity
+    WHERE activity_type = 'paid'
+    GROUP BY user_id
+)
+
+SELECT
+    c.user_id,
+    t.trial_avg_duration,
+    p.paid_avg_duration
+FROM
+    converting_users c
+JOIN
+    trial_avg t ON c.user_id = t.user_id
+JOIN
+    paid_avg p ON c.user_id = p.user_id
+ORDER BY
+    c.user_id ASC;
+```
