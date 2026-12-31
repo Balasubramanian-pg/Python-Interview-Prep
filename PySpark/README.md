@@ -150,7 +150,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10295]` **Most Active Users On Messenger**](003%20Hard/10295%20most%20active%20users%20on%20messenger/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[10296]` **Meta/facebook Accounts**](002%20Medium/10296%20meta%20facebook%20accounts/README.md) — *Medium* (Aggregations & Grouping)
 - [`[10297]` **Comments Distribution**](003%20Hard/10297%20comments%20distribution/README.md) — *Hard* (Joins & Relational Data)
-- [`[10352]` **Users By Average Session Time**](003%20Hard/10352%20users%20by%20average%20session%20time.md) — *Hard* (Window Functions & Ranking)
+- [`[10352]` **Users By Average Session Time**](003%20Hard/10352%20users%20by%20average%20session%20time/README.md) — *Hard* (Window Functions & Ranking)
 - [`[10548]` **Top Actor Ratings By Genre**](003%20Hard/10548%20top%20actor%20ratings%20by%20genre.md) — *Hard* (Window Functions & Ranking)
 
 ### Airbnb (9 Questions)
@@ -355,7 +355,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10319]` **Monthly Percentage Difference**](003%20Hard/10319%20monthly%20percentage%20difference/README.md) — *Hard* (Salesforce)
 - [`[10322]` **Finding User Purchases**](002%20Medium/10322%20finding%20user%20purchases/README.md) — *Medium* (Amazon)
 - [`[10351]` **Activity Rank**](002%20Medium/10351%20activity%20rank/README.md) — *Medium* (Google)
-- [`[10352]` **Users By Average Session Time**](003%20Hard/10352%20users%20by%20average%20session%20time.md) — *Hard* (Meta / Facebook)
+- [`[10352]` **Users By Average Session Time**](003%20Hard/10352%20users%20by%20average%20session%20time/README.md) — *Hard* (Meta / Facebook)
 - [`[10548]` **Top Actor Ratings By Genre**](003%20Hard/10548%20top%20actor%20ratings%20by%20genre.md) — *Hard* (Meta / Facebook)
 - [`[10553]` **Finding Purchases**](002%20Medium/10553%20finding%20purchases/README.md) — *Medium* (Amazon)
 
@@ -530,7 +530,7 @@ Essential reading for senior data engineering technical rounds:
 | `10322` | **Finding User Purchases** | 🟡 `Medium` | Amazon | Window Functions & Ranking | [View Solution](002%20Medium/10322%20finding%20user%20purchases/README.md) |
 | `10324` | **Distances Traveled** | 🔴 `Hard` | Lyft | Data Transformation & Analytics | [View Solution](003%20Hard/10324%20distances%20traveled/README.md) |
 | `10351` | **Activity Rank** | 🟡 `Medium` | Google | Window Functions & Ranking | [View Solution](002%20Medium/10351%20activity%20rank/README.md) |
-| `10352` | **Users By Average Session Time** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10352%20users%20by%20average%20session%20time.md) |
+| `10352` | **Users By Average Session Time** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10352%20users%20by%20average%20session%20time/README.md) |
 | `10353` | **Workers With The Highest Salaries** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/10353%20workers%20with%20the%20highest%20salaries/README.md) |
 | `10354` | **Most Profitable Companies** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/10354%20most%20profitable%20companies.md) |
 | `10548` | **Top Actor Ratings By Genre** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10548%20top%20actor%20ratings%20by%20genre.md) |
