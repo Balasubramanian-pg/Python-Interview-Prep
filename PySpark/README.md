@@ -185,7 +185,7 @@ Essential reading for senior data engineering technical rounds:
 
 ### Amazon (4 Questions)
 - [`[2057]` **Weight For First Shipment**](003%20Hard/2057.%20Weight%20For%20First%20Shipment/README.md) — *Hard* (Date & Time Analytics)
-- [`[2136]` **Customer Tracking**](003%20Hard/2136%20customer%20tracking/README.md) — *Hard* (Window Functions & Ranking)
+- [`[2136]` **Customer Tracking**](003%20Hard/2136.%20Customer%20Tracking/README.md) — *Hard* (Window Functions & Ranking)
 - [`[10322]` **Finding User Purchases**](002%20Medium/10322.%20Finding%20User%20Purchases/README.md) — *Medium* (Window Functions & Ranking)
 - [`[10553]` **Finding Purchases**](002%20Medium/10553.%20Finding%20Purchases/README.md) — *Medium* (Window Functions & Ranking)
 
@@ -343,7 +343,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2053]` **Retention Rate**](003%20Hard/2053.%20Retention%20Rate/README.md) — *Hard* (Salesforce)
 - [`[2054]` **Consecutive Days**](003%20Hard/2054.%20Consecutive%20Days/README.md) — *Hard* (Salesforce)
 - [`[2058]` **Total Shipment Weight**](001%20Easy/2058.%20Total%20Shipment%20Weight/README.md) — *Easy* (Tech Industry)
-- [`[2136]` **Customer Tracking**](003%20Hard/2136%20customer%20tracking/README.md) — *Hard* (Amazon)
+- [`[2136]` **Customer Tracking**](003%20Hard/2136.%20Customer%20Tracking/README.md) — *Hard* (Amazon)
 - [`[9892]` **Second Highest Salary**](002%20Medium/9892.%20Second%20Highest%20Salary/README.md) — *Medium* (Tech Industry)
 - [`[10046]` **Top 5 States With 5 Star Businesses**](003%20Hard/10046.%20Top%205%20States%20With%205%20Star%20Businesses/README.md) — *Hard* (Meta / Facebook)
 - [`[10090]` **Find The Percentage Of Shipable Orders**](002%20Medium/10090.%20Find%20The%20Percentage%20Of%20Shipable%20Orders/README.md) — *Medium* (City of Los Angeles)
@@ -436,7 +436,7 @@ Essential reading for senior data engineering technical rounds:
 | `2104` | **User With Most Approved Flags** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2104.%20User%20With%20Most%20Approved%20Flags/README.md) |
 | `2125` | **Process A Refund** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2125.%20Process%20A%20Refund/README.md) |
 | `2126` | **Account Registrations** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/2126.%20Account%20Registrations/README.md) |
-| `2136` | **Customer Tracking** | 🔴 `Hard` | Amazon | Window Functions & Ranking | [View Solution](003%20Hard/2136%20customer%20tracking/README.md) |
+| `2136` | **Customer Tracking** | 🔴 `Hard` | Amazon | Window Functions & Ranking | [View Solution](003%20Hard/2136.%20Customer%20Tracking/README.md) |
 | `2150` | **Customers Who Purchased The Same Product** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2150.%20Customers%20Who%20Purchased%20The%20Same%20Product/README.md) |
 | `2160` | **Oregon's Prior Month's Sales** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/2160.%20Oregon%20S%20Prior%20Month%20S%20Sales/README.md) |
 | `2163` | **Sorting Movies By Duration Time** | 🟡 `Medium` | Netflix | Date & Time Analytics | [View Solution](002%20Medium/2163.%20Sorting%20Movies%20By%20Duration%20Time/README.md) |
