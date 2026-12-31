@@ -516,7 +516,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 10183 - Total Cost Of Orders](PySpark/001%20Easy/10183.%20Total%20Cost%20Of%20Orders/README.md)
 - [StrataScratch Question ID: 10299 - Finding Updated Records](PySpark/001%20Easy/10299.%20Finding%20Updated%20Records/README.md)
 - [StrataScratch Question ID: 10308 - Salaries Differences](PySpark/001%20Easy/10308.%20Salaries%20Differences/README.md)
-- [StrataScratch Question ID: 10353 - Workers With The Highest Salaries](PySpark/001%20Easy/10353%20workers%20with%20the%20highest%20salaries/README.md)
+- [StrataScratch Question ID: 10353 - Workers With The Highest Salaries](PySpark/001%20Easy/10353.%20Workers%20With%20The%20Highest%20Salaries/README.md)
 - [StrataScratch Question ID: 2001 - Share Of Loan Balance](PySpark/001%20Easy/2001%20share%20of%20loan%20balance/README.md)
 - [StrataScratch Question ID: 2006 - Users Activity Per Month Day](PySpark/001%20Easy/2006%20users%20activity%20per%20month%20day/README.md)
 - [StrataScratch Question ID: 2024 - Unique Users Per Client Per Month](PySpark/001%20Easy/2024%20unique%20users%20per%20client%20per%20month/README.md)
