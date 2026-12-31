@@ -100,7 +100,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9847]` **Workers By Department Since April**](001%20Easy/9847.%20Workers%20By%20Department%20Since%20April/README.md) — *Easy* (Joins & Relational Data)
 - [`[9870]` **Highest Salary**](002%20Medium/9870.%20Highest%20Salary/README.md) — *Medium* (Aggregations & Grouping)
 - [`[9881]` **Titanic Survivors And Non-survivors**](002%20Medium/9881.%20Titanic%20Survivors%20And%20Non%20Survivors/README.md) — *Medium* (Joins & Relational Data)
-- [`[9892]` **Second Highest Salary**](002%20Medium/9892%20second%20highest%20salary/README.md) — *Medium* (Window Functions & Ranking)
+- [`[9892]` **Second Highest Salary**](002%20Medium/9892.%20Second%20Highest%20Salary/README.md) — *Medium* (Window Functions & Ranking)
 - [`[9895]` **Duplicate Emails**](001%20Easy/9895.%20Duplicate%20Emails/README.md) — *Easy* (Aggregations & Grouping)
 - [`[9897]` **Highest Salary In Department**](003%20Hard/9897%20highest%20salary%20in%20department/README.md) — *Hard* (Joins & Relational Data)
 - [`[9900]` **Median Salary**](003%20Hard/9900%20median%20salary/README.md) — *Hard* (Data Transformation & Analytics)
@@ -344,7 +344,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2054]` **Consecutive Days**](003%20Hard/2054%20consecutive%20days/README.md) — *Hard* (Salesforce)
 - [`[2058]` **Total Shipment Weight**](001%20Easy/2058.%20Total%20Shipment%20Weight/README.md) — *Easy* (Tech Industry)
 - [`[2136]` **Customer Tracking**](003%20Hard/2136%20customer%20tracking/README.md) — *Hard* (Amazon)
-- [`[9892]` **Second Highest Salary**](002%20Medium/9892%20second%20highest%20salary/README.md) — *Medium* (Tech Industry)
+- [`[9892]` **Second Highest Salary**](002%20Medium/9892.%20Second%20Highest%20Salary/README.md) — *Medium* (Tech Industry)
 - [`[10046]` **Top 5 States With 5 Star Businesses**](003%20Hard/10046%20top%205%20states%20with%205%20star%20businesses/README.md) — *Hard* (Meta / Facebook)
 - [`[10090]` **Find The Percentage Of Shipable Orders**](002%20Medium/10090.%20Find%20The%20Percentage%20Of%20Shipable%20Orders/README.md) — *Medium* (City of Los Angeles)
 - [`[10148]` **Find The Top 5 Cities With The Most 5 Star Businesses**](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines/README.md) — *Hard* (Tech Industry)
@@ -469,7 +469,7 @@ Essential reading for senior data engineering technical rounds:
 | `9847` | **Workers By Department Since April** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9847.%20Workers%20By%20Department%20Since%20April/README.md) |
 | `9870` | **Highest Salary** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9870.%20Highest%20Salary/README.md) |
 | `9881` | **Titanic Survivors And Non-survivors** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/9881.%20Titanic%20Survivors%20And%20Non%20Survivors/README.md) |
-| `9892` | **Second Highest Salary** | 🟡 `Medium` | Tech Industry | Window Functions & Ranking | [View Solution](002%20Medium/9892%20second%20highest%20salary/README.md) |
+| `9892` | **Second Highest Salary** | 🟡 `Medium` | Tech Industry | Window Functions & Ranking | [View Solution](002%20Medium/9892.%20Second%20Highest%20Salary/README.md) |
 | `9895` | **Duplicate Emails** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9895.%20Duplicate%20Emails/README.md) |
 | `9897` | **Highest Salary In Department** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](003%20Hard/9897%20highest%20salary%20in%20department/README.md) |
 | `9900` | **Median Salary** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/9900%20median%20salary/README.md) |
