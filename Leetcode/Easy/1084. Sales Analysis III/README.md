@@ -36,3 +36,8 @@ AND p.product_id NOT IN (
     WHERE s.sale_date < '2019-01-01' OR s.sale_date > '2019-03-31'
 );
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
