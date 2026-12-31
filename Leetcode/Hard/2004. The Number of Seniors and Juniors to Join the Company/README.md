@@ -66,3 +66,9 @@ SELECT 'Senior' AS experience, senior_count AS accepted_candidates FROM MaxSenio
 UNION ALL
 SELECT 'Junior' AS experience, junior_count AS accepted_candidates FROM MaxJuniors
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Confirm tie-breaker sort columns and directions match the specification.
