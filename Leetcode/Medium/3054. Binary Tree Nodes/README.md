@@ -20,3 +20,17 @@ Table: `Tree`
 ### Approach
 
 The reference SQL query solves this problem using `CASE WHEN` conditional logic, `DISTINCT` to eliminate duplicates, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+  N,
+  CASE
+    WHEN P IS NULL THEN 'Root'
+    WHEN N IN (SELECT DISTINCT P FROM Tree WHERE P IS NOT NULL) THEN 'Inner'
+    ELSE 'Leaf'
+  END AS Type
+FROM Tree
+ORDER BY N;
+```
