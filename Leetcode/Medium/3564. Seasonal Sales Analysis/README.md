@@ -136,3 +136,40 @@ The result table is ordered by season in ascending order.
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, table joins to combine related entities, `GROUP BY` aggregation, `CASE WHEN` conditional logic, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH AggregatedSales AS (
+    SELECT
+        CASE
+            WHEN MONTH(s.sale_date) IN (12,1,2) THEN 'Winter'
+            WHEN MONTH(s.sale_date) IN (3,4,5) THEN 'Spring'
+            WHEN MONTH(s.sale_date) IN (6,7,8) THEN 'Summer'
+            ELSE 'Fall'        -- Covers 9, 10, 11
+        END AS season,         -- 1. Determine the season for each sale
+        p.category,            -- 2. Get the product category
+        SUM(s.quantity) AS total_quantity, -- 3. Calculate total quantity sold per category per season
+        SUM(s.quantity * s.price) AS total_revenue -- 4. Calculate total revenue per category per season
+    FROM sales s
+    JOIN products p ON s.product_id = p.product_id -- Link sales to products to get category
+    GROUP BY season, p.category -- Group results to aggregate by season and category
+),
+RankedSales AS (
+    SELECT
+        season,
+        category,
+        total_quantity,
+        total_revenue,
+        ROW_NUMBER() OVER (PARTITION BY season ORDER BY total_quantity DESC, total_revenue DESC) AS rn -- 5. Rank categories within each season
+    FROM AggregatedSales
+)
+SELECT
+    season,
+    category,
+    total_quantity,
+    total_revenue
+FROM RankedSales
+WHERE rn = 1 -- 6. Select only the top-ranked category for each season
+ORDER BY season ASC; -- 7. Order the final result by season
+```
