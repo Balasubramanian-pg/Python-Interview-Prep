@@ -31,3 +31,8 @@ JOIN Toppings t3
   ON t2.topping_name < t3.topping_name
 ORDER BY total_cost DESC, pizza ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Strict `<` comparisons prevent duplicate combinations and ensure toppings inside each pizza are alphabetically sorted.
+- Round `total_cost` to 2 decimal places.
