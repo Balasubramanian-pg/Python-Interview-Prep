@@ -21,3 +21,48 @@ Table: `Drivers`
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, table joins to combine related entities, `GROUP BY` aggregation, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH driver_metrics AS (
+    SELECT 
+        v.fuel_type,
+        d.driver_id,
+        ROUND(AVG(t.rating), 2) AS rating,
+        SUM(t.distance) AS distance,
+        d.accidents
+    FROM 
+        Vehicles v
+    JOIN 
+        Trips t ON v.vehicle_id = t.vehicle_id
+    JOIN 
+        Drivers d ON v.driver_id = d.driver_id
+    GROUP BY 
+        v.fuel_type, d.driver_id
+),
+ranked_drivers AS (
+    SELECT 
+        fuel_type,
+        driver_id,
+        rating,
+        distance,
+        RANK() OVER (
+            PARTITION BY fuel_type 
+            ORDER BY rating DESC, distance DESC, accidents ASC
+        ) AS driver_rank
+    FROM 
+        driver_metrics
+)
+SELECT 
+    fuel_type,
+    driver_id,
+    rating,
+    distance
+FROM 
+    ranked_drivers
+WHERE 
+    driver_rank = 1
+ORDER BY 
+    fuel_type ASC;
+```
