@@ -30,3 +30,7 @@ HAVING COUNT(employee_id) = (
     ) AS counts
 );
 ```
+
+### Edge Cases & Review Notes
+
+- Keep row-level filters in `WHERE` and group-level filters in `HAVING`.
