@@ -370,7 +370,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2984. Find Peak Calling Hours For Each City](Leetcode/Medium/2984.%20Find%20Peak%20Calling%20Hours%20for%20Each%20City/README.md)
 - [2986. Find Third Transaction](Leetcode/Medium/2986.%20Find%20Third%20Transaction/README.md)
 - [2988. Manager Of The Largest Department](Leetcode/Medium/2988.%20Manager%20of%20the%20Largest%20Department/README.md)
-- [2989. Class Performance](Leetcode/Medium/2989.%20Class%20Performance.md)
+- [2989. Class Performance](Leetcode/Medium/2989.%20Class%20Performance/README.md)
 - [2993. Friday Purchases I](Leetcode/Medium/2993.%20Friday%20Purchases%20I.md)
 - [3050. Pizza Toppings Cost Analysis](Leetcode/Medium/3050.%20Pizza%20Toppings%20Cost%20Analysis.md)
 - [3054. Binary Tree Nodes](Leetcode/Medium/3054.%20Binary%20Tree%20Nodes.md)
