@@ -56,3 +56,9 @@ FROM
 ORDER BY
     visited_on;
 ```
+
+### Edge Cases & Review Notes
+
+- Check rounding precision and guard against division by zero on empty groups.
+- Keep row-level filters in `WHERE` and group-level filters in `HAVING`.
+- Confirm tie-breaker sort columns and directions match the specification.
