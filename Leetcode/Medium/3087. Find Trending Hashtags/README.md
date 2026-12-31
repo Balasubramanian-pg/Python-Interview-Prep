@@ -38,3 +38,7 @@ GROUP BY hashtag
 ORDER BY hashtag_count DESC, hashtag
 LIMIT 3;  -- Return only the top 3 hashtags
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
