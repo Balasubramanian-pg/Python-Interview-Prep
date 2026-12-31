@@ -31,3 +31,7 @@ FROM
 LEFT JOIN
     NPV n ON q.id = n.id AND q.year = n.year
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
