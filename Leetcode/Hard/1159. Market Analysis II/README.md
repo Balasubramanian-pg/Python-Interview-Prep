@@ -46,3 +46,9 @@ FROM
         ON u.user_id = o.seller_id AND o.rk = 2
     LEFT JOIN items AS i ON o.item_id = i.item_id;
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Confirm tie-breaker sort columns and directions match the specification.
