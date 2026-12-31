@@ -109,3 +109,8 @@ JOIN (
 JOIN Department d
   ON e.departmentId = d.id;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
