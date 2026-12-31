@@ -199,7 +199,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1757. Recyclable And Low Fat Products](Leetcode/Easy/1757.%20Recyclable%20and%20Low%20Fat%20Products/README.md)
 - [1777. Product'S Price For Each Store](Leetcode/Easy/1777.%20Product%27s%20Price%20for%20Each%20Store/README.md)
 - [1789. Primary Department For Each Employee](Leetcode/Easy/1789.%20Primary%20Department%20for%20Each%20Employee/README.md)
-- [1795. Rearrange Products Table](Leetcode/Easy/1795.%20Rearrange%20Products%20Table.md)
+- [1795. Rearrange Products Table](Leetcode/Easy/1795.%20Rearrange%20Products%20Table/README.md)
 - [1809. Ad Free Sessions](Leetcode/Easy/1809.%20Ad-Free%20Sessions.md)
 - [181. Employees Earning More Than Their Managers](Leetcode/Easy/181.%20Employees%20Earning%20More%20Than%20Their%20Managers.md)
 - [182. Duplicate Emails](Leetcode/Easy/182.%20Duplicate%20Emails.md)
