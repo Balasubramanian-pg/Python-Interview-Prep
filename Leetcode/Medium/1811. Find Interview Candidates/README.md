@@ -21,3 +21,37 @@ Let's break this down into steps:
 ### Approach
 
 The reference SQL query solves this problem using window functions for ranking or row-to-row comparisons, `GROUP BY` aggregation, `HAVING` to filter aggregated groups, `UNION` to combine result sets, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT name, mail
+FROM Users
+WHERE user_id IN (
+    -- Users who won gold medal in at least 3 different contests
+    SELECT gold_medal
+    FROM Contests
+    GROUP BY gold_medal
+    HAVING COUNT(*) >= 3
+
+    UNION
+
+    -- Users who won any medal in 3 or more consecutive contests
+    SELECT user_id
+    FROM (
+        SELECT
+            user_id,
+            contest_id,
+            contest_id - ROW_NUMBER() OVER (PARTITION BY user_id ORDER BY contest_id) AS grp
+        FROM (
+            SELECT contest_id, gold_medal AS user_id FROM Contests
+            UNION ALL
+            SELECT contest_id, silver_medal AS user_id FROM Contests
+            UNION ALL
+            SELECT contest_id, bronze_medal AS user_id FROM Contests
+        ) AS medals
+    ) AS consecutive_check
+    GROUP BY user_id, grp
+    HAVING COUNT(*) >= 3
+);
+```
