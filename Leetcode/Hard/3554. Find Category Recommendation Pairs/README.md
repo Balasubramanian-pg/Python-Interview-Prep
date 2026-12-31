@@ -19,4 +19,6 @@ Return `category1`, `category2`, and `customer_count`, ordered by `customer_coun
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+First find each user's distinct purchased categories, then self-join on `user_id` with `category1 < category2`, group by category pair, and keep pairs with `>= 3` unique customers.
