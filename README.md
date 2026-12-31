@@ -181,7 +181,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1527. Patients With A Condition](Leetcode/Easy/1527.%20Patients%20With%20a%20Condition/README.md)
 - [1543. Fix Product Name Format](Leetcode/Easy/1543.%20Fix%20Product%20Name%20Format/README.md)
 - [1565. Unique Orders And Customers Per Month](Leetcode/Easy/1565.%20Unique%20Orders%20and%20Customers%20Per%20Month/README.md)
-- [1571. Warehouse Manager](Leetcode/Easy/1571.%20Warehouse%20Manager.md)
+- [1571. Warehouse Manager](Leetcode/Easy/1571.%20Warehouse%20Manager/README.md)
 - [1581. Customer Who Visited But Did Not Make Any Transactions](Leetcode/Easy/1581.%20Customer%20Who%20Visited%20but%20Did%20Not%20Make%20Any%20Transactions.md)
 - [1587. Bank Account Summary Ii](Leetcode/Easy/1587.%20Bank%20Account%20Summary%20II.md)
 - [1607. Sellers With No Sales](Leetcode/Easy/1607.%20Sellers%20With%20No%20Sales.md)
