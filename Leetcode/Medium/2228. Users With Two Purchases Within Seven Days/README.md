@@ -31,3 +31,7 @@ AND p1.purchase_id < p2.purchase_id
 WHERE ABS(DATEDIFF(p1.purchase_date, p2.purchase_date)) BETWEEN 0 AND 7
 ORDER BY p1.user_id
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
