@@ -11,3 +11,17 @@ Given a wide pandas `DataFrame` named `report` with columns `product`, `quarter_
 ### Approach
 
 Use `pd.melt` with `id_vars=['product']`, `var_name='quarter'`, and `value_name='sales'` to unpivot wide data to long format.
+
+### Python (Pandas) Solution
+
+```python
+import pandas as pd
+
+def meltTable(report: pd.DataFrame) -> pd.DataFrame:
+    return pd.melt(
+        report,
+        id_vars=['product'],
+        var_name='quarter',
+        value_name='sales',
+    )
+```
