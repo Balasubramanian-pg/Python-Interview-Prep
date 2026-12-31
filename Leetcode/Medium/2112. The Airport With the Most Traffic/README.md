@@ -21,3 +21,22 @@ Let's build the solution incrementally:
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, `GROUP BY` aggregation, `UNION` to combine result sets.
+
+### Reference SQL Solution
+
+```sql
+WITH traffic AS (
+    SELECT airport_id, SUM(flights) AS total_flights
+    FROM (
+        SELECT departure_airport AS airport_id, flights_count AS flights
+        FROM Flights
+        UNION ALL
+        SELECT arrival_airport AS airport_id, flights_count AS flights
+        FROM Flights
+    ) AS combined
+    GROUP BY airport_id
+)
+SELECT airport_id
+FROM traffic
+WHERE total_flights = (SELECT MAX(total_flights) FROM traffic);
+```
