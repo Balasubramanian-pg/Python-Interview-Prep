@@ -37,3 +37,8 @@ LEFT JOIN Confirmations c
   ON s.user_id = c.user_id
 GROUP BY s.user_id;
 ```
+
+### Edge Cases & Review Notes
+
+- Use `LEFT JOIN` so users with zero confirmation requests appear with `0.00`.
+- Avoid division by zero when a user has no rows in `Confirmations`.
