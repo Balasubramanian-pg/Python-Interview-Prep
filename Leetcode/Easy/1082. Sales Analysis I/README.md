@@ -14,3 +14,28 @@ Let me solve this problem step by step while explaining my thought process.
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `HAVING` to filter aggregated groups.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    seller_id
+FROM
+    Sales
+GROUP BY
+    seller_id
+HAVING
+    SUM(price) = (
+        SELECT
+            MAX(total_sales)
+        FROM (
+            SELECT
+                seller_id,
+                SUM(price) AS total_sales
+            FROM
+                Sales
+            GROUP BY
+                seller_id
+        ) AS seller_totals
+    );
+```
