@@ -226,7 +226,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [2010. The Number Of Seniors And Juniors To Join The Company Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2010.%20The%20Number%20of%20Seniors%20and%20Juniors%20to%20Join%20the%20Company%20II/README.md)
 - [2118. Build The Equation](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2118.%20Build%20the%20Equation/README.md)
 - [2153. The Number Of Passengers In Each Bus Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2153.%20The%20Number%20of%20Passengers%20in%20Each%20Bus%20II/README.md)
-- [2173. Longest Winning Streak](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2173.%20Longest%20Winning%20Streak.md)
+- [2173. Longest Winning Streak](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2173.%20Longest%20Winning%20Streak/README.md)
 - [2199. Finding The Topic Of Each Post](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2199.%20Finding%20the%20Topic%20of%20Each%20Post.md)
 - [2252. Dynamic Pivoting Of A Table](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2252.%20Dynamic%20Pivoting%20of%20a%20Table.md)
 - [2253. Dynamic Unpivoting Of A Table](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2253.%20Dynamic%20Unpivoting%20of%20a%20Table.md)
