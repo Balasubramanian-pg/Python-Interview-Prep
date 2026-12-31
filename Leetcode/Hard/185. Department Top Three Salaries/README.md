@@ -21,3 +21,21 @@ Return `Department`, `Employee`, and `Salary` in any order.
 ### Approach
 
 Use `DENSE_RANK()` partitioned by `departmentId` ordered by `salary DESC` so tied salaries share a rank, then keep `rn <= 3`.
+
+### Reference SQL Solution
+
+```sql
+WITH Ranked AS (
+    SELECT
+        d.name AS Department,
+        e.name AS Employee,
+        e.salary AS Salary,
+        DENSE_RANK() OVER (PARTITION BY e.departmentId ORDER BY e.salary DESC) AS rnk
+    FROM Employee e
+    JOIN Department d
+      ON e.departmentId = d.id
+)
+SELECT Department, Employee, Salary
+FROM Ranked
+WHERE rnk <= 3;
+```
