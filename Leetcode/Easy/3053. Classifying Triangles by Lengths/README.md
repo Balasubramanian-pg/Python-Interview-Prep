@@ -24,3 +24,16 @@ Date: 2025-07-29
 ### Approach
 
 The reference SQL query solves this problem using `CASE WHEN` conditional logic.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+  CASE
+    WHEN NOT (A + B > C AND A + C > B AND B + C > A) THEN 'Not A Triangle'
+    WHEN A = B AND B = C THEN 'Equilateral'
+    WHEN (A = B AND B != C) OR (A = C AND C != B) OR (B = C AND C != A) THEN 'Isosceles'
+    ELSE 'Scalene'
+  END AS triangle_type
+FROM Triangles;
+```
