@@ -20,3 +20,18 @@ Let's build the solution incrementally:
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `CASE WHEN` conditional logic.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    CASE WHEN from_id < to_id THEN from_id ELSE to_id END AS person1,
+    CASE WHEN from_id < to_id THEN to_id ELSE from_id END AS person2,
+    COUNT(*) AS call_count,
+    SUM(duration) AS total_duration
+FROM
+    Calls
+GROUP BY
+    CASE WHEN from_id < to_id THEN from_id ELSE to_id END,
+    CASE WHEN from_id < to_id THEN to_id ELSE from_id END;
+```
