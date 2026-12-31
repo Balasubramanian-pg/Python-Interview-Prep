@@ -442,7 +442,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [185. Department Top Three Salaries](Leetcode/Hard/185.%20Department%20Top%20Three%20Salaries/README.md)
 - [1892. Page Recommendations Ii](Leetcode/Hard/1892.%20Page%20Recommendations%20II/README.md)
 - [1917. Leetcodify Friends Recommendations](Leetcode/Hard/1917.%20Leetcodify%20Friends%20Recommendations/README.md)
-- [1919. Leetcodify Similar Friends](Leetcode/Hard/1919.%20Leetcodify%20Similar%20Friends.md)
+- [1919. Leetcodify Similar Friends](Leetcode/Hard/1919.%20Leetcodify%20Similar%20Friends/README.md)
 - [1972. First And Last Call On The Same Day](Leetcode/Hard/1972.%20First%20and%20Last%20Call%20On%20the%20Same%20Day.md)
 - [2004. The Number Of Seniors And Juniors To Join The Company](Leetcode/Hard/2004.%20The%20Number%20of%20Seniors%20and%20Juniors%20to%20Join%20the%20Company.md)
 - [2010. The Number Of Seniors And Juniors To Join The Company Ii](Leetcode/Hard/2010.%20The%20Number%20of%20Seniors%20and%20Juniors%20to%20Join%20the%20Company%20II.md)
