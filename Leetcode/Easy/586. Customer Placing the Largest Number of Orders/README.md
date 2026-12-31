@@ -14,3 +14,18 @@ To solve this problem, I need to identify the customer who has placed the most o
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, `GROUP BY` aggregation.
+
+### Reference SQL Solution
+
+```sql
+WITH OrderCounts AS (
+    SELECT
+        customer_number,
+        COUNT(*) AS num_orders
+    FROM Orders
+    GROUP BY customer_number
+)
+SELECT customer_number
+FROM OrderCounts
+WHERE num_orders = (SELECT MAX(num_orders) FROM OrderCounts);
+```
