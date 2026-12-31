@@ -66,3 +66,7 @@ FROM hashtag_counts
 ORDER BY count DESC, hashtag DESC
 LIMIT 3;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
