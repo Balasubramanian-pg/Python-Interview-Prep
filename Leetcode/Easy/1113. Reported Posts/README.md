@@ -2,3 +2,19 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 1113. Reported Posts
+
+## Problem
+
+Find the number of **distinct posts** reported on **`2019-07-04`** (yesterday relative to `2019-07-05`), grouped by report reason (`extra` column where `action = 'report'` and `extra IS NOT NULL`).
+
+**Table:**
+- **`Actions`**: `user_id` (`int`), `post_id` (`int`), `action_date` (`date`), `action` (`enum('view', 'like', 'reaction', 'comment', 'report', 'share')`), `extra` (`varchar`)
+
+**Output:**
+Return `report_reason` and `report_count` in any order.
+
+## Solution
+
+*Solution coming soon.*
