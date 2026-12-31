@@ -26,3 +26,8 @@ FROM
     (SELECT COUNT(DISTINCT sender_id, send_to_id) AS cnt FROM FriendRequest) AS req,
     (SELECT COUNT(DISTINCT requester_id, accepter_id) AS cnt FROM RequestAccepted) AS acc;
 ```
+
+### Edge Cases & Review Notes
+
+- Use `COUNT(DISTINCT ...)` carefully when source tables can contain duplicate rows.
+- Check rounding precision and guard against division by zero on empty groups.
