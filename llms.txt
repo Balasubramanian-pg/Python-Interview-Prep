@@ -458,7 +458,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [StrataScratch Question ID: 10296 - Meta/facebook Accounts](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/10296%20meta%20facebook%20accounts/README.md)
 - [StrataScratch Question ID: 10300 - Premium Vs Freemium](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/10300%20premium%20vs%20freemium/README.md)
 - [StrataScratch Question ID: 10315 - Cities With The Most Expensive Homes](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/10315%20cities%20with%20the%20most%20expensive%20homes/README.md)
-- [StrataScratch Question ID: 10318 - New Products](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/10318%20new%20products.md)
+- [StrataScratch Question ID: 10318 - New Products](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/10318%20new%20products/README.md)
 - [StrataScratch Question ID: 10322 - Finding User Purchases](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/10322%20finding%20user%20purchases.md)
 - [StrataScratch Question ID: 10351 - Activity Rank](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/10351%20activity%20rank.md)
 - [StrataScratch Question ID: 10553 - Finding Purchases](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/10553%20finding%20purchases.md)
