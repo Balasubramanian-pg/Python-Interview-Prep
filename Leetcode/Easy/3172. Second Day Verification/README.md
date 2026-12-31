@@ -37,3 +37,7 @@ WHERE
 ORDER BY
     e.user_id;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
