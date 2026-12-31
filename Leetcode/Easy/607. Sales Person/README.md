@@ -2,3 +2,13 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 607. Sales Person
+
+## Finding Salespersons Without Orders Related to "RED" Company
+
+To solve this problem, I need to identify salespersons who have never made any sales to the company named "RED". This requires checking the orders table to see which salespersons are associated with "RED" company orders and then excluding them from our results.
+
+## Solution
+
+*Solution coming soon.*
