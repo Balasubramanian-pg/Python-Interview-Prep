@@ -19,3 +19,19 @@ Table: `Olympic`
 ### Approach
 
 The reference SQL query solves this problem using `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    country,
+    gold_medals,
+    silver_medals,
+    bronze_medals
+FROM Olympic
+ORDER BY
+    gold_medals DESC,
+    silver_medals DESC,
+    bronze_medals DESC,
+    country ASC
+```
