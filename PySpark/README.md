@@ -155,7 +155,7 @@ Essential reading for senior data engineering technical rounds:
 
 ### Airbnb (9 Questions)
 - [`[9624]` **Accommodates-to-bed Ratio**](003%20Hard/9624.%20Accommodates%20To%20Bed%20Ratio/README.md) — *Hard* (Date & Time Analytics)
-- [`[9628]` **Reviews Bins On Reviews Number**](003%20Hard/9628%20reviews%20bins%20on%20reviews%20number/README.md) — *Hard* (Date & Time Analytics)
+- [`[9628]` **Reviews Bins On Reviews Number**](003%20Hard/9628.%20Reviews%20Bins%20On%20Reviews%20Number/README.md) — *Hard* (Date & Time Analytics)
 - [`[9632]` **Host Popularity Rental Prices**](002%20Medium/9632.%20Host%20Popularity%20Rental%20Prices/README.md) — *Medium* (Aggregations & Grouping)
 - [`[9633]` **City With Most Amenities**](003%20Hard/9633%20city%20with%20most%20amenities/README.md) — *Hard* (Aggregations & Grouping)
 - [`[9636]` **Cheapest Neighborhoods With Real Beds And Internet**](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet/README.md) — *Hard* (Filtering & Conditional Logic)
@@ -368,7 +368,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2163]` **Sorting Movies By Duration Time**](002%20Medium/2163.%20Sorting%20Movies%20By%20Duration%20Time/README.md) — *Medium* (Netflix)
 - [`[9610]` **Find Students At Median Writing**](002%20Medium/9610.%20Find%20Students%20At%20Median%20Writing/README.md) — *Medium* (Tech Industry)
 - [`[9624]` **Accommodates-to-bed Ratio**](003%20Hard/9624.%20Accommodates%20To%20Bed%20Ratio/README.md) — *Hard* (Airbnb)
-- [`[9628]` **Reviews Bins On Reviews Number**](003%20Hard/9628%20reviews%20bins%20on%20reviews%20number/README.md) — *Hard* (Airbnb)
+- [`[9628]` **Reviews Bins On Reviews Number**](003%20Hard/9628.%20Reviews%20Bins%20On%20Reviews%20Number/README.md) — *Hard* (Airbnb)
 - [`[9650]` **Top 10 Songs 2010**](002%20Medium/9650.%20Top%2010%20Songs%202010/README.md) — *Medium* (Tech Industry)
 - [`[9817]` **Count Occurrences Of Words In Drafts**](002%20Medium/9817.%20Count%20Occurrences%20Of%20Words%20In%20Drafts/README.md) — *Medium* (Google)
 - [`[10004]` **Find All Lyft Rides Which Happened On Rainy Days Before Noon**](001%20Easy/10004.%20Find%20All%20Lyft%20Rides%20Which%20Happened%20On%20Rainy%20Days%20B/README.md) — *Easy* (Lyft)
@@ -445,7 +445,7 @@ Essential reading for senior data engineering technical rounds:
 | `9614` | **Find The Average Difference Between Booking And Check-in Dates** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9614.%20Find%20The%20Average%20Difference%20Between%20Booking%20And%20Ch/README.md) |
 | `9615` | **Solo Apartment Search** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9615.%20Solo%20Apartment%20Search/README.md) |
 | `9624` | **Accommodates-to-bed Ratio** | 🔴 `Hard` | Airbnb | Date & Time Analytics | [View Solution](003%20Hard/9624.%20Accommodates%20To%20Bed%20Ratio/README.md) |
-| `9628` | **Reviews Bins On Reviews Number** | 🔴 `Hard` | Airbnb | Date & Time Analytics | [View Solution](003%20Hard/9628%20reviews%20bins%20on%20reviews%20number/README.md) |
+| `9628` | **Reviews Bins On Reviews Number** | 🔴 `Hard` | Airbnb | Date & Time Analytics | [View Solution](003%20Hard/9628.%20Reviews%20Bins%20On%20Reviews%20Number/README.md) |
 | `9632` | **Host Popularity Rental Prices** | 🟡 `Medium` | Airbnb | Aggregations & Grouping | [View Solution](002%20Medium/9632.%20Host%20Popularity%20Rental%20Prices/README.md) |
 | `9633` | **City With Most Amenities** | 🔴 `Hard` | Airbnb | Aggregations & Grouping | [View Solution](003%20Hard/9633%20city%20with%20most%20amenities/README.md) |
 | `9636` | **Cheapest Neighborhoods With Real Beds And Internet** | 🔴 `Hard` | Airbnb | Filtering & Conditional Logic | [View Solution](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet/README.md) |
