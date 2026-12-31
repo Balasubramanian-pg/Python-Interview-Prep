@@ -20,3 +20,14 @@ Return `bike_number` and `end_time`, ordered by `end_time DESC`.
 ### Approach
 
 Group `Bikes` by `bike_number`, take `MAX(end_time) AS end_time`, and sort descending.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    bike_number,
+    MAX(end_time) AS end_time
+FROM Bikes
+GROUP BY bike_number
+ORDER BY end_time DESC;
+```
