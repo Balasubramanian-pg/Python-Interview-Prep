@@ -20,3 +20,26 @@ Table: `Listings`
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, `GROUP BY` aggregation.
+
+### Reference SQL Solution
+
+```sql
+WITH CityAverages AS (
+    SELECT
+        city,
+        AVG(price) AS city_average_price
+    FROM Listings
+    GROUP BY city
+),
+NationalAverage AS (
+    SELECT
+        AVG(price) AS national_average_price
+    FROM Listings
+)
+SELECT
+    ca.city
+FROM CityAverages ca
+-- Compare each city's average to the national average
+WHERE ca.city_average_price > (SELECT national_average_price FROM NationalAverage);
+-- This combines the city averages and the national average, and filters to keep only cities where the city average is higher.
+```
