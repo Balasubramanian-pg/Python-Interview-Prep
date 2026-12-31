@@ -30,3 +30,7 @@ GROUP BY
 ORDER BY
     s1.gender, s1.day;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
