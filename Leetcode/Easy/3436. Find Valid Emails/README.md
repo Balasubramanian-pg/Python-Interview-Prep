@@ -24,3 +24,15 @@ Date: 2025-07-29
 ### Approach
 
 The reference SQL query filters and projects the required columns directly from the source table(s).
+
+### Reference SQL Solution
+
+```sql
+SELECT user_id, email
+FROM Users
+WHERE 
+    CHAR_LENGTH(email) - CHAR_LENGTH(REPLACE(email, '@', '')) = 1
+    AND RIGHT(email, 4) = '.com'
+    AND SUBSTRING_INDEX(email, '@', 1) REGEXP '^[A-Za-z0-9_]+$'
+    AND SUBSTRING_INDEX(SUBSTRING_INDEX(email, '@', -1), '.', 1) REGEXP '^[A-Za-z]+$';
+```
