@@ -20,3 +20,8 @@ import pandas as pd
 def pivotTable(weather: pd.DataFrame) -> pd.DataFrame:
     return weather.pivot(index='month', columns='city', values='temperature')
 ```
+
+### Edge Cases & Review Notes
+
+- Assumes each `(month, city)` pair is unique (use `pivot_table` if duplicates need aggregation).
+- Missing combinations become `NaN`.
