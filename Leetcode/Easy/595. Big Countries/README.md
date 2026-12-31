@@ -24,3 +24,15 @@ Date: 2025-07-29
 ### Approach
 
 The reference SQL query solves this problem using `UNION` to combine result sets.
+
+### Reference SQL Solution
+
+```sql
+SELECT name, population, area
+FROM World
+WHERE area >= 3000000
+UNION
+SELECT name, population, area
+FROM World
+WHERE population >= 25000000;
+```
