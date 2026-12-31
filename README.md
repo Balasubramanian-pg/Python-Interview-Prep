@@ -600,7 +600,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 10046 - Top 5 States With 5 Star Businesses](PySpark/003%20Hard/10046.%20Top%205%20States%20With%205%20Star%20Businesses/README.md)
 - [StrataScratch Question ID: 10148 - Find The Top 5 Cities With The Most 5 Star Businesses](PySpark/003%20Hard/10148.%20Find%20The%20Top%205%20Cities%20With%20The%20Most%205%20Star%20Busines/README.md)
 - [StrataScratch Question ID: 10171 - Find The Genre Of The Person With The Most Number Of Oscar Winnings](PySpark/003%20Hard/10171.%20Find%20The%20Genre%20Of%20The%20Person%20With%20The%20Most%20Number/README.md)
-- [StrataScratch Question ID: 10172 - Best Selling Item](PySpark/003%20Hard/10172%20best%20selling%20item/README.md)
+- [StrataScratch Question ID: 10172 - Best Selling Item](PySpark/003%20Hard/10172.%20Best%20Selling%20Item/README.md)
 - [StrataScratch Question ID: 10284 - Popularity Percentage](PySpark/003%20Hard/10284%20popularity%20percentage/README.md)
 - [StrataScratch Question ID: 10295 - Most Active Users On Messenger](PySpark/003%20Hard/10295%20most%20active%20users%20on%20messenger/README.md)
 - [StrataScratch Question ID: 10297 - Comments Distribution](PySpark/003%20Hard/10297%20comments%20distribution/README.md)
