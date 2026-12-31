@@ -35,3 +35,7 @@ WHERE n < (SELECT MAX(customer_id) FROM Customers)
 AND n NOT IN (SELECT customer_id FROM Customers)
 ORDER BY ids;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
