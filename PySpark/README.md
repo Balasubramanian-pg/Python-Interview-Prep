@@ -156,7 +156,7 @@ Essential reading for senior data engineering technical rounds:
 ### Airbnb (9 Questions)
 - [`[9624]` **Accommodates-to-bed Ratio**](003%20Hard/9624%20accommodates%20to%20bed%20ratio.md) — *Hard* (Date & Time Analytics)
 - [`[9628]` **Reviews Bins On Reviews Number**](003%20Hard/9628%20reviews%20bins%20on%20reviews%20number.md) — *Hard* (Date & Time Analytics)
-- [`[9632]` **Host Popularity Rental Prices**](002%20Medium/9632%20host%20popularity%20rental%20prices.md) — *Medium* (Aggregations & Grouping)
+- [`[9632]` **Host Popularity Rental Prices**](002%20Medium/9632%20host%20popularity%20rental%20prices/README.md) — *Medium* (Aggregations & Grouping)
 - [`[9633]` **City With Most Amenities**](003%20Hard/9633%20city%20with%20most%20amenities.md) — *Hard* (Aggregations & Grouping)
 - [`[9636]` **Cheapest Neighborhoods With Real Beds And Internet**](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet.md) — *Hard* (Filtering & Conditional Logic)
 - [`[9642]` **Find The Number Of Unique Properties**](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties.md) — *Hard* (Data Transformation & Analytics)
@@ -282,7 +282,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9613]` **Find The Date With The Highest Opening Stock Price**](002%20Medium/9613%20find%20the%20date%20with%20the%20highest%20opening%20stock%20price/README.md) — *Medium* (Tech Industry)
 - [`[9614]` **Find The Average Difference Between Booking And Check-in Dates**](001%20Easy/9614%20find%20the%20average%20difference%20between%20booking%20and%20ch/README.md) — *Easy* (Tech Industry)
 - [`[9615]` **Solo Apartment Search**](001%20Easy/9615%20solo%20apartment%20search/README.md) — *Easy* (Tech Industry)
-- [`[9632]` **Host Popularity Rental Prices**](002%20Medium/9632%20host%20popularity%20rental%20prices.md) — *Medium* (Airbnb)
+- [`[9632]` **Host Popularity Rental Prices**](002%20Medium/9632%20host%20popularity%20rental%20prices/README.md) — *Medium* (Airbnb)
 - [`[9633]` **City With Most Amenities**](003%20Hard/9633%20city%20with%20most%20amenities.md) — *Hard* (Airbnb)
 - [`[9653]` **Macbookpro User Event Count**](001%20Easy/9653%20macbookpro%20user%20event%20count/README.md) — *Easy* (Tech Industry)
 - [`[9712]` **Find The First And Last Times The Maximum Score Was Awarded**](002%20Medium/9712%20find%20the%20first%20and%20last%20times%20the%20maximum%20score%20wa.md) — *Medium* (Tech Industry)
@@ -446,7 +446,7 @@ Essential reading for senior data engineering technical rounds:
 | `9615` | **Solo Apartment Search** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9615%20solo%20apartment%20search/README.md) |
 | `9624` | **Accommodates-to-bed Ratio** | 🔴 `Hard` | Airbnb | Date & Time Analytics | [View Solution](003%20Hard/9624%20accommodates%20to%20bed%20ratio.md) |
 | `9628` | **Reviews Bins On Reviews Number** | 🔴 `Hard` | Airbnb | Date & Time Analytics | [View Solution](003%20Hard/9628%20reviews%20bins%20on%20reviews%20number.md) |
-| `9632` | **Host Popularity Rental Prices** | 🟡 `Medium` | Airbnb | Aggregations & Grouping | [View Solution](002%20Medium/9632%20host%20popularity%20rental%20prices.md) |
+| `9632` | **Host Popularity Rental Prices** | 🟡 `Medium` | Airbnb | Aggregations & Grouping | [View Solution](002%20Medium/9632%20host%20popularity%20rental%20prices/README.md) |
 | `9633` | **City With Most Amenities** | 🔴 `Hard` | Airbnb | Aggregations & Grouping | [View Solution](003%20Hard/9633%20city%20with%20most%20amenities.md) |
 | `9636` | **Cheapest Neighborhoods With Real Beds And Internet** | 🔴 `Hard` | Airbnb | Filtering & Conditional Logic | [View Solution](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet.md) |
 | `9642` | **Find The Number Of Unique Properties** | 🔴 `Hard` | Airbnb | Data Transformation & Analytics | [View Solution](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties.md) |
