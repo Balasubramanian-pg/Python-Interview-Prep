@@ -8,4 +8,6 @@ Given a pandas `DataFrame` named `weather` with columns `city`, `month`, and `te
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Call `weather.pivot(index='month', columns='city', values='temperature')` to reshape long data to wide format.
