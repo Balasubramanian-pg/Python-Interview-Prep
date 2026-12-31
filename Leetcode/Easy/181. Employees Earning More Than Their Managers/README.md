@@ -2,3 +2,13 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 181. Employees Earning More Than Their Managers
+
+## Finding Employees Who Earn More Than Their Managers
+
+To solve this problem, I need to find employees whose salary is higher than their manager's salary. The key is to join the Employee table with itself to compare each employee's salary with their manager's salary.
+
+## Solution
+
+*Solution coming soon.*
