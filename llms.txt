@@ -300,7 +300,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [1532. The Most Recent Three Orders](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1532.%20The%20Most%20Recent%20Three%20Orders/README.md)
 - [1549. The Most Recent Orders For Each Product](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1549.%20The%20Most%20Recent%20Orders%20for%20Each%20Product/README.md)
 - [1555. Bank Account Summary](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1555.%20Bank%20Account%20Summary/README.md)
-- [1596. The Most Frequently Ordered Products For Each Customer](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1596.%20The%20Most%20Frequently%20Ordered%20Products%20for%20Each%20Customer.md)
+- [1596. The Most Frequently Ordered Products For Each Customer](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1596.%20The%20Most%20Frequently%20Ordered%20Products%20for%20Each%20Customer/README.md)
 - [1613. Find The Missing Ids](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1613.%20Find%20the%20Missing%20IDs.md)
 - [1699. Number Of Calls Between Two Persons](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1699.%20Number%20of%20Calls%20Between%20Two%20Persons.md)
 - [1709. Biggest Window Between Visits](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1709.%20Biggest%20Window%20Between%20Visits.md)
