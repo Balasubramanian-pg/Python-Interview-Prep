@@ -269,7 +269,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [597. Friend Requests I](Leetcode/Easy/597.%20Friend%20Requests%20I/README.md)
 - [603. Consecutive Available Seats](Leetcode/Easy/603.%20Consecutive%20Available%20Seats/README.md)
 - [607. Sales Person](Leetcode/Easy/607.%20Sales%20Person/README.md)
-- [610. Triangle Judgement](Leetcode/Easy/610.%20Triangle%20Judgement.md)
+- [610. Triangle Judgement](Leetcode/Easy/610.%20Triangle%20Judgement/README.md)
 - [613. Shortest Distance In A Line](Leetcode/Easy/613.%20Shortest%20Distance%20in%20a%20Line.md)
 - [619. Biggest Single Number](Leetcode/Easy/619.%20Biggest%20Single%20Number.md)
 - [620. Not Boring Movies](Leetcode/Easy/620.%20Not%20Boring%20Movies.md)
