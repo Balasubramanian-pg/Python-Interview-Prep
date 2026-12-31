@@ -160,7 +160,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9633]` **City With Most Amenities**](003%20Hard/9633%20city%20with%20most%20amenities/README.md) — *Hard* (Aggregations & Grouping)
 - [`[9636]` **Cheapest Neighborhoods With Real Beds And Internet**](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet/README.md) — *Hard* (Filtering & Conditional Logic)
 - [`[9642]` **Find The Number Of Unique Properties**](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties/README.md) — *Hard* (Data Transformation & Analytics)
-- [`[10073]` **Favorite Host Nationality**](002%20Medium/10073%20favorite%20host%20nationality/README.md) — *Medium* (Data Transformation & Analytics)
+- [`[10073]` **Favorite Host Nationality**](002%20Medium/10073.%20Favorite%20Host%20Nationality/README.md) — *Medium* (Data Transformation & Analytics)
 - [`[10078]` **Matching Similar Hosts And Guests**](002%20Medium/10078%20matching%20similar%20hosts%20and%20guests/README.md) — *Medium* (Joins & Relational Data)
 - [`[10159]` **Ranking Most Active Guests**](002%20Medium/10159%20ranking%20most%20active%20guests/README.md) — *Medium* (Window Functions & Ranking)
 
@@ -329,7 +329,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9908]` **Customer Orders And Details**](003%20Hard/9908%20customer%20orders%20and%20details/README.md) — *Hard* (Tech Industry)
 - [`[10060]` **Top Cool Votes**](002%20Medium/10060.%20Top%20Cool%20Votes/README.md) — *Medium* (Yelp)
 - [`[10068]` **User Email Labels**](002%20Medium/10068.%20User%20Email%20Labels/README.md) — *Medium* (Google)
-- [`[10073]` **Favorite Host Nationality**](002%20Medium/10073%20favorite%20host%20nationality/README.md) — *Medium* (Airbnb)
+- [`[10073]` **Favorite Host Nationality**](002%20Medium/10073.%20Favorite%20Host%20Nationality/README.md) — *Medium* (Airbnb)
 - [`[10134]` **Spam Posts**](002%20Medium/10134%20spam%20posts/README.md) — *Medium* (Meta / Facebook)
 - [`[10295]` **Most Active Users On Messenger**](003%20Hard/10295%20most%20active%20users%20on%20messenger/README.md) — *Hard* (Meta / Facebook)
 - [`[10301]` **Expensive Projects**](003%20Hard/10301%20expensive%20projects/README.md) — *Hard* (Microsoft)
@@ -491,7 +491,7 @@ Essential reading for senior data engineering technical rounds:
 | `10061` | **Popularity Of Hack** | 🟢 `Easy` | Meta / Facebook | Date & Time Analytics | [View Solution](001%20Easy/10061.%20Popularity%20Of%20Hack/README.md) |
 | `10065` | **Find Whether The Number Of Seniors Works At Meta Facebook** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/10065.%20Find%20Whether%20The%20Number%20Of%20Seniors%20Works%20At%20Meta%20F/README.md) |
 | `10068` | **User Email Labels** | 🟡 `Medium` | Google | Data Transformation & Analytics | [View Solution](002%20Medium/10068.%20User%20Email%20Labels/README.md) |
-| `10073` | **Favorite Host Nationality** | 🟡 `Medium` | Airbnb | Data Transformation & Analytics | [View Solution](002%20Medium/10073%20favorite%20host%20nationality/README.md) |
+| `10073` | **Favorite Host Nationality** | 🟡 `Medium` | Airbnb | Data Transformation & Analytics | [View Solution](002%20Medium/10073.%20Favorite%20Host%20Nationality/README.md) |
 | `10077` | **Income By Title And Gender** | 🟡 `Medium` | Salesforce | Joins & Relational Data | [View Solution](002%20Medium/10077%20income%20by%20title%20and%20gender/README.md) |
 | `10078` | **Matching Similar Hosts And Guests** | 🟡 `Medium` | Airbnb | Joins & Relational Data | [View Solution](002%20Medium/10078%20matching%20similar%20hosts%20and%20guests/README.md) |
 | `10087` | **Find All Posts Which Were Reacted To With A Heart** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/10087%20find%20all%20posts%20which%20were%20reacted%20to%20with%20a%20heart/README.md) |
