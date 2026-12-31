@@ -132,7 +132,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10354]` **Most Profitable Companies**](003%20Hard/10354%20most%20profitable%20companies/README.md) — *Hard* (Data Transformation & Analytics)
 
 ### Meta / Facebook (20 Questions)
-- [`[2004]` **Number Of Comments Per User In Past 30 Days**](003%20Hard/2004%20number%20of%20comments%20per%20user%20in%20past%2030%20days.md) — *Hard* (Data Transformation & Analytics)
+- [`[2004]` **Number Of Comments Per User In Past 30 Days**](003%20Hard/2004%20number%20of%20comments%20per%20user%20in%20past%2030%20days/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[2005]` **Share Of Active Users**](003%20Hard/2005%20share%20of%20active%20users.md) — *Hard* (Aggregations & Grouping)
 - [`[2006]` **Users Activity Per Month Day**](001%20Easy/2006%20users%20activity%20per%20month%20day/README.md) — *Easy* (Aggregations & Grouping)
 - [`[2007]` **Rank Variance Per Country**](003%20Hard/2007%20rank%20variance%20per%20country.md) — *Hard* (Filtering & Conditional Logic)
@@ -308,7 +308,7 @@ Essential reading for senior data engineering technical rounds:
 ### Data Transformation & Analytics (31 Questions)
 - [`[2000]` **Variable Vs Fixed Rates**](003%20Hard/2000%20variable%20vs%20fixed%20rates/README.md) — *Hard* (Tech Industry)
 - [`[2002]` **Submission Types**](003%20Hard/2002%20submission%20types/README.md) — *Hard* (Tech Industry)
-- [`[2004]` **Number Of Comments Per User In Past 30 Days**](003%20Hard/2004%20number%20of%20comments%20per%20user%20in%20past%2030%20days.md) — *Hard* (Meta / Facebook)
+- [`[2004]` **Number Of Comments Per User In Past 30 Days**](003%20Hard/2004%20number%20of%20comments%20per%20user%20in%20past%2030%20days/README.md) — *Hard* (Meta / Facebook)
 - [`[2012]` **Viewers Turned Streamers**](003%20Hard/2012%20viewers%20turned%20streamers.md) — *Hard* (Tech Industry)
 - [`[2019]` **Top 2 Users With Most Calls**](003%20Hard/2019%20top%202%20users%20with%20most%20calls.md) — *Hard* (Tech Industry)
 - [`[2033]` **Find The Most Profitable Location**](003%20Hard/2033%20find%20the%20most%20profitable%20location.md) — *Hard* (Tech Industry)
@@ -400,7 +400,7 @@ Essential reading for senior data engineering technical rounds:
 | `2001` | **Share Of Loan Balance** | 🟢 `Easy` | Tech Industry | Window Functions & Ranking | [View Solution](001%20Easy/2001%20share%20of%20loan%20balance/README.md) |
 | `2002` | **Submission Types** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2002%20submission%20types/README.md) |
 | `2003` | **Recent Refinance Submissions** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](003%20Hard/2003%20recent%20refinance%20submissions/README.md) |
-| `2004` | **Number Of Comments Per User In Past 30 Days** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/2004%20number%20of%20comments%20per%20user%20in%20past%2030%20days.md) |
+| `2004` | **Number Of Comments Per User In Past 30 Days** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/2004%20number%20of%20comments%20per%20user%20in%20past%2030%20days/README.md) |
 | `2005` | **Share Of Active Users** | 🔴 `Hard` | Meta / Facebook | Aggregations & Grouping | [View Solution](003%20Hard/2005%20share%20of%20active%20users.md) |
 | `2006` | **Users Activity Per Month Day** | 🟢 `Easy` | Meta / Facebook | Aggregations & Grouping | [View Solution](001%20Easy/2006%20users%20activity%20per%20month%20day/README.md) |
 | `2007` | **Rank Variance Per Country** | 🔴 `Hard` | Meta / Facebook | Filtering & Conditional Logic | [View Solution](003%20Hard/2007%20rank%20variance%20per%20country.md) |
