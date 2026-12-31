@@ -38,3 +38,7 @@ LEFT JOIN (
     ) p2 ON p1.product_id = p2.product_id AND p1.change_date = p2.max_date
 ) p1 ON all_products.product_id = p1.product_id
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
