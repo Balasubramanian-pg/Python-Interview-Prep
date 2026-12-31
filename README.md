@@ -557,7 +557,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 10161 - Ranking Hosts By Beds](PySpark/002%20Medium/10161.%20Ranking%20Hosts%20By%20Beds/README.md)
 - [StrataScratch Question ID: 10182 - Number Of Streets Per Zip Code](PySpark/002%20Medium/10182.%20Number%20Of%20Streets%20Per%20Zip%20Code/README.md)
 - [StrataScratch Question ID: 10283 - Find The Top-ranked Songs For The Past 30 Years.](PySpark/002%20Medium/10283.%20Find%20The%20Top%20Ranked%20Songs%20For%20The%20Past%2030%20Years/README.md)
-- [StrataScratch Question ID: 10285 - Acceptance Rate By Date](PySpark/002%20Medium/10285%20acceptance%20rate%20by%20date/README.md)
+- [StrataScratch Question ID: 10285 - Acceptance Rate By Date](PySpark/002%20Medium/10285.%20Acceptance%20Rate%20By%20Date/README.md)
 - [StrataScratch Question ID: 10296 - Meta/facebook Accounts](PySpark/002%20Medium/10296%20meta%20facebook%20accounts/README.md)
 - [StrataScratch Question ID: 10300 - Premium Vs Freemium](PySpark/002%20Medium/10300%20premium%20vs%20freemium/README.md)
 - [StrataScratch Question ID: 10315 - Cities With The Most Expensive Homes](PySpark/002%20Medium/10315%20cities%20with%20the%20most%20expensive%20homes/README.md)
