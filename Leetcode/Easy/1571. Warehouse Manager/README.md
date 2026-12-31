@@ -17,4 +17,6 @@ Table: `Warehouse`
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using table joins to combine related entities, `GROUP BY` aggregation.
