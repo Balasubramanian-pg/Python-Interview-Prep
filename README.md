@@ -286,7 +286,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1098. Unpopular Books](Leetcode/Medium/1098.%20Unpopular%20Books/README.md)
 - [1107. New Users Daily Count](Leetcode/Medium/1107.%20New%20Users%20Daily%20Count/README.md)
 - [1112. Highest Grade For Each Student](Leetcode/Medium/1112.%20Highest%20Grade%20For%20Each%20Student/README.md)
-- [1126. Active Businesses](Leetcode/Medium/1126.%20Active%20Businesses.md)
+- [1126. Active Businesses](Leetcode/Medium/1126.%20Active%20Businesses/README.md)
 - [1132. Reported Posts Ii](Leetcode/Medium/1132.%20Reported%20Posts%20II.md)
 - [1149. Article Views Ii](Leetcode/Medium/1149.%20Article%20Views%20II.md)
 - [1158. Market Analysis I](Leetcode/Medium/1158.%20Market%20Analysis%20I.md)
