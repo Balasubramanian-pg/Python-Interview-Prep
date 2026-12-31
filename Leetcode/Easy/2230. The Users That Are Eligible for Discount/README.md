@@ -19,3 +19,14 @@ We need to return the user IDs in ascending order.
 ### Approach
 
 The reference SQL query solves this problem using `DISTINCT` to eliminate duplicates, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT DISTINCT user_id
+FROM Purchases
+WHERE amount >= 1000
+AND time_stamp >= '2022-03-08 00:00:00'
+AND time_stamp < '2022-03-21 00:00:00'
+ORDER BY user_id
+```
