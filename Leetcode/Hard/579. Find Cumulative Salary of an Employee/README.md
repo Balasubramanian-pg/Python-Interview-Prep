@@ -43,3 +43,7 @@ WHERE (id, month) NOT IN (
 )
 ORDER BY id, month DESC;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
