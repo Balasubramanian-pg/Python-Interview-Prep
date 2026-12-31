@@ -114,7 +114,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10026]` **Aroma-based Winery Search.**](003%20Hard/10026%20aroma%20based%20winery%20search/README.md) — *Hard* (Aggregations & Grouping)
 - [`[10042]` **Top 3 Wineries In The World**](003%20Hard/10042%20top%203%20wineries%20in%20the%20world/README.md) — *Hard* (String & Text Processing)
 - [`[10128]` **Abigail Breslin Nominations**](001%20Easy/10128%20abigail%20breslin%20nominations/README.md) — *Easy* (Date & Time Analytics)
-- [`[10148]` **Find The Top 5 Cities With The Most 5 Star Businesses**](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines.md) — *Hard* (Window Functions & Ranking)
+- [`[10148]` **Find The Top 5 Cities With The Most 5 Star Businesses**](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines/README.md) — *Hard* (Window Functions & Ranking)
 - [`[10161]` **Ranking Hosts By Beds**](002%20Medium/10161%20ranking%20hosts%20by%20beds/README.md) — *Medium* (Window Functions & Ranking)
 - [`[10164]` **Total Adwords Earnings**](001%20Easy/10164%20total%20adwords%20earnings/README.md) — *Easy* (Aggregations & Grouping)
 - [`[10167]` **Total Number Of Housing Units**](001%20Easy/10167%20total%20number%20of%20housing%20units/README.md) — *Easy* (Date & Time Analytics)
@@ -347,7 +347,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9892]` **Second Highest Salary**](002%20Medium/9892%20second%20highest%20salary/README.md) — *Medium* (Tech Industry)
 - [`[10046]` **Top 5 States With 5 Star Businesses**](003%20Hard/10046%20top%205%20states%20with%205%20star%20businesses/README.md) — *Hard* (Meta / Facebook)
 - [`[10090]` **Find The Percentage Of Shipable Orders**](002%20Medium/10090%20find%20the%20percentage%20of%20shipable%20orders/README.md) — *Medium* (City of Los Angeles)
-- [`[10148]` **Find The Top 5 Cities With The Most 5 Star Businesses**](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines.md) — *Hard* (Tech Industry)
+- [`[10148]` **Find The Top 5 Cities With The Most 5 Star Businesses**](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines/README.md) — *Hard* (Tech Industry)
 - [`[10159]` **Ranking Most Active Guests**](002%20Medium/10159%20ranking%20most%20active%20guests/README.md) — *Medium* (Airbnb)
 - [`[10161]` **Ranking Hosts By Beds**](002%20Medium/10161%20ranking%20hosts%20by%20beds/README.md) — *Medium* (Tech Industry)
 - [`[10299]` **Finding Updated Records**](001%20Easy/10299%20finding%20updated%20records/README.md) — *Easy* (Microsoft)
@@ -499,7 +499,7 @@ Essential reading for senior data engineering technical rounds:
 | `10128` | **Abigail Breslin Nominations** | 🟢 `Easy` | Tech Industry | Date & Time Analytics | [View Solution](001%20Easy/10128%20abigail%20breslin%20nominations/README.md) |
 | `10134` | **Spam Posts** | 🟡 `Medium` | Meta / Facebook | Data Transformation & Analytics | [View Solution](002%20Medium/10134%20spam%20posts/README.md) |
 | `10142` | **No Order Customers** | 🟡 `Medium` | City of Los Angeles | Joins & Relational Data | [View Solution](002%20Medium/10142%20no%20order%20customers/README.md) |
-| `10148` | **Find The Top 5 Cities With The Most 5 Star Businesses** | 🔴 `Hard` | Tech Industry | Window Functions & Ranking | [View Solution](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines.md) |
+| `10148` | **Find The Top 5 Cities With The Most 5 Star Businesses** | 🔴 `Hard` | Tech Industry | Window Functions & Ranking | [View Solution](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines/README.md) |
 | `10159` | **Ranking Most Active Guests** | 🟡 `Medium` | Airbnb | Window Functions & Ranking | [View Solution](002%20Medium/10159%20ranking%20most%20active%20guests/README.md) |
 | `10161` | **Ranking Hosts By Beds** | 🟡 `Medium` | Tech Industry | Window Functions & Ranking | [View Solution](002%20Medium/10161%20ranking%20hosts%20by%20beds/README.md) |
 | `10164` | **Total Adwords Earnings** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10164%20total%20adwords%20earnings/README.md) |
