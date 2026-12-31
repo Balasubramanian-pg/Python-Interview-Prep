@@ -13,4 +13,6 @@ Table: `Employee`
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using outer joins to preserve unmatched rows.
