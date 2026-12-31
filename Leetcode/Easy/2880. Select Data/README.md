@@ -2,3 +2,13 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 2880. Select Data
+
+## Problem
+
+Given a pandas `DataFrame` named `students` with columns `student_id`, `name`, and `age`, select and return the `name` and `age` columns for the student where `student_id == 101`.
+
+## Solution
+
+*Solution coming soon.*
