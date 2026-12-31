@@ -34,3 +34,27 @@ A trusted contact is someone who:
 ### Approach
 
 The reference SQL query solves this problem using outer joins to preserve unmatched rows, `GROUP BY` aggregation, `CASE WHEN` conditional logic, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    i.invoice_id,
+    c.customer_name,
+    i.price,
+    COUNT(ct.contact_email) AS contacts_cnt,
+    SUM(
+        CASE WHEN EXISTS (
+            SELECT 1 FROM Customers c2
+            WHERE c2.email = ct.contact_email
+        ) THEN 1 ELSE 0 END
+    ) AS trusted_contacts_cnt
+FROM
+    Invoices i
+    JOIN Customers c ON i.user_id = c.customer_id
+    LEFT JOIN Contacts ct ON i.user_id = ct.user_id
+GROUP BY
+    i.invoice_id, c.customer_name, i.price
+ORDER BY
+    i.invoice_id;
+```
