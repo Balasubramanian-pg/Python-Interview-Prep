@@ -171,7 +171,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2063]` **Change Of Currency Exchange Rates**](003%20Hard/2063%20change%20of%20currency%20exchange%20rates.md) — *Hard* (Date & Time Analytics)
 - [`[9905]` **Highest Target Under Manager**](001%20Easy/9905%20highest%20target%20under%20manager/README.md) — *Easy* (Aggregations & Grouping)
 - [`[10077]` **Income By Title And Gender**](002%20Medium/10077%20income%20by%20title%20and%20gender/README.md) — *Medium* (Joins & Relational Data)
-- [`[10182]` **Number Of Streets Per Zip Code**](002%20Medium/10182%20number%20of%20streets%20per%20zip%20code.md) — *Medium* (Aggregations & Grouping)
+- [`[10182]` **Number Of Streets Per Zip Code**](002%20Medium/10182%20number%20of%20streets%20per%20zip%20code/README.md) — *Medium* (Aggregations & Grouping)
 - [`[10319]` **Monthly Percentage Difference**](003%20Hard/10319%20monthly%20percentage%20difference.md) — *Hard* (Window Functions & Ranking)
 
 ### Google (7 Questions)
@@ -301,7 +301,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10164]` **Total Adwords Earnings**](001%20Easy/10164%20total%20adwords%20earnings/README.md) — *Easy* (Tech Industry)
 - [`[10170]` **Gende With Most Doctor Appointments**](001%20Easy/10170%20gende%20with%20most%20doctor%20appointments/README.md) — *Easy* (Tech Industry)
 - [`[10176]` **Bikes Last Used**](001%20Easy/10176%20bikes%20last%20used/README.md) — *Easy* (Tech Industry)
-- [`[10182]` **Number Of Streets Per Zip Code**](002%20Medium/10182%20number%20of%20streets%20per%20zip%20code.md) — *Medium* (Salesforce)
+- [`[10182]` **Number Of Streets Per Zip Code**](002%20Medium/10182%20number%20of%20streets%20per%20zip%20code/README.md) — *Medium* (Salesforce)
 - [`[10284]` **Popularity Percentage**](003%20Hard/10284%20popularity%20percentage.md) — *Hard* (Meta / Facebook)
 - [`[10296]` **Meta/facebook Accounts**](002%20Medium/10296%20meta%20facebook%20accounts.md) — *Medium* (Meta / Facebook)
 
@@ -508,7 +508,7 @@ Essential reading for senior data engineering technical rounds:
 | `10171` | **Find The Genre Of The Person With The Most Number Of Oscar Winnings** | 🔴 `Hard` | Netflix | Joins & Relational Data | [View Solution](003%20Hard/10171%20find%20the%20genre%20of%20the%20person%20with%20the%20most%20number%20.md) |
 | `10172` | **Best Selling Item** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](003%20Hard/10172%20best%20selling%20item.md) |
 | `10176` | **Bikes Last Used** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10176%20bikes%20last%20used/README.md) |
-| `10182` | **Number Of Streets Per Zip Code** | 🟡 `Medium` | Salesforce | Aggregations & Grouping | [View Solution](002%20Medium/10182%20number%20of%20streets%20per%20zip%20code.md) |
+| `10182` | **Number Of Streets Per Zip Code** | 🟡 `Medium` | Salesforce | Aggregations & Grouping | [View Solution](002%20Medium/10182%20number%20of%20streets%20per%20zip%20code/README.md) |
 | `10183` | **Total Cost Of Orders** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/10183%20total%20cost%20of%20orders/README.md) |
 | `10283` | **Find The Top-ranked Songs For The Past 30 Years.** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](002%20Medium/10283%20find%20the%20top%20ranked%20songs%20for%20the%20past%2030%20years.md) |
 | `10284` | **Popularity Percentage** | 🔴 `Hard` | Meta / Facebook | Aggregations & Grouping | [View Solution](003%20Hard/10284%20popularity%20percentage.md) |
