@@ -18,3 +18,11 @@ Table: `user_permissions`
 ### Approach
 
 The reference SQL query filters and projects the required columns directly from the source table(s).
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    (SELECT BIT_AND(permissions) FROM user_permissions) AS common_perms,
+    (SELECT BIT_OR(permissions) FROM user_permissions) AS any_perms;
+```
