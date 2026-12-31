@@ -248,7 +248,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2987. Find Expensive Cities](Leetcode/Easy/2987.%20Find%20Expensive%20Cities/README.md)
 - [2990. Loan Types](Leetcode/Easy/2990.%20Loan%20Types/README.md)
 - [3051. Find Candidates For Data Scientist Position](Leetcode/Easy/3051.%20Find%20Candidates%20for%20Data%20Scientist%20Position/README.md)
-- [3053. Classifying Triangles By Lengths](Leetcode/Easy/3053.%20Classifying%20Triangles%20by%20Lengths.md)
+- [3053. Classifying Triangles By Lengths](Leetcode/Easy/3053.%20Classifying%20Triangles%20by%20Lengths/README.md)
 - [3059. Find All Unique Email Domains](Leetcode/Easy/3059.%20Find%20All%20Unique%20Email%20Domains.md)
 - [3150. Invalid Tweets Ii](Leetcode/Easy/3150.%20Invalid%20Tweets%20II.md)
 - [3172. Second Day Verification](Leetcode/Easy/3172.%20Second%20Day%20Verification.md)
