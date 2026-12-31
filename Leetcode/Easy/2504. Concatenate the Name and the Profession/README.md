@@ -18,3 +18,13 @@ Table: `Person`
 ### Approach
 
 The reference SQL query filters and projects the required columns directly from the source table(s).
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    person_id,
+    -- Combine the parts and name the resulting column 'name'
+    CONCAT(name, '(', LEFT(profession, 1), ')') AS name
+FROM Person;
+```
