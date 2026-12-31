@@ -21,3 +21,34 @@ Table: `TeamStats`
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH PointsCalc AS (
+    SELECT
+        team_id,
+        team_name,
+        (wins * 3) + (draws * 1) + (losses * 0) AS points
+    FROM
+        TeamStats
+),
+RankedTeams AS (
+    SELECT
+        team_id,
+        team_name,
+        points,
+        RANK() OVER (ORDER BY points DESC) AS position
+    FROM
+        PointsCalc
+)
+SELECT
+    team_id,
+    team_name,
+    points,
+    position
+FROM
+    RankedTeams
+ORDER BY
+    points DESC, team_name ASC;
+```
