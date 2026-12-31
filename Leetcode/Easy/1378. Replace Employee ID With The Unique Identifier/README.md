@@ -24,3 +24,7 @@ SELECT EU.unique_id, E.name
 FROM Employees E
 LEFT JOIN EmployeeUNI EU ON E.id = EU.id;
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
