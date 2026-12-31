@@ -24,3 +24,17 @@ Return `user_id`, `name`, and `traveled distance`, ordered by `user_id` ascendin
 ### Approach
 
 `LEFT JOIN` `Users` to `Rides` on `user_id`, sum `distance` with `COALESCE(..., 0)`, group by `user_id, name`, and order by `user_id ASC`.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    u.user_id,
+    u.name,
+    COALESCE(SUM(r.distance), 0) AS `traveled distance`
+FROM Users u
+LEFT JOIN Rides r
+  ON u.user_id = r.user_id
+GROUP BY u.user_id, u.name
+ORDER BY u.user_id ASC;
+```
