@@ -19,4 +19,6 @@ Return `employee_id`, `employee_name`, `department`, and `meeting_heavy_weeks`, 
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Aggregate `duration_hours` by employee and ISO week (`YEARWEEK(meeting_date, 1)` for Monday–Sunday), filter weeks > 20 hours, and count meeting-heavy weeks `>= 2`.
