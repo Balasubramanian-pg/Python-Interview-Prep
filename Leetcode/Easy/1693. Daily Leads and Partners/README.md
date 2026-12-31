@@ -20,3 +20,15 @@ Return `date_id`, `make_name`, `unique_leads`, and `unique_partners` in any orde
 ### Approach
 
 Group `DailySales` by `date_id` and `make_name`, counting distinct `lead_id` and distinct `partner_id`.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    date_id,
+    make_name,
+    COUNT(DISTINCT lead_id) AS unique_leads,
+    COUNT(DISTINCT partner_id) AS unique_partners
+FROM DailySales
+GROUP BY date_id, make_name;
+```
