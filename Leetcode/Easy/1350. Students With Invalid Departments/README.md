@@ -24,3 +24,7 @@ FROM
     LEFT JOIN Departments AS d ON s.department_id = d.id
 WHERE d.id IS NULL;
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
