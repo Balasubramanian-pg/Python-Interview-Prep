@@ -21,3 +21,23 @@ Table: `Customers`
 ### Approach
 
 The reference SQL query solves this problem using `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT c.customer_id, c.customer_name
+FROM Customers c
+WHERE c.customer_id IN (
+    -- Customers who bought product A
+    SELECT customer_id FROM Orders WHERE product_name = 'A'
+)
+AND c.customer_id IN (
+    -- Customers who bought product B
+    SELECT customer_id FROM Orders WHERE product_name = 'B'
+)
+AND c.customer_id NOT IN (
+    -- Customers who bought product C
+    SELECT customer_id FROM Orders WHERE product_name = 'C'
+)
+ORDER BY c.customer_id;
+```
