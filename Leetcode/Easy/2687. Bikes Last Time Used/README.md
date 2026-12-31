@@ -17,4 +17,6 @@ Return `bike_number` and `end_time`, ordered by `end_time DESC`.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Group `Bikes` by `bike_number`, take `MAX(end_time) AS end_time`, and sort descending.
