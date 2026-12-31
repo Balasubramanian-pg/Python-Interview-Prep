@@ -47,3 +47,7 @@ LEFT JOIN Experiments e
     AND a.experiment_name = e.experiment_name
 GROUP BY a.platform, a.experiment_name
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
