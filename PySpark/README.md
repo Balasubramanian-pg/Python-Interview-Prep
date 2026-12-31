@@ -178,7 +178,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9794]` **Words With Two Vowels**](003%20Hard/9794.%20Words%20With%20Two%20Vowels/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[9814]` **Counting Instances In Text**](003%20Hard/9814.%20Counting%20Instances%20In%20Text/README.md) — *Hard* (Aggregations & Grouping)
 - [`[9817]` **Count Occurrences Of Words In Drafts**](002%20Medium/9817.%20Count%20Occurrences%20Of%20Words%20In%20Drafts/README.md) — *Medium* (Date & Time Analytics)
-- [`[9818]` **File Contents Shuffle**](003%20Hard/9818%20file%20contents%20shuffle/README.md) — *Hard* (Data Transformation & Analytics)
+- [`[9818]` **File Contents Shuffle**](003%20Hard/9818.%20File%20Contents%20Shuffle/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[9823]` **Common Letters**](003%20Hard/9823%20common%20letters/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[10068]` **User Email Labels**](002%20Medium/10068.%20User%20Email%20Labels/README.md) — *Medium* (Data Transformation & Analytics)
 - [`[10351]` **Activity Rank**](002%20Medium/10351.%20Activity%20Rank/README.md) — *Medium* (Window Functions & Ranking)
@@ -323,7 +323,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9680]` **Most Profitable Companies**](003%20Hard/9680.%20Most%20Profitable%20Companies/README.md) — *Hard* (Tech Industry)
 - [`[9791]` **Views Per Keyword**](003%20Hard/9791.%20Views%20Per%20Keyword/README.md) — *Hard* (Meta / Facebook)
 - [`[9794]` **Words With Two Vowels**](003%20Hard/9794.%20Words%20With%20Two%20Vowels/README.md) — *Hard* (Google)
-- [`[9818]` **File Contents Shuffle**](003%20Hard/9818%20file%20contents%20shuffle/README.md) — *Hard* (Google)
+- [`[9818]` **File Contents Shuffle**](003%20Hard/9818.%20File%20Contents%20Shuffle/README.md) — *Hard* (Google)
 - [`[9823]` **Common Letters**](003%20Hard/9823%20common%20letters/README.md) — *Hard* (Google)
 - [`[9900]` **Median Salary**](003%20Hard/9900%20median%20salary/README.md) — *Hard* (Tech Industry)
 - [`[9908]` **Customer Orders And Details**](003%20Hard/9908%20customer%20orders%20and%20details/README.md) — *Hard* (Tech Industry)
@@ -463,7 +463,7 @@ Essential reading for senior data engineering technical rounds:
 | `9794` | **Words With Two Vowels** | 🔴 `Hard` | Google | Data Transformation & Analytics | [View Solution](003%20Hard/9794.%20Words%20With%20Two%20Vowels/README.md) |
 | `9814` | **Counting Instances In Text** | 🔴 `Hard` | Google | Aggregations & Grouping | [View Solution](003%20Hard/9814.%20Counting%20Instances%20In%20Text/README.md) |
 | `9817` | **Count Occurrences Of Words In Drafts** | 🟡 `Medium` | Google | Date & Time Analytics | [View Solution](002%20Medium/9817.%20Count%20Occurrences%20Of%20Words%20In%20Drafts/README.md) |
-| `9818` | **File Contents Shuffle** | 🔴 `Hard` | Google | Data Transformation & Analytics | [View Solution](003%20Hard/9818%20file%20contents%20shuffle/README.md) |
+| `9818` | **File Contents Shuffle** | 🔴 `Hard` | Google | Data Transformation & Analytics | [View Solution](003%20Hard/9818.%20File%20Contents%20Shuffle/README.md) |
 | `9823` | **Common Letters** | 🔴 `Hard` | Google | Data Transformation & Analytics | [View Solution](003%20Hard/9823%20common%20letters/README.md) |
 | `9845` | **April Admin Employees** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9845.%20April%20Admin%20Employees/README.md) |
 | `9847` | **Workers By Department Since April** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9847.%20Workers%20By%20Department%20Since%20April/README.md) |
