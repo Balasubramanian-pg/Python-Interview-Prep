@@ -326,7 +326,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [178. Rank Scores](Leetcode/Medium/178.%20Rank%20Scores/README.md)
 - [1783. Grand Slam Titles](Leetcode/Medium/1783.%20Grand%20Slam%20Titles/README.md)
 - [180. Consecutive Numbers](Leetcode/Medium/180.%20Consecutive%20Numbers/README.md)
-- [1811. Find Interview Candidates](Leetcode/Medium/1811.%20Find%20Interview%20Candidates.md)
+- [1811. Find Interview Candidates](Leetcode/Medium/1811.%20Find%20Interview%20Candidates/README.md)
 - [1831. Maximum Transaction Each Day](Leetcode/Medium/1831.%20Maximum%20Transaction%20Each%20Day.md)
 - [184. Department Highest Salary](Leetcode/Medium/184.%20Department%20Highest%20Salary.md)
 - [1841. League Statistics](Leetcode/Medium/1841.%20League%20Statistics.md)
