@@ -15,4 +15,6 @@ This problem asks us to count tasks based on whether they were submitted on week
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using `CASE WHEN` conditional logic.
