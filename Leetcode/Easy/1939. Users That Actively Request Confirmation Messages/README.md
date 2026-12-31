@@ -16,4 +16,6 @@ This problem asks us to find users who requested confirmation messages twice wit
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using table joins to combine related entities, `DISTINCT` to eliminate duplicates.
