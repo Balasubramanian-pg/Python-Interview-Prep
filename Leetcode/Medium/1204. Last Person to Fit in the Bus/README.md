@@ -2,3 +2,19 @@
 Difficulty: Medium
 Date: 2025-07-29
 ---
+
+# 1204. Last Person to Fit in the Bus
+
+## Problem
+
+People board a bus in ascending order of `turn`. The bus has a maximum weight limit of **1000**. Find the `person_name` of the **last person** who can board without exceeding the weight limit.
+
+**Table:**
+- **`Queue`**: `person_id` (`int`, PK), `person_name` (`varchar`), `weight` (`int`), `turn` (`int`)
+
+**Output:**
+Return `person_name`.
+
+## Solution
+
+*Solution coming soon.*
