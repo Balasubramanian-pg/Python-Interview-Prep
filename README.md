@@ -399,7 +399,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [3421. Find Students Who Improved](Leetcode/Medium/3421.%20Find%20Students%20Who%20Improved/README.md)
 - [3475. Dna Pattern Recognition](Leetcode/Medium/3475.%20DNA%20Pattern%20Recognition/README.md)
 - [3497. Analyze Subscription Conversion](Leetcode/Medium/3497.%20Analyze%20Subscription%20Conversion/README.md)
-- [3521. Find Product Recommendation Pairs](Leetcode/Medium/3521.%20Find%20Product%20Recommendation%20Pairs.md)
+- [3521. Find Product Recommendation Pairs](Leetcode/Medium/3521.%20Find%20Product%20Recommendation%20Pairs/README.md)
 - [3564. Seasonal Sales Analysis](Leetcode/Medium/3564.%20Seasonal%20Sales%20Analysis.md)
 - [3580. Find Consistently Improving Employees](Leetcode/Medium/3580.%20Find%20Consistently%20Improving%20Employees.md)
 - [3586. Find Covid Recovery Patients](Leetcode/Medium/3586.%20Find%20COVID%20Recovery%20Patients.md)
