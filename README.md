@@ -316,7 +316,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1549. The Most Recent Orders For Each Product](Leetcode/Medium/1549.%20The%20Most%20Recent%20Orders%20for%20Each%20Product/README.md)
 - [1555. Bank Account Summary](Leetcode/Medium/1555.%20Bank%20Account%20Summary/README.md)
 - [1596. The Most Frequently Ordered Products For Each Customer](Leetcode/Medium/1596.%20The%20Most%20Frequently%20Ordered%20Products%20for%20Each%20Customer/README.md)
-- [1613. Find The Missing Ids](Leetcode/Medium/1613.%20Find%20the%20Missing%20IDs.md)
+- [1613. Find The Missing Ids](Leetcode/Medium/1613.%20Find%20the%20Missing%20IDs/README.md)
 - [1699. Number Of Calls Between Two Persons](Leetcode/Medium/1699.%20Number%20of%20Calls%20Between%20Two%20Persons.md)
 - [1709. Biggest Window Between Visits](Leetcode/Medium/1709.%20Biggest%20Window%20Between%20Visits.md)
 - [1715. Count Apples And Oranges](Leetcode/Medium/1715.%20Count%20Apples%20and%20Oranges.md)
