@@ -49,3 +49,32 @@ The result should be a table ordered by `sample_id` in ascending order.
 ### Approach
 
 The reference SQL query solves this problem using `CASE WHEN` conditional logic, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    sample_id,
+    dna_sequence,
+    species,
+    CASE
+        WHEN dna_sequence LIKE 'ATG%' THEN 1
+        ELSE 0
+    END AS has_start,
+    CASE
+        WHEN dna_sequence LIKE '%TAA' OR dna_sequence LIKE '%TAG' OR dna_sequence LIKE '%TGA' THEN 1
+        ELSE 0
+    END AS has_stop,
+    CASE
+        WHEN dna_sequence LIKE '%ATAT%' THEN 1
+        ELSE 0
+    END AS has_atat,
+    CASE
+        WHEN dna_sequence LIKE '%GGG%' OR dna_sequence LIKE '%GGGG%' THEN 1
+        ELSE 0
+    END AS has_ggg
+FROM
+    Samples
+ORDER BY
+    sample_id ASC;
+```
