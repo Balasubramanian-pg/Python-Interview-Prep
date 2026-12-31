@@ -384,7 +384,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [3421. Find Students Who Improved](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3421.%20Find%20Students%20Who%20Improved/README.md)
 - [3475. Dna Pattern Recognition](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3475.%20DNA%20Pattern%20Recognition/README.md)
 - [3497. Analyze Subscription Conversion](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3497.%20Analyze%20Subscription%20Conversion/README.md)
-- [3521. Find Product Recommendation Pairs](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3521.%20Find%20Product%20Recommendation%20Pairs.md)
+- [3521. Find Product Recommendation Pairs](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3521.%20Find%20Product%20Recommendation%20Pairs/README.md)
 - [3564. Seasonal Sales Analysis](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3564.%20Seasonal%20Sales%20Analysis.md)
 - [3580. Find Consistently Improving Employees](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3580.%20Find%20Consistently%20Improving%20Employees.md)
 - [3586. Find Covid Recovery Patients](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3586.%20Find%20COVID%20Recovery%20Patients.md)
