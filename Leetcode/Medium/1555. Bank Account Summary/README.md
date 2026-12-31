@@ -52,3 +52,7 @@ LEFT JOIN
 GROUP BY
     u.user_id, u.user_name, u.credit
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
