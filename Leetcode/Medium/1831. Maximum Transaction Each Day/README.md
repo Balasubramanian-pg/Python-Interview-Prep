@@ -30,3 +30,7 @@ JOIN (
 ON DATE(t.day) = max_by_day.transaction_date AND t.amount = max_by_day.max_amount
 ORDER BY t.transaction_id
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
