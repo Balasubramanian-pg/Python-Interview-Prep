@@ -186,7 +186,7 @@ Essential reading for senior data engineering technical rounds:
 ### Amazon (4 Questions)
 - [`[2057]` **Weight For First Shipment**](003%20Hard/2057%20weight%20for%20first%20shipment.md) — *Hard* (Date & Time Analytics)
 - [`[2136]` **Customer Tracking**](003%20Hard/2136%20customer%20tracking.md) — *Hard* (Window Functions & Ranking)
-- [`[10322]` **Finding User Purchases**](002%20Medium/10322%20finding%20user%20purchases.md) — *Medium* (Window Functions & Ranking)
+- [`[10322]` **Finding User Purchases**](002%20Medium/10322%20finding%20user%20purchases/README.md) — *Medium* (Window Functions & Ranking)
 - [`[10553]` **Finding Purchases**](002%20Medium/10553%20finding%20purchases.md) — *Medium* (Window Functions & Ranking)
 
 ### Lyft (3 Questions)
@@ -353,7 +353,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10299]` **Finding Updated Records**](001%20Easy/10299%20finding%20updated%20records/README.md) — *Easy* (Microsoft)
 - [`[10303]` **Top Percentile Fraud**](003%20Hard/10303%20top%20percentile%20fraud.md) — *Hard* (Tech Industry)
 - [`[10319]` **Monthly Percentage Difference**](003%20Hard/10319%20monthly%20percentage%20difference.md) — *Hard* (Salesforce)
-- [`[10322]` **Finding User Purchases**](002%20Medium/10322%20finding%20user%20purchases.md) — *Medium* (Amazon)
+- [`[10322]` **Finding User Purchases**](002%20Medium/10322%20finding%20user%20purchases/README.md) — *Medium* (Amazon)
 - [`[10351]` **Activity Rank**](002%20Medium/10351%20activity%20rank.md) — *Medium* (Google)
 - [`[10352]` **Users By Average Session Time**](003%20Hard/10352%20users%20by%20average%20session%20time.md) — *Hard* (Meta / Facebook)
 - [`[10548]` **Top Actor Ratings By Genre**](003%20Hard/10548%20top%20actor%20ratings%20by%20genre.md) — *Hard* (Meta / Facebook)
@@ -527,7 +527,7 @@ Essential reading for senior data engineering technical rounds:
 | `10315` | **Cities With The Most Expensive Homes** | 🟡 `Medium` | Tech Industry | Filtering & Conditional Logic | [View Solution](002%20Medium/10315%20cities%20with%20the%20most%20expensive%20homes/README.md) |
 | `10318` | **New Products** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/10318%20new%20products/README.md) |
 | `10319` | **Monthly Percentage Difference** | 🔴 `Hard` | Salesforce | Window Functions & Ranking | [View Solution](003%20Hard/10319%20monthly%20percentage%20difference.md) |
-| `10322` | **Finding User Purchases** | 🟡 `Medium` | Amazon | Window Functions & Ranking | [View Solution](002%20Medium/10322%20finding%20user%20purchases.md) |
+| `10322` | **Finding User Purchases** | 🟡 `Medium` | Amazon | Window Functions & Ranking | [View Solution](002%20Medium/10322%20finding%20user%20purchases/README.md) |
 | `10324` | **Distances Traveled** | 🔴 `Hard` | Lyft | Data Transformation & Analytics | [View Solution](003%20Hard/10324%20distances%20traveled.md) |
 | `10351` | **Activity Rank** | 🟡 `Medium` | Google | Window Functions & Ranking | [View Solution](002%20Medium/10351%20activity%20rank.md) |
 | `10352` | **Users By Average Session Time** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10352%20users%20by%20average%20session%20time.md) |
