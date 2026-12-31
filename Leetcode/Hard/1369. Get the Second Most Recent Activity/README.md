@@ -17,3 +17,25 @@ We need to:
 ### Approach
 
 The reference SQL query solves this problem using window functions for ranking or row-to-row comparisons, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    username,
+    activity,
+    startdate,
+    enddate
+FROM
+    (
+        SELECT
+            *,
+            RANK() OVER (
+                PARTITION BY username
+                ORDER BY startdate DESC
+            ) AS rk,
+            COUNT(username) OVER (PARTITION BY username) AS cnt
+        FROM UserActivity
+    ) AS a
+WHERE a.rk = 2 OR a.cnt = 1;
+```
