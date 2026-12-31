@@ -20,3 +20,22 @@ Table: `Activity`
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH RankedLogins AS (
+        SELECT
+            *,
+            RANK() OVER (
+                PARTITION BY player_id
+                ORDER BY event_date
+            ) AS login_rank
+        FROM Activity
+    )
+    SELECT
+        player_id,
+        device_id
+    FROM RankedLogins
+    WHERE login_rank = 1;
+```
