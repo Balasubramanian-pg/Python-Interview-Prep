@@ -44,3 +44,7 @@ ORDER BY
     e.employee_id  -- or e.name
 LIMIT 1 PER project_id;  -- MySQL syntax
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
