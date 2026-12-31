@@ -175,7 +175,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [2891. Method Chaining](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/2891.%20Method%20Chaining/README.md)
 - [2985. Calculate Compressed Mean](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/2985.%20Calculate%20Compressed%20Mean/README.md)
 - [2987. Find Expensive Cities](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/2987.%20Find%20Expensive%20Cities/README.md)
-- [2990. Loan Types](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/2990.%20Loan%20Types.md)
+- [2990. Loan Types](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/2990.%20Loan%20Types/README.md)
 - [3051. Find Candidates For Data Scientist Position](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/3051.%20Find%20Candidates%20for%20Data%20Scientist%20Position.md)
 - [3053. Classifying Triangles By Lengths](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/3053.%20Classifying%20Triangles%20by%20Lengths.md)
 - [3059. Find All Unique Email Domains](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/3059.%20Find%20All%20Unique%20Email%20Domains.md)
