@@ -46,3 +46,8 @@ FROM RankedSalaries
 WHERE rn = 1;
 -- This gives us the highest salary record for each employee.
 ```
+
+### Edge Cases & Review Notes
+
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Confirm tie-breaker sort columns and directions match the specification.
