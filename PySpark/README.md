@@ -70,7 +70,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2033]` **Find The Most Profitable Location**](003%20Hard/2033%20find%20the%20most%20profitable%20location/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[2039]` **Products Report Summary**](002%20Medium/2039.%20Products%20Report%20Summary/README.md) — *Medium* (Joins & Relational Data)
 - [`[2050]` **Daily Active Users**](001%20Easy/2050.%20Daily%20Active%20Users/README.md) — *Easy* (Aggregations & Grouping)
-- [`[2051]` **Monthly Active Users**](002%20Medium/2051%20monthly%20active%20users/README.md) — *Medium* (Aggregations & Grouping)
+- [`[2051]` **Monthly Active Users**](002%20Medium/2051.%20Monthly%20Active%20Users/README.md) — *Medium* (Aggregations & Grouping)
 - [`[2058]` **Total Shipment Weight**](001%20Easy/2058.%20Total%20Shipment%20Weight/README.md) — *Easy* (Window Functions & Ranking)
 - [`[2059]` **Player With Longest Streak**](003%20Hard/2059%20player%20with%20longest%20streak/README.md) — *Hard* (Date & Time Analytics)
 - [`[2060]` **Manager Of The Largest Department**](003%20Hard/2060%20manager%20of%20the%20largest%20department/README.md) — *Hard* (Data Transformation & Analytics)
@@ -275,7 +275,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2006]` **Users Activity Per Month Day**](001%20Easy/2006.%20Users%20Activity%20Per%20Month%20Day/README.md) — *Easy* (Meta / Facebook)
 - [`[2024]` **Unique Users Per Client Per Month**](001%20Easy/2024.%20Unique%20Users%20Per%20Client%20Per%20Month/README.md) — *Easy* (Tech Industry)
 - [`[2050]` **Daily Active Users**](001%20Easy/2050.%20Daily%20Active%20Users/README.md) — *Easy* (Tech Industry)
-- [`[2051]` **Monthly Active Users**](002%20Medium/2051%20monthly%20active%20users/README.md) — *Medium* (Tech Industry)
+- [`[2051]` **Monthly Active Users**](002%20Medium/2051.%20Monthly%20Active%20Users/README.md) — *Medium* (Tech Industry)
 - [`[2072]` **Active Users Per Platform**](001%20Easy/2072.%20Active%20Users%20Per%20Platform/README.md) — *Easy* (Tech Industry)
 - [`[2102]` **Flags Per Video**](002%20Medium/2102%20flags%20per%20video/README.md) — *Medium* (Tech Industry)
 - [`[2126]` **Account Registrations**](002%20Medium/2126%20account%20registrations/README.md) — *Medium* (Tech Industry)
@@ -416,7 +416,7 @@ Essential reading for senior data engineering technical rounds:
 | `2039` | **Products Report Summary** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2039.%20Products%20Report%20Summary/README.md) |
 | `2049` | **Total Order Per Status Per Service** | 🔴 `Hard` | Uber | Data Transformation & Analytics | [View Solution](003%20Hard/2049%20total%20order%20per%20status%20per%20service/README.md) |
 | `2050` | **Daily Active Users** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/2050.%20Daily%20Active%20Users/README.md) |
-| `2051` | **Monthly Active Users** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/2051%20monthly%20active%20users/README.md) |
+| `2051` | **Monthly Active Users** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/2051.%20Monthly%20Active%20Users/README.md) |
 | `2052` | **User Growth Rate** | 🔴 `Hard` | Salesforce | Data Transformation & Analytics | [View Solution](003%20Hard/2052%20user%20growth%20rate/README.md) |
 | `2053` | **Retention Rate** | 🔴 `Hard` | Salesforce | Window Functions & Ranking | [View Solution](003%20Hard/2053%20retention%20rate/README.md) |
 | `2054` | **Consecutive Days** | 🔴 `Hard` | Salesforce | Window Functions & Ranking | [View Solution](003%20Hard/2054%20consecutive%20days/README.md) |
