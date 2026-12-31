@@ -11,4 +11,6 @@ Given a pandas `DataFrame` named `customers` with columns `customer_id`, `name`,
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Call `drop_duplicates(subset='email', keep='first')` to keep only the first occurrence of each email.
