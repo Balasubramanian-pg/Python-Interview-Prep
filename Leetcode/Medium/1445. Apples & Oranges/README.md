@@ -37,3 +37,7 @@ GROUP BY
 ORDER BY
     sale_date;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
