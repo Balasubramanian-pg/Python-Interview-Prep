@@ -11,4 +11,6 @@ To solve this problem, I need to identify customers who visited the mall but did
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using outer joins to preserve unmatched rows, `GROUP BY` aggregation.
