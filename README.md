@@ -639,7 +639,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 2063 - Change Of Currency Exchange Rates](PySpark/003%20Hard/2063%20change%20of%20currency%20exchange%20rates/README.md)
 - [StrataScratch Question ID: 2075 - Homework Results](PySpark/003%20Hard/2075%20homework%20results/README.md)
 - [StrataScratch Question ID: 2079 - City With Most Customers](PySpark/003%20Hard/2079%20city%20with%20most%20customers/README.md)
-- [StrataScratch Question ID: 2136 - Customer Tracking](PySpark/003%20Hard/2136%20customer%20tracking.md)
+- [StrataScratch Question ID: 2136 - Customer Tracking](PySpark/003%20Hard/2136%20customer%20tracking/README.md)
 - [StrataScratch Question ID: 9624 - Accommodates-to-bed Ratio](PySpark/003%20Hard/9624%20accommodates%20to%20bed%20ratio.md)
 - [StrataScratch Question ID: 9628 - Reviews Bins On Reviews Number](PySpark/003%20Hard/9628%20reviews%20bins%20on%20reviews%20number.md)
 - [StrataScratch Question ID: 9633 - City With Most Amenities](PySpark/003%20Hard/9633%20city%20with%20most%20amenities.md)
