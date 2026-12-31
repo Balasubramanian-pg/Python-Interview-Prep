@@ -197,7 +197,7 @@ Essential reading for senior data engineering technical rounds:
 ### Microsoft (3 Questions)
 - [`[10299]` **Finding Updated Records**](001%20Easy/10299.%20Finding%20Updated%20Records/README.md) — *Easy* (Window Functions & Ranking)
 - [`[10300]` **Premium Vs Freemium**](002%20Medium/10300.%20Premium%20Vs%20Freemium/README.md) — *Medium* (Joins & Relational Data)
-- [`[10301]` **Expensive Projects**](003%20Hard/10301%20expensive%20projects/README.md) — *Hard* (Data Transformation & Analytics)
+- [`[10301]` **Expensive Projects**](003%20Hard/10301.%20Expensive%20Projects/README.md) — *Hard* (Data Transformation & Analytics)
 
 ### DoorDash (2 Questions)
 - [`[2035]` **Avg Order Cost During Rush Hours**](003%20Hard/2035%20avg%20order%20cost%20during%20rush%20hours/README.md) — *Hard* (Date & Time Analytics)
@@ -332,7 +332,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10073]` **Favorite Host Nationality**](002%20Medium/10073.%20Favorite%20Host%20Nationality/README.md) — *Medium* (Airbnb)
 - [`[10134]` **Spam Posts**](002%20Medium/10134.%20Spam%20Posts/README.md) — *Medium* (Meta / Facebook)
 - [`[10295]` **Most Active Users On Messenger**](003%20Hard/10295.%20Most%20Active%20Users%20On%20Messenger/README.md) — *Hard* (Meta / Facebook)
-- [`[10301]` **Expensive Projects**](003%20Hard/10301%20expensive%20projects/README.md) — *Hard* (Microsoft)
+- [`[10301]` **Expensive Projects**](003%20Hard/10301.%20Expensive%20Projects/README.md) — *Hard* (Microsoft)
 - [`[10304]` **Risky Projects**](003%20Hard/10304%20risky%20projects/README.md) — *Hard* (LinkedIn)
 - [`[10310]` **Class Performance**](003%20Hard/10310%20class%20performance/README.md) — *Hard* (Tech Industry)
 - [`[10324]` **Distances Traveled**](003%20Hard/10324%20distances%20traveled/README.md) — *Hard* (Lyft)
@@ -518,7 +518,7 @@ Essential reading for senior data engineering technical rounds:
 | `10297` | **Comments Distribution** | 🔴 `Hard` | Meta / Facebook | Joins & Relational Data | [View Solution](003%20Hard/10297.%20Comments%20Distribution/README.md) |
 | `10299` | **Finding Updated Records** | 🟢 `Easy` | Microsoft | Window Functions & Ranking | [View Solution](001%20Easy/10299.%20Finding%20Updated%20Records/README.md) |
 | `10300` | **Premium Vs Freemium** | 🟡 `Medium` | Microsoft | Joins & Relational Data | [View Solution](002%20Medium/10300.%20Premium%20Vs%20Freemium/README.md) |
-| `10301` | **Expensive Projects** | 🔴 `Hard` | Microsoft | Data Transformation & Analytics | [View Solution](003%20Hard/10301%20expensive%20projects/README.md) |
+| `10301` | **Expensive Projects** | 🔴 `Hard` | Microsoft | Data Transformation & Analytics | [View Solution](003%20Hard/10301.%20Expensive%20Projects/README.md) |
 | `10302` | **Distance Per Dollar** | 🔴 `Hard` | Uber | Date & Time Analytics | [View Solution](003%20Hard/10302%20distance%20per%20dollar/README.md) |
 | `10303` | **Top Percentile Fraud** | 🔴 `Hard` | Tech Industry | Window Functions & Ranking | [View Solution](003%20Hard/10303%20top%20percentile%20fraud/README.md) |
 | `10304` | **Risky Projects** | 🔴 `Hard` | LinkedIn | Data Transformation & Analytics | [View Solution](003%20Hard/10304%20risky%20projects/README.md) |
