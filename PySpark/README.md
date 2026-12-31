@@ -156,7 +156,7 @@ Essential reading for senior data engineering technical rounds:
 ### Airbnb (9 Questions)
 - [`[9624]` **Accommodates-to-bed Ratio**](003%20Hard/9624%20accommodates%20to%20bed%20ratio/README.md) — *Hard* (Date & Time Analytics)
 - [`[9628]` **Reviews Bins On Reviews Number**](003%20Hard/9628%20reviews%20bins%20on%20reviews%20number/README.md) — *Hard* (Date & Time Analytics)
-- [`[9632]` **Host Popularity Rental Prices**](002%20Medium/9632%20host%20popularity%20rental%20prices/README.md) — *Medium* (Aggregations & Grouping)
+- [`[9632]` **Host Popularity Rental Prices**](002%20Medium/9632.%20Host%20Popularity%20Rental%20Prices/README.md) — *Medium* (Aggregations & Grouping)
 - [`[9633]` **City With Most Amenities**](003%20Hard/9633%20city%20with%20most%20amenities/README.md) — *Hard* (Aggregations & Grouping)
 - [`[9636]` **Cheapest Neighborhoods With Real Beds And Internet**](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet/README.md) — *Hard* (Filtering & Conditional Logic)
 - [`[9642]` **Find The Number Of Unique Properties**](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties/README.md) — *Hard* (Data Transformation & Analytics)
@@ -282,7 +282,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9613]` **Find The Date With The Highest Opening Stock Price**](002%20Medium/9613.%20Find%20The%20Date%20With%20The%20Highest%20Opening%20Stock%20Price/README.md) — *Medium* (Tech Industry)
 - [`[9614]` **Find The Average Difference Between Booking And Check-in Dates**](001%20Easy/9614.%20Find%20The%20Average%20Difference%20Between%20Booking%20And%20Ch/README.md) — *Easy* (Tech Industry)
 - [`[9615]` **Solo Apartment Search**](001%20Easy/9615.%20Solo%20Apartment%20Search/README.md) — *Easy* (Tech Industry)
-- [`[9632]` **Host Popularity Rental Prices**](002%20Medium/9632%20host%20popularity%20rental%20prices/README.md) — *Medium* (Airbnb)
+- [`[9632]` **Host Popularity Rental Prices**](002%20Medium/9632.%20Host%20Popularity%20Rental%20Prices/README.md) — *Medium* (Airbnb)
 - [`[9633]` **City With Most Amenities**](003%20Hard/9633%20city%20with%20most%20amenities/README.md) — *Hard* (Airbnb)
 - [`[9653]` **Macbookpro User Event Count**](001%20Easy/9653.%20Macbookpro%20User%20Event%20Count/README.md) — *Easy* (Tech Industry)
 - [`[9712]` **Find The First And Last Times The Maximum Score Was Awarded**](002%20Medium/9712%20find%20the%20first%20and%20last%20times%20the%20maximum%20score%20wa/README.md) — *Medium* (Tech Industry)
@@ -446,7 +446,7 @@ Essential reading for senior data engineering technical rounds:
 | `9615` | **Solo Apartment Search** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9615.%20Solo%20Apartment%20Search/README.md) |
 | `9624` | **Accommodates-to-bed Ratio** | 🔴 `Hard` | Airbnb | Date & Time Analytics | [View Solution](003%20Hard/9624%20accommodates%20to%20bed%20ratio/README.md) |
 | `9628` | **Reviews Bins On Reviews Number** | 🔴 `Hard` | Airbnb | Date & Time Analytics | [View Solution](003%20Hard/9628%20reviews%20bins%20on%20reviews%20number/README.md) |
-| `9632` | **Host Popularity Rental Prices** | 🟡 `Medium` | Airbnb | Aggregations & Grouping | [View Solution](002%20Medium/9632%20host%20popularity%20rental%20prices/README.md) |
+| `9632` | **Host Popularity Rental Prices** | 🟡 `Medium` | Airbnb | Aggregations & Grouping | [View Solution](002%20Medium/9632.%20Host%20Popularity%20Rental%20Prices/README.md) |
 | `9633` | **City With Most Amenities** | 🔴 `Hard` | Airbnb | Aggregations & Grouping | [View Solution](003%20Hard/9633%20city%20with%20most%20amenities/README.md) |
 | `9636` | **Cheapest Neighborhoods With Real Beds And Internet** | 🔴 `Hard` | Airbnb | Filtering & Conditional Logic | [View Solution](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet/README.md) |
 | `9642` | **Find The Number Of Unique Properties** | 🔴 `Hard` | Airbnb | Data Transformation & Analytics | [View Solution](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties/README.md) |
