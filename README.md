@@ -218,7 +218,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2082. The Number Of Rich Customers](Leetcode/Easy/2082.%20The%20Number%20of%20Rich%20Customers/README.md)
 - [2205. The Number Of Users That Are Eligible For Discount](Leetcode/Easy/2205.%20The%20Number%20of%20Users%20That%20Are%20Eligible%20for%20Discount/README.md)
 - [2230. The Users That Are Eligible For Discount](Leetcode/Easy/2230.%20The%20Users%20That%20Are%20Eligible%20for%20Discount/README.md)
-- [2329. Product Sales Analysis V](Leetcode/Easy/2329.%20Product%20Sales%20Analysis%20V.md)
+- [2329. Product Sales Analysis V](Leetcode/Easy/2329.%20Product%20Sales%20Analysis%20V/README.md)
 - [2339. All The Matches Of The League](Leetcode/Easy/2339.%20All%20the%20Matches%20of%20the%20League.md)
 - [2356. Number Of Unique Subjects Taught By Each Teacher](Leetcode/Easy/2356.%20Number%20of%20Unique%20Subjects%20Taught%20by%20Each%20Teacher.md)
 - [2377. Sort The Olympic Table](Leetcode/Easy/2377.%20Sort%20the%20Olympic%20Table.md)
