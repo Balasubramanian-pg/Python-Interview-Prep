@@ -2,3 +2,23 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 3436. Find Valid Emails
+
+## Valid Email Identification Using Regular Expressions
+
+## Overview
+
+> [!NOTE]  
+> This problem demonstrates advanced email validation using regular expressions in SQL, enforcing multiple business rules for valid email formats.
+
+## 1. Problem Description
+
+### 1.1 Table Structure
+
+> [!TIP]  
+> The Users table contains email addresses that need validation against specific format requirements.
+
+## Solution
+
+*Solution coming soon.*
