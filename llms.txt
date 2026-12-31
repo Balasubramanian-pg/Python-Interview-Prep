@@ -108,7 +108,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [1495. Friendly Movies Streamed Last Month](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1495.%20Friendly%20Movies%20Streamed%20Last%20Month/README.md)
 - [1517. Find Users With Valid E Mails](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1517.%20Find%20Users%20With%20Valid%20E-Mails/README.md)
 - [1527. Patients With A Condition](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1527.%20Patients%20With%20a%20Condition/README.md)
-- [1543. Fix Product Name Format](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1543.%20Fix%20Product%20Name%20Format.md)
+- [1543. Fix Product Name Format](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1543.%20Fix%20Product%20Name%20Format/README.md)
 - [1565. Unique Orders And Customers Per Month](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1565.%20Unique%20Orders%20and%20Customers%20Per%20Month.md)
 - [1571. Warehouse Manager](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1571.%20Warehouse%20Manager.md)
 - [1581. Customer Who Visited But Did Not Make Any Transactions](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1581.%20Customer%20Who%20Visited%20but%20Did%20Not%20Make%20Any%20Transactions.md)
