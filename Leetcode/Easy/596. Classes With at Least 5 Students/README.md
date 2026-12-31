@@ -24,3 +24,14 @@ Date: 2025-07-29
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `DISTINCT` to eliminate duplicates.
+
+### Reference SQL Solution
+
+```sql
+SELECT class FROM (
+    SELECT class, COUNT(DISTINCT student) AS student_count
+    FROM courses
+    GROUP BY class
+) AS temp
+WHERE student_count >= 5;
+```
