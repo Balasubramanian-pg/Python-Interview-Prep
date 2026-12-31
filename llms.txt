@@ -224,7 +224,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [1972. First And Last Call On The Same Day](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/1972.%20First%20and%20Last%20Call%20On%20the%20Same%20Day/README.md)
 - [2004. The Number Of Seniors And Juniors To Join The Company](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2004.%20The%20Number%20of%20Seniors%20and%20Juniors%20to%20Join%20the%20Company/README.md)
 - [2010. The Number Of Seniors And Juniors To Join The Company Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2010.%20The%20Number%20of%20Seniors%20and%20Juniors%20to%20Join%20the%20Company%20II/README.md)
-- [2118. Build The Equation](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2118.%20Build%20the%20Equation.md)
+- [2118. Build The Equation](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2118.%20Build%20the%20Equation/README.md)
 - [2153. The Number Of Passengers In Each Bus Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2153.%20The%20Number%20of%20Passengers%20in%20Each%20Bus%20II.md)
 - [2173. Longest Winning Streak](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2173.%20Longest%20Winning%20Streak.md)
 - [2199. Finding The Topic Of Each Post](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/2199.%20Finding%20the%20Topic%20of%20Each%20Post.md)
