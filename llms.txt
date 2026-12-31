@@ -168,7 +168,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [2884. Modify Columns](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/2884.%20Modify%20Columns/README.md)
 - [2885. Rename Columns](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/2885.%20Rename%20Columns/README.md)
 - [2886. Change Data Type](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/2886.%20Change%20Data%20Type/README.md)
-- [2887. Fill Missing Data](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/2887.%20Fill%20Missing%20Data.md)
+- [2887. Fill Missing Data](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/2887.%20Fill%20Missing%20Data/README.md)
 - [2888. Reshape Data](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/2888.%20Reshape%20Data.md)
 - [2889. Reshape Data](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/2889.%20Reshape%20Data.md)
 - [2890. Reshape Data](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/2890.%20Reshape%20Data.md)
