@@ -343,7 +343,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2041. Accepted Candidates From The Interviews](Leetcode/Medium/2041.%20Accepted%20Candidates%20From%20the%20Interviews/README.md)
 - [2051. The Category Of Each Member In The Store](Leetcode/Medium/2051.%20The%20Category%20of%20Each%20Member%20in%20the%20Store/README.md)
 - [2066. Account Balance](Leetcode/Medium/2066.%20Account%20Balance/README.md)
-- [2084. Drop Type 1 Orders For Customers With Type 0 Orders](Leetcode/Medium/2084.%20Drop%20Type%201%20Orders%20for%20Customers%20With%20Type%200%20Orders.md)
+- [2084. Drop Type 1 Orders For Customers With Type 0 Orders](Leetcode/Medium/2084.%20Drop%20Type%201%20Orders%20for%20Customers%20With%20Type%200%20Orders/README.md)
 - [2112. The Airport With The Most Traffic](Leetcode/Medium/2112.%20The%20Airport%20With%20the%20Most%20Traffic.md)
 - [2142. The Number Of Passengers In Each Bus I](Leetcode/Medium/2142.%20The%20Number%20of%20Passengers%20in%20Each%20Bus%20I.md)
 - [2159. Order Two Columns Independently](Leetcode/Medium/2159.%20Order%20Two%20Columns%20Independently.md)
