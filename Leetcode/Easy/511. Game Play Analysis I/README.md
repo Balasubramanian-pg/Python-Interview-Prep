@@ -14,3 +14,15 @@ To solve this problem, I need to identify the earliest login date (first_login) 
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    player_id,
+    MIN(event_date) AS first_login
+FROM
+    Activity
+GROUP BY
+    player_id;
+```
