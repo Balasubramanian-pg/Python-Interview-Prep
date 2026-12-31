@@ -16,4 +16,6 @@ Table: `Sessions`
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using `UNION` to combine result sets.
