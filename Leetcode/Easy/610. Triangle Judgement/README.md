@@ -24,3 +24,17 @@ Date: 2025-07-29
 ### Approach
 
 The reference SQL query solves this problem using `CASE WHEN` conditional logic.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    x, y, z,
+    CASE
+        WHEN x + y <= z THEN 'No'
+        WHEN x + z <= y THEN 'No'
+        WHEN y + z <= x THEN 'No'
+        ELSE 'Yes'
+    END AS triangle
+FROM Triangle;
+```
