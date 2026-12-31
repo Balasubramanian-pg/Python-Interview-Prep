@@ -350,7 +350,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2175. The Change In Global Rankings](Leetcode/Medium/2175.%20The%20Change%20in%20Global%20Rankings/README.md)
 - [2228. Users With Two Purchases Within Seven Days](Leetcode/Medium/2228.%20Users%20With%20Two%20Purchases%20Within%20Seven%20Days/README.md)
 - [2238. Number Of Times A Driver Was A Passenger](Leetcode/Medium/2238.%20Number%20of%20Times%20a%20Driver%20Was%20a%20Passenger/README.md)
-- [2292. Products With Three Or More Orders In Two Consecutive Years](Leetcode/Medium/2292.%20Products%20With%20Three%20or%20More%20Orders%20in%20Two%20Consecutive%20Years.md)
+- [2292. Products With Three Or More Orders In Two Consecutive Years](Leetcode/Medium/2292.%20Products%20With%20Three%20or%20More%20Orders%20in%20Two%20Consecutive%20Years/README.md)
 - [2298. Tasks Count In The Weekend](Leetcode/Medium/2298.%20Tasks%20Count%20in%20the%20Weekend.md)
 - [2308. Arrange Table By Gender](Leetcode/Medium/2308.%20Arrange%20Table%20by%20Gender.md)
 - [2314. The First Day Of The Maximum Recorded Degree In Each City](Leetcode/Medium/2314.%20The%20First%20Day%20of%20the%20Maximum%20Recorded%20Degree%20in%20Each%20City.md)
