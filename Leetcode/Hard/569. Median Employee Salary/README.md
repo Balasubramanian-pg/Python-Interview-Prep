@@ -45,3 +45,9 @@ WHERE
     (n % 2 = 0 AND rk BETWEEN n/2 AND n/2 + 1)
     OR (n % 2 = 1 AND rk = (n+1)/2);
 ```
+
+### Edge Cases & Review Notes
+
+- Check rounding precision and guard against division by zero on empty groups.
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Confirm tie-breaker sort columns and directions match the specification.
