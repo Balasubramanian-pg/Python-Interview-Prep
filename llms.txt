@@ -440,7 +440,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [StrataScratch Question ID: 9915 - Highest Cost Orders](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/9915%20highest%20cost%20orders/README.md)
 - [StrataScratch Question ID: 9924 - Email Preference Missing](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/001%20Easy/9924%20email%20preference%20missing/README.md)
 - [StrataScratch Question ID: 10049 - Reviews Of Categories](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/10049%20reviews%20of%20categories/README.md)
-- [StrataScratch Question ID: 10060 - Top Cool Votes](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/10060%20top%20cool%20votes.md)
+- [StrataScratch Question ID: 10060 - Top Cool Votes](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/10060%20top%20cool%20votes/README.md)
 - [StrataScratch Question ID: 10065 - Find Whether The Number Of Seniors Works At Meta Facebook](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/10065%20find%20whether%20the%20number%20of%20seniors%20works%20at%20meta%20f.md)
 - [StrataScratch Question ID: 10068 - User Email Labels](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/10068%20user%20email%20labels.md)
 - [StrataScratch Question ID: 10073 - Favorite Host Nationality](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/002%20Medium/10073%20favorite%20host%20nationality.md)
