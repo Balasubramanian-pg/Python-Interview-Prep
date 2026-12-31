@@ -92,7 +92,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9653]` **Macbookpro User Event Count**](001%20Easy/9653.%20Macbookpro%20User%20Event%20Count/README.md) — *Easy* (Aggregations & Grouping)
 - [`[9669]` **Count The Number Of Speakers Per Each Language**](001%20Easy/9669.%20Count%20The%20Number%20Of%20Speakers%20Per%20Each%20Language/README.md) — *Easy* (Joins & Relational Data)
 - [`[9672]` **Count The Unique Origin Airports**](001%20Easy/9672.%20Count%20The%20Unique%20Origin%20Airports/README.md) — *Easy* (Data Transformation & Analytics)
-- [`[9680]` **Most Profitable Companies**](003%20Hard/9680%20most%20profitable%20companies/README.md) — *Hard* (Data Transformation & Analytics)
+- [`[9680]` **Most Profitable Companies**](003%20Hard/9680.%20Most%20Profitable%20Companies/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[9712]` **Find The First And Last Times The Maximum Score Was Awarded**](002%20Medium/9712.%20Find%20The%20First%20And%20Last%20Times%20The%20Maximum%20Score%20Wa/README.md) — *Medium* (Aggregations & Grouping)
 - [`[9762]` **Find The Day Of The Week That Most People Check In**](002%20Medium/9762.%20Find%20The%20Day%20Of%20The%20Week%20That%20Most%20People%20Check%20In/README.md) — *Medium* (Aggregations & Grouping)
 - [`[9782]` **Customer Revenue In March**](002%20Medium/9782.%20Customer%20Revenue%20In%20March/README.md) — *Medium* (Aggregations & Grouping)
@@ -320,7 +320,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2075]` **Homework Results**](003%20Hard/2075.%20Homework%20Results/README.md) — *Hard* (Tech Industry)
 - [`[9642]` **Find The Number Of Unique Properties**](003%20Hard/9642.%20Find%20The%20Number%20Of%20Unique%20Properties/README.md) — *Hard* (Airbnb)
 - [`[9672]` **Count The Unique Origin Airports**](001%20Easy/9672.%20Count%20The%20Unique%20Origin%20Airports/README.md) — *Easy* (Tech Industry)
-- [`[9680]` **Most Profitable Companies**](003%20Hard/9680%20most%20profitable%20companies/README.md) — *Hard* (Tech Industry)
+- [`[9680]` **Most Profitable Companies**](003%20Hard/9680.%20Most%20Profitable%20Companies/README.md) — *Hard* (Tech Industry)
 - [`[9791]` **Views Per Keyword**](003%20Hard/9791%20views%20per%20keyword/README.md) — *Hard* (Meta / Facebook)
 - [`[9794]` **Words With Two Vowels**](003%20Hard/9794%20words%20with%20two%20vowels/README.md) — *Hard* (Google)
 - [`[9818]` **File Contents Shuffle**](003%20Hard/9818%20file%20contents%20shuffle/README.md) — *Hard* (Google)
@@ -454,7 +454,7 @@ Essential reading for senior data engineering technical rounds:
 | `9653` | **Macbookpro User Event Count** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9653.%20Macbookpro%20User%20Event%20Count/README.md) |
 | `9669` | **Count The Number Of Speakers Per Each Language** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9669.%20Count%20The%20Number%20Of%20Speakers%20Per%20Each%20Language/README.md) |
 | `9672` | **Count The Unique Origin Airports** | 🟢 `Easy` | Tech Industry | Data Transformation & Analytics | [View Solution](001%20Easy/9672.%20Count%20The%20Unique%20Origin%20Airports/README.md) |
-| `9680` | **Most Profitable Companies** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/9680%20most%20profitable%20companies/README.md) |
+| `9680` | **Most Profitable Companies** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/9680.%20Most%20Profitable%20Companies/README.md) |
 | `9712` | **Find The First And Last Times The Maximum Score Was Awarded** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9712.%20Find%20The%20First%20And%20Last%20Times%20The%20Maximum%20Score%20Wa/README.md) |
 | `9762` | **Find The Day Of The Week That Most People Check In** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9762.%20Find%20The%20Day%20Of%20The%20Week%20That%20Most%20People%20Check%20In/README.md) |
 | `9781` | **Processed Ticket Rate By Type** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/9781.%20Processed%20Ticket%20Rate%20By%20Type/README.md) |
