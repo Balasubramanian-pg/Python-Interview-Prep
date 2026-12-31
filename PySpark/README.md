@@ -209,7 +209,7 @@ Essential reading for senior data engineering technical rounds:
 
 ### LinkedIn (2 Questions)
 - [`[2055]` **Average Customers Per City**](003%20Hard/2055%20average%20customers%20per%20city.md) — *Hard* (Data Transformation & Analytics)
-- [`[10304]` **Risky Projects**](003%20Hard/10304%20risky%20projects.md) — *Hard* (Data Transformation & Analytics)
+- [`[10304]` **Risky Projects**](003%20Hard/10304%20risky%20projects/README.md) — *Hard* (Data Transformation & Analytics)
 
 ### Netflix (2 Questions)
 - [`[2163]` **Sorting Movies By Duration Time**](002%20Medium/2163%20sorting%20movies%20by%20duration%20time/README.md) — *Medium* (Date & Time Analytics)
@@ -333,7 +333,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10134]` **Spam Posts**](002%20Medium/10134%20spam%20posts/README.md) — *Medium* (Meta / Facebook)
 - [`[10295]` **Most Active Users On Messenger**](003%20Hard/10295%20most%20active%20users%20on%20messenger/README.md) — *Hard* (Meta / Facebook)
 - [`[10301]` **Expensive Projects**](003%20Hard/10301%20expensive%20projects/README.md) — *Hard* (Microsoft)
-- [`[10304]` **Risky Projects**](003%20Hard/10304%20risky%20projects.md) — *Hard* (LinkedIn)
+- [`[10304]` **Risky Projects**](003%20Hard/10304%20risky%20projects/README.md) — *Hard* (LinkedIn)
 - [`[10310]` **Class Performance**](003%20Hard/10310%20class%20performance.md) — *Hard* (Tech Industry)
 - [`[10324]` **Distances Traveled**](003%20Hard/10324%20distances%20traveled.md) — *Hard* (Lyft)
 - [`[10354]` **Most Profitable Companies**](003%20Hard/10354%20most%20profitable%20companies.md) — *Hard* (Tech Industry)
@@ -521,7 +521,7 @@ Essential reading for senior data engineering technical rounds:
 | `10301` | **Expensive Projects** | 🔴 `Hard` | Microsoft | Data Transformation & Analytics | [View Solution](003%20Hard/10301%20expensive%20projects/README.md) |
 | `10302` | **Distance Per Dollar** | 🔴 `Hard` | Uber | Date & Time Analytics | [View Solution](003%20Hard/10302%20distance%20per%20dollar/README.md) |
 | `10303` | **Top Percentile Fraud** | 🔴 `Hard` | Tech Industry | Window Functions & Ranking | [View Solution](003%20Hard/10303%20top%20percentile%20fraud/README.md) |
-| `10304` | **Risky Projects** | 🔴 `Hard` | LinkedIn | Data Transformation & Analytics | [View Solution](003%20Hard/10304%20risky%20projects.md) |
+| `10304` | **Risky Projects** | 🔴 `Hard` | LinkedIn | Data Transformation & Analytics | [View Solution](003%20Hard/10304%20risky%20projects/README.md) |
 | `10308` | **Salaries Differences** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/10308%20salaries%20differences/README.md) |
 | `10310` | **Class Performance** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/10310%20class%20performance.md) |
 | `10315` | **Cities With The Most Expensive Homes** | 🟡 `Medium` | Tech Industry | Filtering & Conditional Logic | [View Solution](002%20Medium/10315%20cities%20with%20the%20most%20expensive%20homes/README.md) |
