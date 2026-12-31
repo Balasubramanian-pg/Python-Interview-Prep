@@ -67,7 +67,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2024]` **Unique Users Per Client Per Month**](001%20Easy/2024%20unique%20users%20per%20client%20per%20month/README.md) — *Easy* (Aggregations & Grouping)
 - [`[2029]` **Most Popular Client For Calls**](003%20Hard/2029%20most%20popular%20client%20for%20calls/README.md) — *Hard* (Joins & Relational Data)
 - [`[2032]` **Signups By Billing Cycle**](002%20Medium/2032%20signups%20by%20billing%20cycle/README.md) — *Medium* (Joins & Relational Data)
-- [`[2033]` **Find The Most Profitable Location**](003%20Hard/2033%20find%20the%20most%20profitable%20location.md) — *Hard* (Data Transformation & Analytics)
+- [`[2033]` **Find The Most Profitable Location**](003%20Hard/2033%20find%20the%20most%20profitable%20location/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[2039]` **Products Report Summary**](002%20Medium/2039%20products%20report%20summary/README.md) — *Medium* (Joins & Relational Data)
 - [`[2050]` **Daily Active Users**](001%20Easy/2050%20daily%20active%20users/README.md) — *Easy* (Aggregations & Grouping)
 - [`[2051]` **Monthly Active Users**](002%20Medium/2051%20monthly%20active%20users/README.md) — *Medium* (Aggregations & Grouping)
@@ -311,7 +311,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2004]` **Number Of Comments Per User In Past 30 Days**](003%20Hard/2004%20number%20of%20comments%20per%20user%20in%20past%2030%20days/README.md) — *Hard* (Meta / Facebook)
 - [`[2012]` **Viewers Turned Streamers**](003%20Hard/2012%20viewers%20turned%20streamers/README.md) — *Hard* (Tech Industry)
 - [`[2019]` **Top 2 Users With Most Calls**](003%20Hard/2019%20top%202%20users%20with%20most%20calls/README.md) — *Hard* (Tech Industry)
-- [`[2033]` **Find The Most Profitable Location**](003%20Hard/2033%20find%20the%20most%20profitable%20location.md) — *Hard* (Tech Industry)
+- [`[2033]` **Find The Most Profitable Location**](003%20Hard/2033%20find%20the%20most%20profitable%20location/README.md) — *Hard* (Tech Industry)
 - [`[2049]` **Total Order Per Status Per Service**](003%20Hard/2049%20total%20order%20per%20status%20per%20service.md) — *Hard* (Uber)
 - [`[2052]` **User Growth Rate**](003%20Hard/2052%20user%20growth%20rate.md) — *Hard* (Salesforce)
 - [`[2055]` **Average Customers Per City**](003%20Hard/2055%20average%20customers%20per%20city.md) — *Hard* (LinkedIn)
@@ -410,7 +410,7 @@ Essential reading for senior data engineering technical rounds:
 | `2024` | **Unique Users Per Client Per Month** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/2024%20unique%20users%20per%20client%20per%20month/README.md) |
 | `2029` | **Most Popular Client For Calls** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](003%20Hard/2029%20most%20popular%20client%20for%20calls/README.md) |
 | `2032` | **Signups By Billing Cycle** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2032%20signups%20by%20billing%20cycle/README.md) |
-| `2033` | **Find The Most Profitable Location** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2033%20find%20the%20most%20profitable%20location.md) |
+| `2033` | **Find The Most Profitable Location** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2033%20find%20the%20most%20profitable%20location/README.md) |
 | `2035` | **Avg Order Cost During Rush Hours** | 🔴 `Hard` | DoorDash | Date & Time Analytics | [View Solution](003%20Hard/2035%20avg%20order%20cost%20during%20rush%20hours.md) |
 | `2036` | **Lowest Revenue Generated Restaurants** | 🔴 `Hard` | DoorDash | Filtering & Conditional Logic | [View Solution](003%20Hard/2036%20lowest%20revenue%20generated%20restaurants.md) |
 | `2039` | **Products Report Summary** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2039%20products%20report%20summary/README.md) |
