@@ -47,3 +47,8 @@ FROM Insurance i
 WHERE i.pid IN (SELECT pid FROM SameTiv2015)
 AND i.pid IN (SELECT pid FROM UniqueLocations);
 ```
+
+### Edge Cases & Review Notes
+
+- Check rounding precision and guard against division by zero on empty groups.
+- Keep row-level filters in `WHERE` and group-level filters in `HAVING`.
