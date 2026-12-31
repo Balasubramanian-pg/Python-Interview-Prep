@@ -17,4 +17,6 @@ Return `median`.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Compute cumulative frequencies from both directions (ascending and descending); a number contributes to the median if both cumulative sums are `>= total_count / 2`.
