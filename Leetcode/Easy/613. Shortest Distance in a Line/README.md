@@ -16,3 +16,15 @@ The distance between two points on a number line is simply the absolute differen
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, table joins to combine related entities.
+
+### Reference SQL Solution
+
+```sql
+WITH PointPairs AS (
+    SELECT p1.x AS x1, p2.x AS x2, ABS(p1.x - p2.x) AS distance
+    FROM Point p1
+    JOIN Point p2 ON p1.x < p2.x
+)
+SELECT MIN(distance) AS shortest
+FROM PointPairs;
+```
