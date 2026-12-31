@@ -332,7 +332,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1841. League Statistics](Leetcode/Medium/1841.%20League%20Statistics/README.md)
 - [1843. Suspicious Bank Accounts](Leetcode/Medium/1843.%20Suspicious%20Bank%20Accounts/README.md)
 - [1867. Orders With Maximum Quantity Above Average](Leetcode/Medium/1867.%20Orders%20With%20Maximum%20Quantity%20Above%20Average/README.md)
-- [1875. Group Employees Of The Same Salary](Leetcode/Medium/1875.%20Group%20Employees%20of%20the%20Same%20Salary.md)
+- [1875. Group Employees Of The Same Salary](Leetcode/Medium/1875.%20Group%20Employees%20of%20the%20Same%20Salary/README.md)
 - [1907. Count Salary Categories](Leetcode/Medium/1907.%20Count%20Salary%20Categories.md)
 - [1934. Confirmation Rate](Leetcode/Medium/1934.%20Confirmation%20Rate.md)
 - [1949. Strong Friendship](Leetcode/Medium/1949.%20Strong%20Friendship.md)
