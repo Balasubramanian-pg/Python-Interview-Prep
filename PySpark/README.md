@@ -123,7 +123,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10176]` **Bikes Last Used**](001%20Easy/10176%20bikes%20last%20used/README.md) — *Easy* (Aggregations & Grouping)
 - [`[10183]` **Total Cost Of Orders**](001%20Easy/10183%20total%20cost%20of%20orders/README.md) — *Easy* (Joins & Relational Data)
 - [`[10283]` **Find The Top-ranked Songs For The Past 30 Years.**](002%20Medium/10283%20find%20the%20top%20ranked%20songs%20for%20the%20past%2030%20years/README.md) — *Medium* (Date & Time Analytics)
-- [`[10303]` **Top Percentile Fraud**](003%20Hard/10303%20top%20percentile%20fraud.md) — *Hard* (Window Functions & Ranking)
+- [`[10303]` **Top Percentile Fraud**](003%20Hard/10303%20top%20percentile%20fraud/README.md) — *Hard* (Window Functions & Ranking)
 - [`[10308]` **Salaries Differences**](001%20Easy/10308%20salaries%20differences/README.md) — *Easy* (Joins & Relational Data)
 - [`[10310]` **Class Performance**](003%20Hard/10310%20class%20performance.md) — *Hard* (Data Transformation & Analytics)
 - [`[10315]` **Cities With The Most Expensive Homes**](002%20Medium/10315%20cities%20with%20the%20most%20expensive%20homes/README.md) — *Medium* (Filtering & Conditional Logic)
@@ -351,7 +351,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10159]` **Ranking Most Active Guests**](002%20Medium/10159%20ranking%20most%20active%20guests/README.md) — *Medium* (Airbnb)
 - [`[10161]` **Ranking Hosts By Beds**](002%20Medium/10161%20ranking%20hosts%20by%20beds/README.md) — *Medium* (Tech Industry)
 - [`[10299]` **Finding Updated Records**](001%20Easy/10299%20finding%20updated%20records/README.md) — *Easy* (Microsoft)
-- [`[10303]` **Top Percentile Fraud**](003%20Hard/10303%20top%20percentile%20fraud.md) — *Hard* (Tech Industry)
+- [`[10303]` **Top Percentile Fraud**](003%20Hard/10303%20top%20percentile%20fraud/README.md) — *Hard* (Tech Industry)
 - [`[10319]` **Monthly Percentage Difference**](003%20Hard/10319%20monthly%20percentage%20difference.md) — *Hard* (Salesforce)
 - [`[10322]` **Finding User Purchases**](002%20Medium/10322%20finding%20user%20purchases/README.md) — *Medium* (Amazon)
 - [`[10351]` **Activity Rank**](002%20Medium/10351%20activity%20rank/README.md) — *Medium* (Google)
@@ -520,7 +520,7 @@ Essential reading for senior data engineering technical rounds:
 | `10300` | **Premium Vs Freemium** | 🟡 `Medium` | Microsoft | Joins & Relational Data | [View Solution](002%20Medium/10300%20premium%20vs%20freemium/README.md) |
 | `10301` | **Expensive Projects** | 🔴 `Hard` | Microsoft | Data Transformation & Analytics | [View Solution](003%20Hard/10301%20expensive%20projects/README.md) |
 | `10302` | **Distance Per Dollar** | 🔴 `Hard` | Uber | Date & Time Analytics | [View Solution](003%20Hard/10302%20distance%20per%20dollar/README.md) |
-| `10303` | **Top Percentile Fraud** | 🔴 `Hard` | Tech Industry | Window Functions & Ranking | [View Solution](003%20Hard/10303%20top%20percentile%20fraud.md) |
+| `10303` | **Top Percentile Fraud** | 🔴 `Hard` | Tech Industry | Window Functions & Ranking | [View Solution](003%20Hard/10303%20top%20percentile%20fraud/README.md) |
 | `10304` | **Risky Projects** | 🔴 `Hard` | LinkedIn | Data Transformation & Analytics | [View Solution](003%20Hard/10304%20risky%20projects.md) |
 | `10308` | **Salaries Differences** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/10308%20salaries%20differences/README.md) |
 | `10310` | **Class Performance** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/10310%20class%20performance.md) |
