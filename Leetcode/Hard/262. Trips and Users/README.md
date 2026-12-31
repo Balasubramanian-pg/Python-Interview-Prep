@@ -2,3 +2,20 @@
 Difficulty: Hard
 Date: 2025-07-29
 ---
+
+# 262. Trips and Users
+
+## Problem
+
+Calculate the daily **cancellation rate** of ride requests involving **unbanned users** (both client and driver must have `banned = 'No'`) for each day between **`2013-10-01`** and **`2013-10-03`** that has at least one trip. Round to **2 decimal places**.
+
+**Tables:**
+- **`Trips`**: `id` (`int`, PK), `client_id` (`int`), `driver_id` (`int`), `city_id` (`int`), `status` (`enum('completed', 'cancelled_by_driver', 'cancelled_by_client')`), `request_at` (`date`)
+- **`Users`**: `users_id` (`int`, PK), `banned` (`enum('Yes', 'No')`), `role` (`enum('client', 'driver', 'partner')`)
+
+**Output:**
+Return `Day` and `Cancellation Rate` in any order.
+
+## Solution
+
+*Solution coming soon.*
