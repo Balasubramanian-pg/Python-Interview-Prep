@@ -16,3 +16,19 @@ Let's build the solution incrementally:
 ### Approach
 
 The reference SQL query solves this problem using outer joins to preserve unmatched rows.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    b.box_id,
+    b.chest_id,
+    b.apple_count AS box_apples,
+    b.orange_count AS box_oranges,
+    c.apple_count AS chest_apples,
+    c.orange_count AS chest_oranges
+FROM
+    Boxes b
+LEFT JOIN
+    Chests c ON b.chest_id = c.chest_id;
+```
