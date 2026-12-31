@@ -36,3 +36,8 @@ FROM ArticleCounts
 WHERE article_count > 1
 ORDER BY viewer_id;
 ```
+
+### Edge Cases & Review Notes
+
+- Use `COUNT(DISTINCT ...)` carefully when source tables can contain duplicate rows.
+- Confirm tie-breaker sort columns and directions match the specification.
