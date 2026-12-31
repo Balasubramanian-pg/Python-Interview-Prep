@@ -45,3 +45,8 @@ FROM RecentOrders
 WHERE order_rank <= n  -- This would be a parameter
 ORDER BY customer_name ASC, customer_id ASC, order_date DESC;
 ```
+
+### Edge Cases & Review Notes
+
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Confirm tie-breaker sort columns and directions match the specification.
