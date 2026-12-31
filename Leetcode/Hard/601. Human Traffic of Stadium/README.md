@@ -46,3 +46,8 @@ FROM Counts
 WHERE grp_cnt >= 3
 ORDER BY visit_date ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- `id - ROW_NUMBER()` is constant for consecutive `id`s.
+- Order output by `visit_date ASC`.
