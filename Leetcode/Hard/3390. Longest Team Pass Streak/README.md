@@ -71,3 +71,7 @@ GROUP BY
 ORDER BY
     from_team
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
