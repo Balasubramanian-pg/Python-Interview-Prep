@@ -98,7 +98,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9782]` **Customer Revenue In March**](002%20Medium/9782%20customer%20revenue%20in%20march/README.md) — *Medium* (Aggregations & Grouping)
 - [`[9845]` **April Admin Employees**](001%20Easy/9845%20april%20admin%20employees/README.md) — *Easy* (Joins & Relational Data)
 - [`[9847]` **Workers By Department Since April**](001%20Easy/9847%20workers%20by%20department%20since%20april/README.md) — *Easy* (Joins & Relational Data)
-- [`[9870]` **Highest Salary**](002%20Medium/9870%20highest%20salary.md) — *Medium* (Aggregations & Grouping)
+- [`[9870]` **Highest Salary**](002%20Medium/9870%20highest%20salary/README.md) — *Medium* (Aggregations & Grouping)
 - [`[9881]` **Titanic Survivors And Non-survivors**](002%20Medium/9881%20titanic%20survivors%20and%20non%20survivors.md) — *Medium* (Joins & Relational Data)
 - [`[9892]` **Second Highest Salary**](002%20Medium/9892%20second%20highest%20salary.md) — *Medium* (Window Functions & Ranking)
 - [`[9895]` **Duplicate Emails**](001%20Easy/9895%20duplicate%20emails/README.md) — *Easy* (Aggregations & Grouping)
@@ -289,7 +289,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9762]` **Find The Day Of The Week That Most People Check In**](002%20Medium/9762%20find%20the%20day%20of%20the%20week%20that%20most%20people%20check%20in/README.md) — *Medium* (Tech Industry)
 - [`[9782]` **Customer Revenue In March**](002%20Medium/9782%20customer%20revenue%20in%20march/README.md) — *Medium* (Tech Industry)
 - [`[9814]` **Counting Instances In Text**](003%20Hard/9814%20counting%20instances%20in%20text.md) — *Hard* (Google)
-- [`[9870]` **Highest Salary**](002%20Medium/9870%20highest%20salary.md) — *Medium* (Tech Industry)
+- [`[9870]` **Highest Salary**](002%20Medium/9870%20highest%20salary/README.md) — *Medium* (Tech Industry)
 - [`[9895]` **Duplicate Emails**](001%20Easy/9895%20duplicate%20emails/README.md) — *Easy* (Tech Industry)
 - [`[9905]` **Highest Target Under Manager**](001%20Easy/9905%20highest%20target%20under%20manager/README.md) — *Easy* (Salesforce)
 - [`[9924]` **Email Preference Missing**](001%20Easy/9924%20email%20preference%20missing/README.md) — *Easy* (Tech Industry)
@@ -467,7 +467,7 @@ Essential reading for senior data engineering technical rounds:
 | `9823` | **Common Letters** | 🔴 `Hard` | Google | Data Transformation & Analytics | [View Solution](003%20Hard/9823%20common%20letters.md) |
 | `9845` | **April Admin Employees** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9845%20april%20admin%20employees/README.md) |
 | `9847` | **Workers By Department Since April** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9847%20workers%20by%20department%20since%20april/README.md) |
-| `9870` | **Highest Salary** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9870%20highest%20salary.md) |
+| `9870` | **Highest Salary** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9870%20highest%20salary/README.md) |
 | `9881` | **Titanic Survivors And Non-survivors** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/9881%20titanic%20survivors%20and%20non%20survivors.md) |
 | `9892` | **Second Highest Salary** | 🟡 `Medium` | Tech Industry | Window Functions & Ranking | [View Solution](002%20Medium/9892%20second%20highest%20salary.md) |
 | `9895` | **Duplicate Emails** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9895%20duplicate%20emails/README.md) |
