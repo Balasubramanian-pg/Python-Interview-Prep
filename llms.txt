@@ -131,7 +131,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [1795. Rearrange Products Table](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1795.%20Rearrange%20Products%20Table/README.md)
 - [1809. Ad Free Sessions](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1809.%20Ad-Free%20Sessions/README.md)
 - [181. Employees Earning More Than Their Managers](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/181.%20Employees%20Earning%20More%20Than%20Their%20Managers/README.md)
-- [182. Duplicate Emails](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/182.%20Duplicate%20Emails.md)
+- [182. Duplicate Emails](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/182.%20Duplicate%20Emails/README.md)
 - [1821. Find Customers With Positive Revenue This Year](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1821.%20Find%20Customers%20With%20Positive%20Revenue%20this%20Year.md)
 - [183. Customers Who Never Order](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/183.%20Customers%20Who%20Never%20Order.md)
 - [1853. Convert Date Format](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1853.%20Convert%20Date%20Format.md)
