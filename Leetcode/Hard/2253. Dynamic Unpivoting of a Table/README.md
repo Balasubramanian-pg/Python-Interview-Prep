@@ -20,3 +20,29 @@ Like the pivot problem, this requires dynamic SQL since we need to handle an unk
 ### Approach
 
 The reference SQL query solves this problem using `UNION` to combine result sets.
+
+### Reference SQL Solution
+
+```sql
+CREATE PROCEDURE UnpivotProducts()
+BEGIN
+    -- Create a variable to hold our dynamic SQL statement
+    SET @sql = NULL;
+
+    -- Get all column names except product_id
+    SELECT GROUP_CONCAT(
+             CONCAT('SELECT product_id, ''', column_name, ''' AS store, `', column_name, '` AS price ',
+                    'FROM Products WHERE `', column_name, '` IS NOT NULL')
+             SEPARATOR ' UNION ALL ')
+    INTO @sql
+    FROM information_schema.columns
+    WHERE table_schema = DATABASE()
+      AND table_name = 'Products'
+      AND column_name != 'product_id';
+
+    -- Prepare and execute the statement
+    PREPARE stmt FROM @sql;
+    EXECUTE stmt;
+    DEALLOCATE PREPARE stmt;
+END
+```
