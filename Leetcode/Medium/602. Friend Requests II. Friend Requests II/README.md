@@ -90,3 +90,7 @@ FROM FriendCounts
 WHERE num = (SELECT max_num FROM MaxFriends)
 ORDER BY id;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
