@@ -20,3 +20,49 @@ Let's build the solution incrementally.
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, `UNION` to combine result sets, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH RankedCandidates AS (
+    SELECT
+        employee_id,
+        experience,
+        salary,
+        ROW_NUMBER() OVER (PARTITION BY experience ORDER BY salary) AS rank_within_exp
+    FROM Candidates
+),
+SeniorHires AS (
+    SELECT
+        employee_id,
+        experience,
+        salary,
+        rank_within_exp,
+        SUM(salary) OVER (ORDER BY rank_within_exp ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS running_total
+    FROM RankedCandidates
+    WHERE experience = 'Senior'
+),
+MaxSeniors AS (
+    SELECT COUNT(*) AS senior_count, COALESCE(MAX(running_total), 0) AS senior_budget
+    FROM SeniorHires
+    WHERE running_total <= 70000
+),
+JuniorHires AS (
+    SELECT
+        employee_id,
+        experience,
+        salary,
+        rank_within_exp,
+        SUM(salary) OVER (ORDER BY rank_within_exp ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS running_total
+    FROM RankedCandidates
+    WHERE experience = 'Junior'
+),
+MaxJuniors AS (
+    SELECT COUNT(*) AS junior_count
+    FROM JuniorHires j, MaxSeniors s
+    WHERE j.running_total <= 70000 - s.senior_budget
+)
+SELECT 'Senior' AS experience, senior_count AS accepted_candidates FROM MaxSeniors
+UNION ALL
+SELECT 'Junior' AS experience, junior_count AS accepted_candidates FROM MaxJuniors
+```
