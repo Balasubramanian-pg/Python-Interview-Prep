@@ -2,3 +2,18 @@
 Difficulty: Hard
 Date: 2025-07-29
 ---
+
+# 1194. Tournament Winners
+
+## Problem Understanding
+
+We have two tables:
+
+1. `Players` - Contains player_id and group_id
+2. `Matches` - Contains match details with first_player, second_player and their respective scores
+
+The goal is to find the player with the highest total score in each group. If there's a tie, the player with the lowest player_id wins.
+
+## Solution
+
+*Solution coming soon.*
