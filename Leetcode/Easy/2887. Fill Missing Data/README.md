@@ -24,3 +24,8 @@ def fillMissingValues(products: pd.DataFrame) -> pd.DataFrame:
     products['quantity'] = products['quantity'].fillna(0)
     return products
 ```
+
+### Edge Cases & Review Notes
+
+- Only fills missing values in `quantity`, leaving other columns unchanged.
+- Avoids chained assignment warnings by assigning the Series back directly.
