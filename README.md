@@ -520,7 +520,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 2001 - Share Of Loan Balance](PySpark/001%20Easy/2001%20share%20of%20loan%20balance/README.md)
 - [StrataScratch Question ID: 2006 - Users Activity Per Month Day](PySpark/001%20Easy/2006%20users%20activity%20per%20month%20day/README.md)
 - [StrataScratch Question ID: 2024 - Unique Users Per Client Per Month](PySpark/001%20Easy/2024%20unique%20users%20per%20client%20per%20month/README.md)
-- [StrataScratch Question ID: 2050 - Daily Active Users](PySpark/001%20Easy/2050%20daily%20active%20users.md)
+- [StrataScratch Question ID: 2050 - Daily Active Users](PySpark/001%20Easy/2050%20daily%20active%20users/README.md)
 - [StrataScratch Question ID: 2058 - Total Shipment Weight](PySpark/001%20Easy/2058%20total%20shipment%20weight.md)
 - [StrataScratch Question ID: 2072 - Active Users Per Platform](PySpark/001%20Easy/2072%20active%20users%20per%20platform.md)
 - [StrataScratch Question ID: 2160 - Oregon's Prior Month's Sales](PySpark/001%20Easy/2160%20oregon%20s%20prior%20month%20s%20sales.md)
