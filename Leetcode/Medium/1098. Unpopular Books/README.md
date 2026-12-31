@@ -18,3 +18,20 @@ HAVING SUM(IF(dispatch_date >= '2018-06-23', quantity, 0)) < 10;
 ### Approach
 
 The reference SQL query solves this problem using outer joins to preserve unmatched rows, `GROUP BY` aggregation, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT b.book_id, b.name
+FROM Books b
+LEFT JOIN (
+    SELECT book_id, SUM(quantity) AS total_sold
+    FROM Orders
+    WHERE dispatch_date BETWEEN '2018-06-23' AND '2019-06-23'
+    GROUP BY book_id
+) o ON b.book_id = o.book_id
+WHERE
+    (o.total_sold < 10 OR o.total_sold IS NULL)
+    AND b.available_from <= '2019-05-23'
+ORDER BY b.book_id;
+```
