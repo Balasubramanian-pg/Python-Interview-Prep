@@ -14,3 +14,16 @@ To solve this problem, I need to identify salespersons who have never made any s
 ### Approach
 
 The reference SQL query solves this problem using table joins to combine related entities, `DISTINCT` to eliminate duplicates.
+
+### Reference SQL Solution
+
+```sql
+SELECT s.name
+FROM SalesPerson s
+WHERE s.sales_id NOT IN (
+    SELECT DISTINCT o.sales_id
+    FROM Orders o
+    JOIN Company c ON o.com_id = c.com_id
+    WHERE c.name = 'RED'
+);
+```
