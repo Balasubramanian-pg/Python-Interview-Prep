@@ -106,3 +106,8 @@ FROM FixedWords
 GROUP BY content_id, content_text
 ORDER BY content_id;
 ```
+
+### Edge Cases & Review Notes
+
+- Words starting with non-English letters must remain completely unchanged.
+- Always include `ORDER BY pos` / `ORDER BY hpos` inside `GROUP_CONCAT` to preserve word and hyphen order.
