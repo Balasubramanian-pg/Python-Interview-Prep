@@ -29,3 +29,8 @@ WHERE session_id NOT IN (
     WHERE a.timestamp BETWEEN p.start_time AND p.end_time
 );
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
