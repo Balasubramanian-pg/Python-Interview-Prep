@@ -108,7 +108,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9909]` **Highest Number Of Orders**](002%20Medium/9909%20highest%20number%20of%20orders/README.md) — *Medium* (Joins & Relational Data)
 - [`[9913]` **Order Details**](001%20Easy/9913.%20Order%20Details/README.md) — *Easy* (Joins & Relational Data)
 - [`[9915]` **Highest Cost Orders**](001%20Easy/9915.%20Highest%20Cost%20Orders/README.md) — *Easy* (Joins & Relational Data)
-- [`[9924]` **Email Preference Missing**](001%20Easy/9924%20email%20preference%20missing/README.md) — *Easy* (Aggregations & Grouping)
+- [`[9924]` **Email Preference Missing**](001%20Easy/9924.%20Email%20Preference%20Missing/README.md) — *Easy* (Aggregations & Grouping)
 - [`[10005]` **Hour Of Highest Gas Expense**](001%20Easy/10005.%20Hour%20Of%20Highest%20Gas%20Expense/README.md) — *Easy* (Aggregations & Grouping)
 - [`[10006]` **Find The Averag Distance Traveled In Each Hour**](001%20Easy/10006.%20Find%20The%20Averag%20Distance%20Traveled%20In%20Each%20Hour/README.md) — *Easy* (Aggregations & Grouping)
 - [`[10026]` **Aroma-based Winery Search.**](003%20Hard/10026%20aroma%20based%20winery%20search/README.md) — *Hard* (Aggregations & Grouping)
@@ -292,7 +292,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9870]` **Highest Salary**](002%20Medium/9870%20highest%20salary/README.md) — *Medium* (Tech Industry)
 - [`[9895]` **Duplicate Emails**](001%20Easy/9895.%20Duplicate%20Emails/README.md) — *Easy* (Tech Industry)
 - [`[9905]` **Highest Target Under Manager**](001%20Easy/9905.%20Highest%20Target%20Under%20Manager/README.md) — *Easy* (Salesforce)
-- [`[9924]` **Email Preference Missing**](001%20Easy/9924%20email%20preference%20missing/README.md) — *Easy* (Tech Industry)
+- [`[9924]` **Email Preference Missing**](001%20Easy/9924.%20Email%20Preference%20Missing/README.md) — *Easy* (Tech Industry)
 - [`[9942]` **Largest Olympics**](003%20Hard/9942%20largest%20olympics/README.md) — *Hard* (ESPN)
 - [`[10005]` **Hour Of Highest Gas Expense**](001%20Easy/10005.%20Hour%20Of%20Highest%20Gas%20Expense/README.md) — *Easy* (Tech Industry)
 - [`[10006]` **Find The Averag Distance Traveled In Each Hour**](001%20Easy/10006.%20Find%20The%20Averag%20Distance%20Traveled%20In%20Each%20Hour/README.md) — *Easy* (Tech Industry)
@@ -478,7 +478,7 @@ Essential reading for senior data engineering technical rounds:
 | `9909` | **Highest Number Of Orders** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/9909%20highest%20number%20of%20orders/README.md) |
 | `9913` | **Order Details** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9913.%20Order%20Details/README.md) |
 | `9915` | **Highest Cost Orders** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9915.%20Highest%20Cost%20Orders/README.md) |
-| `9924` | **Email Preference Missing** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9924%20email%20preference%20missing/README.md) |
+| `9924` | **Email Preference Missing** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9924.%20Email%20Preference%20Missing/README.md) |
 | `9942` | **Largest Olympics** | 🔴 `Hard` | ESPN | Aggregations & Grouping | [View Solution](003%20Hard/9942%20largest%20olympics/README.md) |
 | `10004` | **Find All Lyft Rides Which Happened On Rainy Days Before Noon** | 🟢 `Easy` | Lyft | Date & Time Analytics | [View Solution](001%20Easy/10004.%20Find%20All%20Lyft%20Rides%20Which%20Happened%20On%20Rainy%20Days%20B/README.md) |
 | `10005` | **Hour Of Highest Gas Expense** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10005.%20Hour%20Of%20Highest%20Gas%20Expense/README.md) |
