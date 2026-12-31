@@ -585,7 +585,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 9781 - Processed Ticket Rate By Type](PySpark/002%20Medium/9781.%20Processed%20Ticket%20Rate%20By%20Type/README.md)
 - [StrataScratch Question ID: 9782 - Customer Revenue In March](PySpark/002%20Medium/9782.%20Customer%20Revenue%20In%20March/README.md)
 - [StrataScratch Question ID: 9817 - Count Occurrences Of Words In Drafts](PySpark/002%20Medium/9817.%20Count%20Occurrences%20Of%20Words%20In%20Drafts/README.md)
-- [StrataScratch Question ID: 9870 - Highest Salary](PySpark/002%20Medium/9870%20highest%20salary/README.md)
+- [StrataScratch Question ID: 9870 - Highest Salary](PySpark/002%20Medium/9870.%20Highest%20Salary/README.md)
 - [StrataScratch Question ID: 9881 - Titanic Survivors And Non-survivors](PySpark/002%20Medium/9881%20titanic%20survivors%20and%20non%20survivors/README.md)
 - [StrataScratch Question ID: 9892 - Second Highest Salary](PySpark/002%20Medium/9892%20second%20highest%20salary/README.md)
 - [StrataScratch Question ID: 9909 - Highest Number Of Orders](PySpark/002%20Medium/9909%20highest%20number%20of%20orders/README.md)
