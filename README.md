@@ -568,7 +568,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 2032 - Signups By Billing Cycle](PySpark/002%20Medium/2032%20signups%20by%20billing%20cycle/README.md)
 - [StrataScratch Question ID: 2039 - Products Report Summary](PySpark/002%20Medium/2039%20products%20report%20summary/README.md)
 - [StrataScratch Question ID: 2051 - Monthly Active Users](PySpark/002%20Medium/2051%20monthly%20active%20users/README.md)
-- [StrataScratch Question ID: 2097 - Premium Accounts](PySpark/002%20Medium/2097%20premium%20accounts.md)
+- [StrataScratch Question ID: 2097 - Premium Accounts](PySpark/002%20Medium/2097%20premium%20accounts/README.md)
 - [StrataScratch Question ID: 2099 - Election Results](PySpark/002%20Medium/2099%20election%20results.md)
 - [StrataScratch Question ID: 2102 - Flags Per Video](PySpark/002%20Medium/2102%20flags%20per%20video.md)
 - [StrataScratch Question ID: 2104 - User With Most Approved Flags](PySpark/002%20Medium/2104%20user%20with%20most%20approved%20flags.md)
