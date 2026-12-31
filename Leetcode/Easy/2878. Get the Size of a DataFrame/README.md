@@ -23,3 +23,8 @@ import pandas as pd
 def getDataframeSize(players: pd.DataFrame) -> list[int]:
     return list(players.shape)
 ```
+
+### Edge Cases & Review Notes
+
+- Runs in `O(1)` time without scanning rows.
+- Returns `[0, n]` if the DataFrame has no rows.
