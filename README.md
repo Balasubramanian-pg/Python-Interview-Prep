@@ -361,7 +361,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2394. Employees With Deductions](Leetcode/Medium/2394.%20Employees%20With%20Deductions/README.md)
 - [2686. Immediate Food Delivery Iii](Leetcode/Medium/2686.%20Immediate%20Food%20Delivery%20III/README.md)
 - [2688. Find Active Users](Leetcode/Medium/2688.%20Find%20Active%20Users/README.md)
-- [2738. Count Occurrences In Text](Leetcode/Medium/2738.%20Count%20Occurrences%20in%20Text.md)
+- [2738. Count Occurrences In Text](Leetcode/Medium/2738.%20Count%20Occurrences%20in%20Text/README.md)
 - [2783. Flight Occupancy And Waitlist Analysis](Leetcode/Medium/2783.%20Flight%20Occupancy%20and%20Waitlist%20Analysis.md)
 - [2820. Election Results](Leetcode/Medium/2820.%20Election%20Results.md)
 - [2854. Rolling Average Steps](Leetcode/Medium/2854.%20Rolling%20Average%20Steps.md)
