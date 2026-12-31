@@ -77,7 +77,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 
 ### [Leetcode](https://github.com/Balasubramanian-pg/Python-Interview-Prep/tree/main/Leetcode)
 
-- [1050. Actors And Directors Who Cooperated At Least Three Times](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1050.%20Actors%20and%20Directors%20Who%20Cooperated%20At%20Least%20Three%20Times.md)
+- [1050. Actors And Directors Who Cooperated At Least Three Times](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1050.%20Actors%20and%20Directors%20Who%20Cooperated%20At%20Least%20Three%20Times/README.md)
 - [1068. Product Sales Analysis I](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1068.%20Product%20Sales%20Analysis%20I.md)
 - [1069. Product Sales Analysis Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1069.%20Product%20Sales%20Analysis%20II.md)
 - [1075. Project Employees I](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1075.%20Project%20Employees%20I.md)
