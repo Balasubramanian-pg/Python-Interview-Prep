@@ -19,3 +19,11 @@ Let's build the solution incrementally:
 ### Approach
 
 The reference SQL query solves this problem using `DISTINCT` to eliminate duplicates.
+
+### Reference SQL Solution
+
+```sql
+SELECT COUNT(DISTINCT customer_id) AS rich_count
+FROM Store
+WHERE amount > 500;
+```
