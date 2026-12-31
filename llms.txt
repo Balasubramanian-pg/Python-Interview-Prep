@@ -200,7 +200,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [607. Sales Person](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/607.%20Sales%20Person/README.md)
 - [610. Triangle Judgement](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/610.%20Triangle%20Judgement/README.md)
 - [613. Shortest Distance In A Line](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/613.%20Shortest%20Distance%20in%20a%20Line/README.md)
-- [619. Biggest Single Number](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/619.%20Biggest%20Single%20Number.md)
+- [619. Biggest Single Number](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/619.%20Biggest%20Single%20Number/README.md)
 - [620. Not Boring Movies](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/620.%20Not%20Boring%20Movies.md)
 - [627. Swap Salary](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/627.%20Swap%20Salary.md)
 - [1097. Game Play Analysis V](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/1097.%20Game%20Play%20Analysis%20V.md)
