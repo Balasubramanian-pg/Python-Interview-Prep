@@ -33,3 +33,8 @@ SELECT user1_id, user2_id
 FROM CommonFollowers
 WHERE cnt = (SELECT MAX(cnt) FROM CommonFollowers)
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
