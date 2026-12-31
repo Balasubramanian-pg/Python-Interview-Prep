@@ -58,7 +58,7 @@ Essential reading for senior data engineering technical rounds:
 
 ### Tech Industry (73 Questions)
 - [`[2000]` **Variable Vs Fixed Rates**](003%20Hard/2000%20variable%20vs%20fixed%20rates.md) — *Hard* (Data Transformation & Analytics)
-- [`[2001]` **Share Of Loan Balance**](001%20Easy/2001%20share%20of%20loan%20balance.md) — *Easy* (Window Functions & Ranking)
+- [`[2001]` **Share Of Loan Balance**](001%20Easy/2001%20share%20of%20loan%20balance/README.md) — *Easy* (Window Functions & Ranking)
 - [`[2002]` **Submission Types**](003%20Hard/2002%20submission%20types.md) — *Hard* (Data Transformation & Analytics)
 - [`[2003]` **Recent Refinance Submissions**](003%20Hard/2003%20recent%20refinance%20submissions.md) — *Hard* (Joins & Relational Data)
 - [`[2012]` **Viewers Turned Streamers**](003%20Hard/2012%20viewers%20turned%20streamers.md) — *Hard* (Data Transformation & Analytics)
@@ -339,7 +339,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10354]` **Most Profitable Companies**](003%20Hard/10354%20most%20profitable%20companies.md) — *Hard* (Tech Industry)
 
 ### Window Functions & Ranking (19 Questions)
-- [`[2001]` **Share Of Loan Balance**](001%20Easy/2001%20share%20of%20loan%20balance.md) — *Easy* (Tech Industry)
+- [`[2001]` **Share Of Loan Balance**](001%20Easy/2001%20share%20of%20loan%20balance/README.md) — *Easy* (Tech Industry)
 - [`[2053]` **Retention Rate**](003%20Hard/2053%20retention%20rate.md) — *Hard* (Salesforce)
 - [`[2054]` **Consecutive Days**](003%20Hard/2054%20consecutive%20days.md) — *Hard* (Salesforce)
 - [`[2058]` **Total Shipment Weight**](001%20Easy/2058%20total%20shipment%20weight.md) — *Easy* (Tech Industry)
@@ -397,7 +397,7 @@ Essential reading for senior data engineering technical rounds:
 | ID | Title | Difficulty | Company | Category | Solution Link |
 | :---: | :--- | :---: | :--- | :--- | :---: |
 | `2000` | **Variable Vs Fixed Rates** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2000%20variable%20vs%20fixed%20rates.md) |
-| `2001` | **Share Of Loan Balance** | 🟢 `Easy` | Tech Industry | Window Functions & Ranking | [View Solution](001%20Easy/2001%20share%20of%20loan%20balance.md) |
+| `2001` | **Share Of Loan Balance** | 🟢 `Easy` | Tech Industry | Window Functions & Ranking | [View Solution](001%20Easy/2001%20share%20of%20loan%20balance/README.md) |
 | `2002` | **Submission Types** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2002%20submission%20types.md) |
 | `2003` | **Recent Refinance Submissions** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](003%20Hard/2003%20recent%20refinance%20submissions.md) |
 | `2004` | **Number Of Comments Per User In Past 30 Days** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/2004%20number%20of%20comments%20per%20user%20in%20past%2030%20days.md) |
