@@ -30,3 +30,8 @@ GROUP BY
 HAVING
     COUNT(DISTINCT user_id) > 0;
 ```
+
+### Edge Cases & Review Notes
+
+- Use `COUNT(DISTINCT ...)` carefully when source tables can contain duplicate rows.
+- Keep row-level filters in `WHERE` and group-level filters in `HAVING`.
