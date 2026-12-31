@@ -22,3 +22,18 @@ Table: `Sales`
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    sale_date,
+    SUM(IF(fruit = 'apples', sold_num, 0)) -
+    SUM(IF(fruit = 'oranges', sold_num, 0)) AS diff
+FROM
+    Sales
+GROUP BY
+    sale_date
+ORDER BY
+    sale_date;
+```
