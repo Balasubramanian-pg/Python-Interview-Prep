@@ -14,3 +14,13 @@ To solve this problem, I need to update all 'f' values to 'm' and all 'm' values
 ### Approach
 
 The reference SQL query solves this problem using `CASE WHEN` conditional logic.
+
+### Reference SQL Solution
+
+```sql
+UPDATE Salary
+SET sex = CASE
+            WHEN sex = 'f' THEN 'm'
+            WHEN sex = 'm' THEN 'f'
+          END;
+```
