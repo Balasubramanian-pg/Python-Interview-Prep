@@ -37,3 +37,7 @@ GROUP BY s.user_id;
 -- This counts the number of 'Streamer' sessions for each user who started with a 'Viewer' session.
 -- Users who started as 'Viewer' but had no 'Streamer' sessions will not appear in the result of the JOIN + WHERE s.session_type = 'Streamer', which is correct according to the example.
 ```
+
+### Edge Cases & Review Notes
+
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
