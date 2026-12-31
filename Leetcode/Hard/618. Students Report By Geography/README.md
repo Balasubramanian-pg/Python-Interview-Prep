@@ -35,3 +35,8 @@ The reference SQL query solves this problem using window functions for ranking o
     
     DROP TEMPORARY TABLE ranked_students;
 ```
+
+### Edge Cases & Review Notes
+
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Confirm tie-breaker sort columns and directions match the specification.
