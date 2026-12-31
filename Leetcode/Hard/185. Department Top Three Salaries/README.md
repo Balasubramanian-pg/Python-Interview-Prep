@@ -39,3 +39,8 @@ SELECT Department, Employee, Salary
 FROM Ranked
 WHERE rnk <= 3;
 ```
+
+### Edge Cases & Review Notes
+
+- Use `DENSE_RANK()`, not `RANK()` or `ROW_NUMBER()`, because the problem asks for top 3 **unique** salaries.
+- Result ordering is not constrained.
