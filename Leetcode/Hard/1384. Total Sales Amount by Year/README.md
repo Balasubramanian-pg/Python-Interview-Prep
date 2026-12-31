@@ -27,3 +27,37 @@ The main complexity is handling sales periods that span across multiple years. F
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, table joins to combine related entities, `UNION` to combine result sets, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH RECURSIVE YearTable AS (
+    SELECT 2018 AS report_year
+    UNION ALL
+    SELECT report_year + 1
+    FROM YearTable
+    WHERE report_year < 2020
+),
+SalesPerYear AS (
+    SELECT
+        s.product_id,
+        y.report_year,
+        s.average_daily_sales,
+        GREATEST(s.period_start, STR_TO_DATE(CONCAT(y.report_year, '-01-01'), '%Y-%m-%d')) AS start_date,
+        LEAST(s.period_end, STR_TO_DATE(CONCAT(y.report_year, '-12-31'), '%Y-%m-%d')) AS end_date
+    FROM
+        Sales s
+        JOIN YearTable y ON y.report_year BETWEEN YEAR(s.period_start) AND YEAR(s.period_end)
+)
+SELECT
+    spy.product_id,
+    p.product_name,
+    spy.report_year,
+    spy.average_daily_sales * (DATEDIFF(spy.end_date, spy.start_date) + 1) AS total_amount
+FROM
+    SalesPerYear spy
+    JOIN Product p ON spy.product_id = p.product_id
+ORDER BY
+    spy.product_id,
+    spy.report_year;
+```
