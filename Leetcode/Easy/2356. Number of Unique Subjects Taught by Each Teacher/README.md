@@ -2,3 +2,19 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 2356. Number of Unique Subjects Taught by Each Teacher
+
+## Problem
+
+Calculate the number of **unique subjects** each teacher teaches across all departments.
+
+**Table:**
+- **`Teacher`**: `teacher_id` (`int`), `subject_id` (`int`), `dept_id` (`int`) — PK `(subject_id, dept_id)`
+
+**Output:**
+Return `teacher_id` and `cnt` in any order.
+
+## Solution
+
+*Solution coming soon.*
