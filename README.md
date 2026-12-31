@@ -426,7 +426,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 <summary><strong>LeetCode — Hard (62 guides)</strong></summary>
 
 - [1097. Game Play Analysis V](Leetcode/Hard/1097.%20Game%20Play%20Analysis%20V/README.md)
-- [1127. User Purchase Platform](Leetcode/Hard/1127.%20User%20Purchase%20Platform.md)
+- [1127. User Purchase Platform](Leetcode/Hard/1127.%20User%20Purchase%20Platform/README.md)
 - [1159. Market Analysis Ii](Leetcode/Hard/1159.%20Market%20Analysis%20II.md)
 - [1194. Tournament Winners](Leetcode/Hard/1194.%20Tournament%20Winners.md)
 - [1225. Report Contiguous Dates](Leetcode/Hard/1225.%20Report%20Contiguous%20Dates.md)
