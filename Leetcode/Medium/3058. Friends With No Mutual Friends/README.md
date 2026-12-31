@@ -56,3 +56,8 @@ LEFT JOIN HasMutualFriend hmf
 WHERE hmf.user_id1 IS NULL
 ORDER BY nf.user_id1, nf.user_id2;
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
+- Confirm tie-breaker sort columns and directions match the specification.
