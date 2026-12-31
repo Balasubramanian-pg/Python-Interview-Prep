@@ -381,7 +381,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [3322. Premier League Table Ranking Iii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3322.%20Premier%20League%20Table%20Ranking%20III/README.md)
 - [3328. Find Cities In Each State Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3328.%20Find%20Cities%20in%20Each%20State%20II/README.md)
 - [3338. Second Highest Salary Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3338.%20Second%20Highest%20Salary%20II/README.md)
-- [3421. Find Students Who Improved](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3421.%20Find%20Students%20Who%20Improved.md)
+- [3421. Find Students Who Improved](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3421.%20Find%20Students%20Who%20Improved/README.md)
 - [3475. Dna Pattern Recognition](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3475.%20DNA%20Pattern%20Recognition.md)
 - [3497. Analyze Subscription Conversion](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3497.%20Analyze%20Subscription%20Conversion.md)
 - [3521. Find Product Recommendation Pairs](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3521.%20Find%20Product%20Recommendation%20Pairs.md)
