@@ -32,3 +32,8 @@ SELECT product_id
 FROM Products
 WHERE (low_fats = 'Y') AND (recyclable = 'Y');
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
