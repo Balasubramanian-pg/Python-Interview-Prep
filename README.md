@@ -431,7 +431,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1194. Tournament Winners](Leetcode/Hard/1194.%20Tournament%20Winners/README.md)
 - [1225. Report Contiguous Dates](Leetcode/Hard/1225.%20Report%20Contiguous%20Dates/README.md)
 - [1336. Number Of Transactions Per Visit](Leetcode/Hard/1336.%20Number%20of%20Transactions%20per%20Visit/README.md)
-- [1369. Get The Second Most Recent Activity](Leetcode/Hard/1369.%20Get%20the%20Second%20Most%20Recent%20Activity.md)
+- [1369. Get The Second Most Recent Activity](Leetcode/Hard/1369.%20Get%20the%20Second%20Most%20Recent%20Activity/README.md)
 - [1384. Total Sales Amount By Year](Leetcode/Hard/1384.%20Total%20Sales%20Amount%20by%20Year.md)
 - [1412. Find The Quiet Students In All Exams](Leetcode/Hard/1412.%20Find%20the%20Quiet%20Students%20in%20All%20Exams.md)
 - [1479. Sales By Day Of The Week](Leetcode/Hard/1479.%20Sales%20by%20Day%20of%20the%20Week.md)
