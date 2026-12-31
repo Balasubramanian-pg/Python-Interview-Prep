@@ -2,3 +2,13 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 627. Swap Salary
+
+## Swapping Gender Values in Salary Table
+
+To solve this problem, I need to update all 'f' values to 'm' and all 'm' values to 'f' in the sex column of the Salary table with a single UPDATE statement, without using temporary tables.
+
+## Solution
+
+*Solution coming soon.*
