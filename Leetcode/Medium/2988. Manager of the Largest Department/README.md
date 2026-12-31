@@ -52,3 +52,8 @@ WHERE dept_rank = 1
 AND position = 'Manager'
 ORDER BY dep_id ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Confirm tie-breaker sort columns and directions match the specification.
