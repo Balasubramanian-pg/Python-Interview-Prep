@@ -24,4 +24,6 @@ Return `student_id`, `student_name`, `major`, `cycle_length`, and `total_study_h
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Use `LAG()` to check gaps `<= 2` days, verify total sessions `>= 6`, distinct subjects `>= 3`, at least 2 complete cycles (`COUNT >= 2 * cycle_length`), and that each session repeats the subject from `cycle_length` rows earlier.
