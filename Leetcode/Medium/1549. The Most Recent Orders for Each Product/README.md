@@ -18,3 +18,33 @@ We need to:
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, table joins to combine related entities, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH RecentProductOrders AS (
+    SELECT
+        p.product_name,
+        p.product_id,
+        o.order_id,
+        o.order_date,
+        RANK() OVER (
+            PARTITION BY p.product_id
+            ORDER BY o.order_date DESC
+        ) AS order_rank
+    FROM
+        Orders o
+        JOIN Products p ON o.product_id = p.product_id
+)
+SELECT
+    product_name,
+    product_id,
+    order_id,
+    order_date
+FROM
+    RecentProductOrders
+WHERE
+    order_rank = 1
+ORDER BY
+    product_name, product_id, order_id;
+```
