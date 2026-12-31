@@ -46,3 +46,7 @@ FROM Purchases p
 JOIN Products pr ON p.product_id = pr.product_id
 JOIN HighestInvoice hi ON p.invoice_id = hi.invoice_id
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
