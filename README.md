@@ -644,7 +644,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 9628 - Reviews Bins On Reviews Number](PySpark/003%20Hard/9628.%20Reviews%20Bins%20On%20Reviews%20Number/README.md)
 - [StrataScratch Question ID: 9633 - City With Most Amenities](PySpark/003%20Hard/9633.%20City%20With%20Most%20Amenities/README.md)
 - [StrataScratch Question ID: 9636 - Cheapest Neighborhoods With Real Beds And Internet](PySpark/003%20Hard/9636.%20Cheapest%20Neighborhoods%20With%20Real%20Beds%20And%20Internet/README.md)
-- [StrataScratch Question ID: 9642 - Find The Number Of Unique Properties](PySpark/003%20Hard/9642%20find%20the%20number%20of%20unique%20properties/README.md)
+- [StrataScratch Question ID: 9642 - Find The Number Of Unique Properties](PySpark/003%20Hard/9642.%20Find%20The%20Number%20Of%20Unique%20Properties/README.md)
 - [StrataScratch Question ID: 9680 - Most Profitable Companies](PySpark/003%20Hard/9680%20most%20profitable%20companies/README.md)
 - [StrataScratch Question ID: 9791 - Views Per Keyword](PySpark/003%20Hard/9791%20views%20per%20keyword/README.md)
 - [StrataScratch Question ID: 9794 - Words With Two Vowels](PySpark/003%20Hard/9794%20words%20with%20two%20vowels/README.md)
