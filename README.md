@@ -366,7 +366,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2820. Election Results](Leetcode/Medium/2820.%20Election%20Results/README.md)
 - [2854. Rolling Average Steps](Leetcode/Medium/2854.%20Rolling%20Average%20Steps/README.md)
 - [2922. Market Analysis Iii](Leetcode/Medium/2922.%20Market%20Analysis%20III/README.md)
-- [2978. Symmetric Coordinates](Leetcode/Medium/2978.%20Symmetric%20Coordinates.md)
+- [2978. Symmetric Coordinates](Leetcode/Medium/2978.%20Symmetric%20Coordinates/README.md)
 - [2984. Find Peak Calling Hours For Each City](Leetcode/Medium/2984.%20Find%20Peak%20Calling%20Hours%20for%20Each%20City.md)
 - [2986. Find Third Transaction](Leetcode/Medium/2986.%20Find%20Third%20Transaction.md)
 - [2988. Manager Of The Largest Department](Leetcode/Medium/2988.%20Manager%20of%20the%20Largest%20Department.md)
