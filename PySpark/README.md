@@ -144,7 +144,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10061]` **Popularity Of Hack**](001%20Easy/10061%20popularity%20of%20hack/README.md) — *Easy* (Date & Time Analytics)
 - [`[10065]` **Find Whether The Number Of Seniors Works At Meta Facebook**](002%20Medium/10065%20find%20whether%20the%20number%20of%20seniors%20works%20at%20meta%20f/README.md) — *Medium* (Joins & Relational Data)
 - [`[10087]` **Find All Posts Which Were Reacted To With A Heart**](002%20Medium/10087%20find%20all%20posts%20which%20were%20reacted%20to%20with%20a%20heart/README.md) — *Medium* (Joins & Relational Data)
-- [`[10134]` **Spam Posts**](002%20Medium/10134%20spam%20posts.md) — *Medium* (Data Transformation & Analytics)
+- [`[10134]` **Spam Posts**](002%20Medium/10134%20spam%20posts/README.md) — *Medium* (Data Transformation & Analytics)
 - [`[10284]` **Popularity Percentage**](003%20Hard/10284%20popularity%20percentage.md) — *Hard* (Aggregations & Grouping)
 - [`[10285]` **Acceptance Rate By Date**](002%20Medium/10285%20acceptance%20rate%20by%20date.md) — *Medium* (Joins & Relational Data)
 - [`[10295]` **Most Active Users On Messenger**](003%20Hard/10295%20most%20active%20users%20on%20messenger.md) — *Hard* (Data Transformation & Analytics)
@@ -330,7 +330,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10060]` **Top Cool Votes**](002%20Medium/10060%20top%20cool%20votes/README.md) — *Medium* (Yelp)
 - [`[10068]` **User Email Labels**](002%20Medium/10068%20user%20email%20labels/README.md) — *Medium* (Google)
 - [`[10073]` **Favorite Host Nationality**](002%20Medium/10073%20favorite%20host%20nationality/README.md) — *Medium* (Airbnb)
-- [`[10134]` **Spam Posts**](002%20Medium/10134%20spam%20posts.md) — *Medium* (Meta / Facebook)
+- [`[10134]` **Spam Posts**](002%20Medium/10134%20spam%20posts/README.md) — *Medium* (Meta / Facebook)
 - [`[10295]` **Most Active Users On Messenger**](003%20Hard/10295%20most%20active%20users%20on%20messenger.md) — *Hard* (Meta / Facebook)
 - [`[10301]` **Expensive Projects**](003%20Hard/10301%20expensive%20projects.md) — *Hard* (Microsoft)
 - [`[10304]` **Risky Projects**](003%20Hard/10304%20risky%20projects.md) — *Hard* (LinkedIn)
@@ -497,7 +497,7 @@ Essential reading for senior data engineering technical rounds:
 | `10087` | **Find All Posts Which Were Reacted To With A Heart** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/10087%20find%20all%20posts%20which%20were%20reacted%20to%20with%20a%20heart/README.md) |
 | `10090` | **Find The Percentage Of Shipable Orders** | 🟡 `Medium` | City of Los Angeles | Window Functions & Ranking | [View Solution](002%20Medium/10090%20find%20the%20percentage%20of%20shipable%20orders/README.md) |
 | `10128` | **Abigail Breslin Nominations** | 🟢 `Easy` | Tech Industry | Date & Time Analytics | [View Solution](001%20Easy/10128%20abigail%20breslin%20nominations/README.md) |
-| `10134` | **Spam Posts** | 🟡 `Medium` | Meta / Facebook | Data Transformation & Analytics | [View Solution](002%20Medium/10134%20spam%20posts.md) |
+| `10134` | **Spam Posts** | 🟡 `Medium` | Meta / Facebook | Data Transformation & Analytics | [View Solution](002%20Medium/10134%20spam%20posts/README.md) |
 | `10142` | **No Order Customers** | 🟡 `Medium` | City of Los Angeles | Joins & Relational Data | [View Solution](002%20Medium/10142%20no%20order%20customers.md) |
 | `10148` | **Find The Top 5 Cities With The Most 5 Star Businesses** | 🔴 `Hard` | Tech Industry | Window Functions & Ranking | [View Solution](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines.md) |
 | `10159` | **Ranking Most Active Guests** | 🟡 `Medium` | Airbnb | Window Functions & Ranking | [View Solution](002%20Medium/10159%20ranking%20most%20active%20guests.md) |
