@@ -521,7 +521,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 2006 - Users Activity Per Month Day](PySpark/001%20Easy/2006%20users%20activity%20per%20month%20day/README.md)
 - [StrataScratch Question ID: 2024 - Unique Users Per Client Per Month](PySpark/001%20Easy/2024%20unique%20users%20per%20client%20per%20month/README.md)
 - [StrataScratch Question ID: 2050 - Daily Active Users](PySpark/001%20Easy/2050%20daily%20active%20users/README.md)
-- [StrataScratch Question ID: 2058 - Total Shipment Weight](PySpark/001%20Easy/2058%20total%20shipment%20weight.md)
+- [StrataScratch Question ID: 2058 - Total Shipment Weight](PySpark/001%20Easy/2058%20total%20shipment%20weight/README.md)
 - [StrataScratch Question ID: 2072 - Active Users Per Platform](PySpark/001%20Easy/2072%20active%20users%20per%20platform.md)
 - [StrataScratch Question ID: 2160 - Oregon's Prior Month's Sales](PySpark/001%20Easy/2160%20oregon%20s%20prior%20month%20s%20sales.md)
 - [StrataScratch Question ID: 9614 - Find The Average Difference Between Booking And Check-in Dates](PySpark/001%20Easy/9614%20find%20the%20average%20difference%20between%20booking%20and%20ch.md)
