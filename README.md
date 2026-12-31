@@ -397,7 +397,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [3328. Find Cities In Each State Ii](Leetcode/Medium/3328.%20Find%20Cities%20in%20Each%20State%20II/README.md)
 - [3338. Second Highest Salary Ii](Leetcode/Medium/3338.%20Second%20Highest%20Salary%20II/README.md)
 - [3421. Find Students Who Improved](Leetcode/Medium/3421.%20Find%20Students%20Who%20Improved/README.md)
-- [3475. Dna Pattern Recognition](Leetcode/Medium/3475.%20DNA%20Pattern%20Recognition.md)
+- [3475. Dna Pattern Recognition](Leetcode/Medium/3475.%20DNA%20Pattern%20Recognition/README.md)
 - [3497. Analyze Subscription Conversion](Leetcode/Medium/3497.%20Analyze%20Subscription%20Conversion.md)
 - [3521. Find Product Recommendation Pairs](Leetcode/Medium/3521.%20Find%20Product%20Recommendation%20Pairs.md)
 - [3564. Seasonal Sales Analysis](Leetcode/Medium/3564.%20Seasonal%20Sales%20Analysis.md)
