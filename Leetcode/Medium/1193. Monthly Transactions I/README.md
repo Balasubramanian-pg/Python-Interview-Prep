@@ -21,4 +21,6 @@ Return `month`, `country`, `trans_count`, `approved_count`, `trans_total_amount`
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Group `Transactions` by `DATE_FORMAT(trans_date, '%Y-%m')` and `country`, using conditional `SUM` for approved count and approved amount.
