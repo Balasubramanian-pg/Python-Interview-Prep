@@ -112,7 +112,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10005]` **Hour Of Highest Gas Expense**](001%20Easy/10005%20hour%20of%20highest%20gas%20expense/README.md) — *Easy* (Aggregations & Grouping)
 - [`[10006]` **Find The Averag Distance Traveled In Each Hour**](001%20Easy/10006%20find%20the%20averag%20distance%20traveled%20in%20each%20hour/README.md) — *Easy* (Aggregations & Grouping)
 - [`[10026]` **Aroma-based Winery Search.**](003%20Hard/10026%20aroma%20based%20winery%20search/README.md) — *Hard* (Aggregations & Grouping)
-- [`[10042]` **Top 3 Wineries In The World**](003%20Hard/10042%20top%203%20wineries%20in%20the%20world.md) — *Hard* (String & Text Processing)
+- [`[10042]` **Top 3 Wineries In The World**](003%20Hard/10042%20top%203%20wineries%20in%20the%20world/README.md) — *Hard* (String & Text Processing)
 - [`[10128]` **Abigail Breslin Nominations**](001%20Easy/10128%20abigail%20breslin%20nominations/README.md) — *Easy* (Date & Time Analytics)
 - [`[10148]` **Find The Top 5 Cities With The Most 5 Star Businesses**](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines.md) — *Hard* (Window Functions & Ranking)
 - [`[10161]` **Ranking Hosts By Beds**](002%20Medium/10161%20ranking%20hosts%20by%20beds/README.md) — *Medium* (Window Functions & Ranking)
@@ -386,7 +386,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10315]` **Cities With The Most Expensive Homes**](002%20Medium/10315%20cities%20with%20the%20most%20expensive%20homes/README.md) — *Medium* (Tech Industry)
 
 ### String & Text Processing (1 Questions)
-- [`[10042]` **Top 3 Wineries In The World**](003%20Hard/10042%20top%203%20wineries%20in%20the%20world.md) — *Hard* (Tech Industry)
+- [`[10042]` **Top 3 Wineries In The World**](003%20Hard/10042%20top%203%20wineries%20in%20the%20world/README.md) — *Hard* (Tech Industry)
 
 </details>
 
@@ -484,7 +484,7 @@ Essential reading for senior data engineering technical rounds:
 | `10005` | **Hour Of Highest Gas Expense** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10005%20hour%20of%20highest%20gas%20expense/README.md) |
 | `10006` | **Find The Averag Distance Traveled In Each Hour** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10006%20find%20the%20averag%20distance%20traveled%20in%20each%20hour/README.md) |
 | `10026` | **Aroma-based Winery Search.** | 🔴 `Hard` | Tech Industry | Aggregations & Grouping | [View Solution](003%20Hard/10026%20aroma%20based%20winery%20search/README.md) |
-| `10042` | **Top 3 Wineries In The World** | 🔴 `Hard` | Tech Industry | String & Text Processing | [View Solution](003%20Hard/10042%20top%203%20wineries%20in%20the%20world.md) |
+| `10042` | **Top 3 Wineries In The World** | 🔴 `Hard` | Tech Industry | String & Text Processing | [View Solution](003%20Hard/10042%20top%203%20wineries%20in%20the%20world/README.md) |
 | `10046` | **Top 5 States With 5 Star Businesses** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10046%20top%205%20states%20with%205%20star%20businesses.md) |
 | `10049` | **Reviews Of Categories** | 🟡 `Medium` | Meta / Facebook | Aggregations & Grouping | [View Solution](002%20Medium/10049%20reviews%20of%20categories/README.md) |
 | `10060` | **Top Cool Votes** | 🟡 `Medium` | Yelp | Data Transformation & Analytics | [View Solution](002%20Medium/10060%20top%20cool%20votes/README.md) |
