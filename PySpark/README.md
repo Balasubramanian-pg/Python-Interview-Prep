@@ -195,7 +195,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10324]` **Distances Traveled**](003%20Hard/10324%20distances%20traveled/README.md) — *Hard* (Data Transformation & Analytics)
 
 ### Microsoft (3 Questions)
-- [`[10299]` **Finding Updated Records**](001%20Easy/10299%20finding%20updated%20records/README.md) — *Easy* (Window Functions & Ranking)
+- [`[10299]` **Finding Updated Records**](001%20Easy/10299.%20Finding%20Updated%20Records/README.md) — *Easy* (Window Functions & Ranking)
 - [`[10300]` **Premium Vs Freemium**](002%20Medium/10300%20premium%20vs%20freemium/README.md) — *Medium* (Joins & Relational Data)
 - [`[10301]` **Expensive Projects**](003%20Hard/10301%20expensive%20projects/README.md) — *Hard* (Data Transformation & Analytics)
 
@@ -350,7 +350,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10148]` **Find The Top 5 Cities With The Most 5 Star Businesses**](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines/README.md) — *Hard* (Tech Industry)
 - [`[10159]` **Ranking Most Active Guests**](002%20Medium/10159%20ranking%20most%20active%20guests/README.md) — *Medium* (Airbnb)
 - [`[10161]` **Ranking Hosts By Beds**](002%20Medium/10161%20ranking%20hosts%20by%20beds/README.md) — *Medium* (Tech Industry)
-- [`[10299]` **Finding Updated Records**](001%20Easy/10299%20finding%20updated%20records/README.md) — *Easy* (Microsoft)
+- [`[10299]` **Finding Updated Records**](001%20Easy/10299.%20Finding%20Updated%20Records/README.md) — *Easy* (Microsoft)
 - [`[10303]` **Top Percentile Fraud**](003%20Hard/10303%20top%20percentile%20fraud/README.md) — *Hard* (Tech Industry)
 - [`[10319]` **Monthly Percentage Difference**](003%20Hard/10319%20monthly%20percentage%20difference/README.md) — *Hard* (Salesforce)
 - [`[10322]` **Finding User Purchases**](002%20Medium/10322%20finding%20user%20purchases/README.md) — *Medium* (Amazon)
@@ -516,7 +516,7 @@ Essential reading for senior data engineering technical rounds:
 | `10295` | **Most Active Users On Messenger** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/10295%20most%20active%20users%20on%20messenger/README.md) |
 | `10296` | **Meta/facebook Accounts** | 🟡 `Medium` | Meta / Facebook | Aggregations & Grouping | [View Solution](002%20Medium/10296%20meta%20facebook%20accounts/README.md) |
 | `10297` | **Comments Distribution** | 🔴 `Hard` | Meta / Facebook | Joins & Relational Data | [View Solution](003%20Hard/10297%20comments%20distribution/README.md) |
-| `10299` | **Finding Updated Records** | 🟢 `Easy` | Microsoft | Window Functions & Ranking | [View Solution](001%20Easy/10299%20finding%20updated%20records/README.md) |
+| `10299` | **Finding Updated Records** | 🟢 `Easy` | Microsoft | Window Functions & Ranking | [View Solution](001%20Easy/10299.%20Finding%20Updated%20Records/README.md) |
 | `10300` | **Premium Vs Freemium** | 🟡 `Medium` | Microsoft | Joins & Relational Data | [View Solution](002%20Medium/10300%20premium%20vs%20freemium/README.md) |
 | `10301` | **Expensive Projects** | 🔴 `Hard` | Microsoft | Data Transformation & Analytics | [View Solution](003%20Hard/10301%20expensive%20projects/README.md) |
 | `10302` | **Distance Per Dollar** | 🔴 `Hard` | Uber | Date & Time Analytics | [View Solution](003%20Hard/10302%20distance%20per%20dollar/README.md) |
