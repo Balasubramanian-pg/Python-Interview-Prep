@@ -42,3 +42,8 @@ HAVING SUM(approved_count) > 0
     OR SUM(chargeback_amount) > 0
 ORDER BY month, country
 ```
+
+### Edge Cases & Review Notes
+
+- Keep row-level filters in `WHERE` and group-level filters in `HAVING`.
+- Confirm tie-breaker sort columns and directions match the specification.
