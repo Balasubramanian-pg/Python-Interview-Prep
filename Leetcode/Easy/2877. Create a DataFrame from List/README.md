@@ -14,3 +14,12 @@ Write a function that accepts a 2D list `student_data` containing `[student_id, 
 ### Approach
 
 Pass the 2D list directly to `pd.DataFrame` with explicit column names `['student_id', 'age']`.
+
+### Python (Pandas) Solution
+
+```python
+import pandas as pd
+
+def createDataframe(student_data: list[list[int]]) -> pd.DataFrame:
+    return pd.DataFrame(student_data, columns=['student_id', 'age'])
+```
