@@ -581,7 +581,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 9632 - Host Popularity Rental Prices](PySpark/002%20Medium/9632%20host%20popularity%20rental%20prices/README.md)
 - [StrataScratch Question ID: 9650 - Top 10 Songs 2010](PySpark/002%20Medium/9650%20top%2010%20songs%202010/README.md)
 - [StrataScratch Question ID: 9712 - Find The First And Last Times The Maximum Score Was Awarded](PySpark/002%20Medium/9712%20find%20the%20first%20and%20last%20times%20the%20maximum%20score%20wa/README.md)
-- [StrataScratch Question ID: 9762 - Find The Day Of The Week That Most People Check In](PySpark/002%20Medium/9762%20find%20the%20day%20of%20the%20week%20that%20most%20people%20check%20in.md)
+- [StrataScratch Question ID: 9762 - Find The Day Of The Week That Most People Check In](PySpark/002%20Medium/9762%20find%20the%20day%20of%20the%20week%20that%20most%20people%20check%20in/README.md)
 - [StrataScratch Question ID: 9781 - Processed Ticket Rate By Type](PySpark/002%20Medium/9781%20processed%20ticket%20rate%20by%20type.md)
 - [StrataScratch Question ID: 9782 - Customer Revenue In March](PySpark/002%20Medium/9782%20customer%20revenue%20in%20march.md)
 - [StrataScratch Question ID: 9817 - Count Occurrences Of Words In Drafts](PySpark/002%20Medium/9817%20count%20occurrences%20of%20words%20in%20drafts.md)
