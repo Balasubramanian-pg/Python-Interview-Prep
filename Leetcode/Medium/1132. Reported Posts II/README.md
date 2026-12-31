@@ -58,3 +58,9 @@ SELECT
 FROM
     DailyPercentages
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
+- Use `COUNT(DISTINCT ...)` carefully when source tables can contain duplicate rows.
+- Check rounding precision and guard against division by zero on empty groups.
