@@ -167,7 +167,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1251. Average Selling Price](Leetcode/Easy/1251.%20Average%20Selling%20Price/README.md)
 - [1280. Students And Examinations](Leetcode/Easy/1280.%20Students%20and%20Examinations/README.md)
 - [1294. Weather Type In Each Country](Leetcode/Easy/1294.%20Weather%20Type%20in%20Each%20Country/README.md)
-- [1303. Find The Team Size](Leetcode/Easy/1303.%20Find%20the%20Team%20Size.md)
+- [1303. Find The Team Size](Leetcode/Easy/1303.%20Find%20the%20Team%20Size/README.md)
 - [1322. Ads Performance](Leetcode/Easy/1322.%20Ads%20Performance.md)
 - [1327. List The Products Ordered In A Period](Leetcode/Easy/1327.%20List%20the%20Products%20Ordered%20in%20a%20Period.md)
 - [1350. Students With Invalid Departments](Leetcode/Easy/1350.%20Students%20With%20Invalid%20Departments.md)
