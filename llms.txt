@@ -551,7 +551,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [The Catalyst Optimizer & Project Tungsten in Spark 3.x](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/004%20Pyspark%20Theory%20Concepts/03.%20Catalyst%20Optimizer%20And%20Tungsten%20Engine/README.md)
 - [Shuffling, Partitioning, and Memory Management](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/004%20Pyspark%20Theory%20Concepts/04.%20Shuffling%20Partitioning%20And%20Memory%20Management/README.md)
 - [Join Strategies in PySpark: Broadcast Hash Join vs. Sort-Merge Join](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/004%20Pyspark%20Theory%20Concepts/05.%20Join%20Strategies%20Broadcast%20Vs%20SortMerge/README.md)
-- [Window Functions and Complex Aggregations in PySpark](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/004%20Pyspark%20Theory%20Concepts/06%20Window%20Functions%20and%20Complex%20Aggregations/README.md)
+- [Window Functions and Complex Aggregations in PySpark](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/004%20Pyspark%20Theory%20Concepts/06.%20Window%20Functions%20And%20Complex%20Aggregations/README.md)
 
 ## Citation
 Balasubramanian-pg. Python, PySpark & Data Engineering Interview Prep. GitHub. https://github.com/Balasubramanian-pg/Python-Interview-Prep
