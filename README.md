@@ -466,7 +466,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [3052. Maximize Items](Leetcode/Hard/3052.%20Maximize%20Items/README.md)
 - [3057. Employees Project Allocation](Leetcode/Hard/3057.%20Employees%20Project%20Allocation/README.md)
 - [3060. User Activities Within Time Bounds](Leetcode/Hard/3060.%20User%20Activities%20within%20Time%20Bounds/README.md)
-- [3061. Calculate Trapping Rain Water](Leetcode/Hard/3061.%20Calculate%20Trapping%20Rain%20Water.md)
+- [3061. Calculate Trapping Rain Water](Leetcode/Hard/3061.%20Calculate%20Trapping%20Rain%20Water/README.md)
 - [3103. Find Trending Hashtags Ii](Leetcode/Hard/3103.%20Find%20Trending%20Hashtags%20II.md)
 - [3156. Employee Task Duration And Concurrent Tasks](Leetcode/Hard/3156.%20Employee%20Task%20Duration%20and%20Concurrent%20Tasks.md)
 - [3188. Find Top Scoring Students Ii](Leetcode/Hard/3188.%20Find%20Top%20Scoring%20Students%20II.md)
