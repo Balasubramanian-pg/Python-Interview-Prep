@@ -451,7 +451,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2173. Longest Winning Streak](Leetcode/Hard/2173.%20Longest%20Winning%20Streak/README.md)
 - [2199. Finding The Topic Of Each Post](Leetcode/Hard/2199.%20Finding%20the%20Topic%20of%20Each%20Post/README.md)
 - [2252. Dynamic Pivoting Of A Table](Leetcode/Hard/2252.%20Dynamic%20Pivoting%20of%20a%20Table/README.md)
-- [2253. Dynamic Unpivoting Of A Table](Leetcode/Hard/2253.%20Dynamic%20Unpivoting%20of%20a%20Table.md)
+- [2253. Dynamic Unpivoting Of A Table](Leetcode/Hard/2253.%20Dynamic%20Unpivoting%20of%20a%20Table/README.md)
 - [2362. Generate The Invoice](Leetcode/Hard/2362.%20Generate%20the%20Invoice.md)
 - [2474. Customers With Strictly Increasing Purchases](Leetcode/Hard/2474.%20Customers%20With%20Strictly%20Increasing%20Purchases.md)
 - [2494. Merge Overlapping Events In The Same Hall](Leetcode/Hard/2494.%20Merge%20Overlapping%20Events%20in%20the%20Same%20Hall.md)
