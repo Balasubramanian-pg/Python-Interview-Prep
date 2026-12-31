@@ -18,3 +18,16 @@ Table:
 ### Approach
 
 The reference SQL query filters and projects the required columns directly from the source table(s).
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    content_id,
+    content_text AS original_text,
+    CONCAT(
+        UPPER(SUBSTRING(content_text, 1, 1)),
+        LOWER(SUBSTRING(content_text FROM 2))
+    ) AS converted_text
+FROM user_content;
+```
