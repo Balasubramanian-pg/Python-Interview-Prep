@@ -14,3 +14,13 @@ Given a pandas `DataFrame` named `students` with columns `student_id`, `name`, `
 ### Approach
 
 Cast the `grade` column to integer using `.astype(int)`.
+
+### Python (Pandas) Solution
+
+```python
+import pandas as pd
+
+def changeDatatype(students: pd.DataFrame) -> pd.DataFrame:
+    students['grade'] = students['grade'].astype(int)
+    return students
+```
