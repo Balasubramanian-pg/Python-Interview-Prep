@@ -192,7 +192,7 @@ Essential reading for senior data engineering technical rounds:
 ### Lyft (3 Questions)
 - [`[2079]` **City With Most Customers**](003%20Hard/2079%20city%20with%20most%20customers.md) — *Hard* (Filtering & Conditional Logic)
 - [`[10004]` **Find All Lyft Rides Which Happened On Rainy Days Before Noon**](001%20Easy/10004%20find%20all%20lyft%20rides%20which%20happened%20on%20rainy%20days%20b/README.md) — *Easy* (Date & Time Analytics)
-- [`[10324]` **Distances Traveled**](003%20Hard/10324%20distances%20traveled.md) — *Hard* (Data Transformation & Analytics)
+- [`[10324]` **Distances Traveled**](003%20Hard/10324%20distances%20traveled/README.md) — *Hard* (Data Transformation & Analytics)
 
 ### Microsoft (3 Questions)
 - [`[10299]` **Finding Updated Records**](001%20Easy/10299%20finding%20updated%20records/README.md) — *Easy* (Window Functions & Ranking)
@@ -335,7 +335,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10301]` **Expensive Projects**](003%20Hard/10301%20expensive%20projects/README.md) — *Hard* (Microsoft)
 - [`[10304]` **Risky Projects**](003%20Hard/10304%20risky%20projects/README.md) — *Hard* (LinkedIn)
 - [`[10310]` **Class Performance**](003%20Hard/10310%20class%20performance/README.md) — *Hard* (Tech Industry)
-- [`[10324]` **Distances Traveled**](003%20Hard/10324%20distances%20traveled.md) — *Hard* (Lyft)
+- [`[10324]` **Distances Traveled**](003%20Hard/10324%20distances%20traveled/README.md) — *Hard* (Lyft)
 - [`[10354]` **Most Profitable Companies**](003%20Hard/10354%20most%20profitable%20companies.md) — *Hard* (Tech Industry)
 
 ### Window Functions & Ranking (19 Questions)
@@ -528,7 +528,7 @@ Essential reading for senior data engineering technical rounds:
 | `10318` | **New Products** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/10318%20new%20products/README.md) |
 | `10319` | **Monthly Percentage Difference** | 🔴 `Hard` | Salesforce | Window Functions & Ranking | [View Solution](003%20Hard/10319%20monthly%20percentage%20difference/README.md) |
 | `10322` | **Finding User Purchases** | 🟡 `Medium` | Amazon | Window Functions & Ranking | [View Solution](002%20Medium/10322%20finding%20user%20purchases/README.md) |
-| `10324` | **Distances Traveled** | 🔴 `Hard` | Lyft | Data Transformation & Analytics | [View Solution](003%20Hard/10324%20distances%20traveled.md) |
+| `10324` | **Distances Traveled** | 🔴 `Hard` | Lyft | Data Transformation & Analytics | [View Solution](003%20Hard/10324%20distances%20traveled/README.md) |
 | `10351` | **Activity Rank** | 🟡 `Medium` | Google | Window Functions & Ranking | [View Solution](002%20Medium/10351%20activity%20rank/README.md) |
 | `10352` | **Users By Average Session Time** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10352%20users%20by%20average%20session%20time.md) |
 | `10353` | **Workers With The Highest Salaries** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/10353%20workers%20with%20the%20highest%20salaries/README.md) |
