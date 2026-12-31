@@ -623,7 +623,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 2012 - Viewers Turned Streamers](PySpark/003%20Hard/2012.%20Viewers%20Turned%20Streamers/README.md)
 - [StrataScratch Question ID: 2018 - Inactive Free Users](PySpark/003%20Hard/2018.%20Inactive%20Free%20Users/README.md)
 - [StrataScratch Question ID: 2019 - Top 2 Users With Most Calls](PySpark/003%20Hard/2019.%20Top%202%20Users%20With%20Most%20Calls/README.md)
-- [StrataScratch Question ID: 2029 - Most Popular Client For Calls](PySpark/003%20Hard/2029%20most%20popular%20client%20for%20calls/README.md)
+- [StrataScratch Question ID: 2029 - Most Popular Client For Calls](PySpark/003%20Hard/2029.%20Most%20Popular%20Client%20For%20Calls/README.md)
 - [StrataScratch Question ID: 2033 - Find The Most Profitable Location](PySpark/003%20Hard/2033%20find%20the%20most%20profitable%20location/README.md)
 - [StrataScratch Question ID: 2035 - Avg Order Cost During Rush Hours](PySpark/003%20Hard/2035%20avg%20order%20cost%20during%20rush%20hours/README.md)
 - [StrataScratch Question ID: 2036 - Lowest Revenue Generated Restaurants](PySpark/003%20Hard/2036%20lowest%20revenue%20generated%20restaurants/README.md)
