@@ -12,4 +12,6 @@ Table: `Weather`
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Self-join `Weather` where `DATEDIFF(w1.recordDate, w2.recordDate) = 1` and compare `w1.temperature > w2.temperature`.
