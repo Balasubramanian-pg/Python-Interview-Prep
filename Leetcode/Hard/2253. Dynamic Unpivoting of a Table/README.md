@@ -17,4 +17,6 @@ Like the pivot problem, this requires dynamic SQL since we need to handle an unk
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using `UNION` to combine result sets.
