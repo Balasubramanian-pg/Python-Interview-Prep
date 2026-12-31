@@ -339,7 +339,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1951. All The Pairs With The Maximum Number Of Common Followers](Leetcode/Medium/1951.%20All%20the%20Pairs%20With%20the%20Maximum%20Number%20of%20Common%20Followers/README.md)
 - [1988. Find Cutoff Score For Each School](Leetcode/Medium/1988.%20Find%20Cutoff%20Score%20for%20Each%20School/README.md)
 - [1990. Count The Number Of Experiments](Leetcode/Medium/1990.%20Count%20the%20Number%20of%20Experiments/README.md)
-- [2020. Number Of Accounts That Did Not Stream](Leetcode/Medium/2020.%20Number%20of%20Accounts%20That%20Did%20Not%20Stream.md)
+- [2020. Number Of Accounts That Did Not Stream](Leetcode/Medium/2020.%20Number%20of%20Accounts%20That%20Did%20Not%20Stream/README.md)
 - [2041. Accepted Candidates From The Interviews](Leetcode/Medium/2041.%20Accepted%20Candidates%20From%20the%20Interviews.md)
 - [2051. The Category Of Each Member In The Store](Leetcode/Medium/2051.%20The%20Category%20of%20Each%20Member%20in%20the%20Store.md)
 - [2066. Account Balance](Leetcode/Medium/2066.%20Account%20Balance.md)
