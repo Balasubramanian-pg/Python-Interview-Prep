@@ -587,7 +587,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 9817 - Count Occurrences Of Words In Drafts](PySpark/002%20Medium/9817%20count%20occurrences%20of%20words%20in%20drafts/README.md)
 - [StrataScratch Question ID: 9870 - Highest Salary](PySpark/002%20Medium/9870%20highest%20salary/README.md)
 - [StrataScratch Question ID: 9881 - Titanic Survivors And Non-survivors](PySpark/002%20Medium/9881%20titanic%20survivors%20and%20non%20survivors/README.md)
-- [StrataScratch Question ID: 9892 - Second Highest Salary](PySpark/002%20Medium/9892%20second%20highest%20salary.md)
+- [StrataScratch Question ID: 9892 - Second Highest Salary](PySpark/002%20Medium/9892%20second%20highest%20salary/README.md)
 - [StrataScratch Question ID: 9909 - Highest Number Of Orders](PySpark/002%20Medium/9909%20highest%20number%20of%20orders.md)
 
 </details>
