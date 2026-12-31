@@ -141,7 +141,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9791]` **Views Per Keyword**](003%20Hard/9791%20views%20per%20keyword.md) — *Hard* (Data Transformation & Analytics)
 - [`[10046]` **Top 5 States With 5 Star Businesses**](003%20Hard/10046%20top%205%20states%20with%205%20star%20businesses.md) — *Hard* (Window Functions & Ranking)
 - [`[10049]` **Reviews Of Categories**](002%20Medium/10049%20reviews%20of%20categories.md) — *Medium* (Aggregations & Grouping)
-- [`[10061]` **Popularity Of Hack**](001%20Easy/10061%20popularity%20of%20hack.md) — *Easy* (Date & Time Analytics)
+- [`[10061]` **Popularity Of Hack**](001%20Easy/10061%20popularity%20of%20hack/README.md) — *Easy* (Date & Time Analytics)
 - [`[10065]` **Find Whether The Number Of Seniors Works At Meta Facebook**](002%20Medium/10065%20find%20whether%20the%20number%20of%20seniors%20works%20at%20meta%20f.md) — *Medium* (Joins & Relational Data)
 - [`[10087]` **Find All Posts Which Were Reacted To With A Heart**](002%20Medium/10087%20find%20all%20posts%20which%20were%20reacted%20to%20with%20a%20heart.md) — *Medium* (Joins & Relational Data)
 - [`[10134]` **Spam Posts**](002%20Medium/10134%20spam%20posts.md) — *Medium* (Data Transformation & Analytics)
@@ -372,7 +372,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9650]` **Top 10 Songs 2010**](002%20Medium/9650%20top%2010%20songs%202010.md) — *Medium* (Tech Industry)
 - [`[9817]` **Count Occurrences Of Words In Drafts**](002%20Medium/9817%20count%20occurrences%20of%20words%20in%20drafts.md) — *Medium* (Google)
 - [`[10004]` **Find All Lyft Rides Which Happened On Rainy Days Before Noon**](001%20Easy/10004%20find%20all%20lyft%20rides%20which%20happened%20on%20rainy%20days%20b/README.md) — *Easy* (Lyft)
-- [`[10061]` **Popularity Of Hack**](001%20Easy/10061%20popularity%20of%20hack.md) — *Easy* (Meta / Facebook)
+- [`[10061]` **Popularity Of Hack**](001%20Easy/10061%20popularity%20of%20hack/README.md) — *Easy* (Meta / Facebook)
 - [`[10128]` **Abigail Breslin Nominations**](001%20Easy/10128%20abigail%20breslin%20nominations.md) — *Easy* (Tech Industry)
 - [`[10167]` **Total Number Of Housing Units**](001%20Easy/10167%20total%20number%20of%20housing%20units.md) — *Easy* (Tech Industry)
 - [`[10283]` **Find The Top-ranked Songs For The Past 30 Years.**](002%20Medium/10283%20find%20the%20top%20ranked%20songs%20for%20the%20past%2030%20years.md) — *Medium* (Tech Industry)
@@ -488,7 +488,7 @@ Essential reading for senior data engineering technical rounds:
 | `10046` | **Top 5 States With 5 Star Businesses** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10046%20top%205%20states%20with%205%20star%20businesses.md) |
 | `10049` | **Reviews Of Categories** | 🟡 `Medium` | Meta / Facebook | Aggregations & Grouping | [View Solution](002%20Medium/10049%20reviews%20of%20categories.md) |
 | `10060` | **Top Cool Votes** | 🟡 `Medium` | Yelp | Data Transformation & Analytics | [View Solution](002%20Medium/10060%20top%20cool%20votes.md) |
-| `10061` | **Popularity Of Hack** | 🟢 `Easy` | Meta / Facebook | Date & Time Analytics | [View Solution](001%20Easy/10061%20popularity%20of%20hack.md) |
+| `10061` | **Popularity Of Hack** | 🟢 `Easy` | Meta / Facebook | Date & Time Analytics | [View Solution](001%20Easy/10061%20popularity%20of%20hack/README.md) |
 | `10065` | **Find Whether The Number Of Seniors Works At Meta Facebook** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/10065%20find%20whether%20the%20number%20of%20seniors%20works%20at%20meta%20f.md) |
 | `10068` | **User Email Labels** | 🟡 `Medium` | Google | Data Transformation & Analytics | [View Solution](002%20Medium/10068%20user%20email%20labels.md) |
 | `10073` | **Favorite Host Nationality** | 🟡 `Medium` | Airbnb | Data Transformation & Analytics | [View Solution](002%20Medium/10073%20favorite%20host%20nationality.md) |

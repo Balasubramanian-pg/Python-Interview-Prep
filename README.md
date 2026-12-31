@@ -507,7 +507,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 10004 - Find All Lyft Rides Which Happened On Rainy Days Before Noon](PySpark/001%20Easy/10004%20find%20all%20lyft%20rides%20which%20happened%20on%20rainy%20days%20b/README.md)
 - [StrataScratch Question ID: 10005 - Hour Of Highest Gas Expense](PySpark/001%20Easy/10005%20hour%20of%20highest%20gas%20expense/README.md)
 - [StrataScratch Question ID: 10006 - Find The Averag Distance Traveled In Each Hour](PySpark/001%20Easy/10006%20find%20the%20averag%20distance%20traveled%20in%20each%20hour/README.md)
-- [StrataScratch Question ID: 10061 - Popularity Of Hack](PySpark/001%20Easy/10061%20popularity%20of%20hack.md)
+- [StrataScratch Question ID: 10061 - Popularity Of Hack](PySpark/001%20Easy/10061%20popularity%20of%20hack/README.md)
 - [StrataScratch Question ID: 10128 - Abigail Breslin Nominations](PySpark/001%20Easy/10128%20abigail%20breslin%20nominations.md)
 - [StrataScratch Question ID: 10164 - Total Adwords Earnings](PySpark/001%20Easy/10164%20total%20adwords%20earnings.md)
 - [StrataScratch Question ID: 10167 - Total Number Of Housing Units](PySpark/001%20Easy/10167%20total%20number%20of%20housing%20units.md)
