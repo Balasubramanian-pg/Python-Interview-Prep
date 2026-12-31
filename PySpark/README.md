@@ -201,7 +201,7 @@ Essential reading for senior data engineering technical rounds:
 
 ### DoorDash (2 Questions)
 - [`[2035]` **Avg Order Cost During Rush Hours**](003%20Hard/2035%20avg%20order%20cost%20during%20rush%20hours/README.md) — *Hard* (Date & Time Analytics)
-- [`[2036]` **Lowest Revenue Generated Restaurants**](003%20Hard/2036%20lowest%20revenue%20generated%20restaurants.md) — *Hard* (Filtering & Conditional Logic)
+- [`[2036]` **Lowest Revenue Generated Restaurants**](003%20Hard/2036%20lowest%20revenue%20generated%20restaurants/README.md) — *Hard* (Filtering & Conditional Logic)
 
 ### Uber (2 Questions)
 - [`[2049]` **Total Order Per Status Per Service**](003%20Hard/2049%20total%20order%20per%20status%20per%20service.md) — *Hard* (Data Transformation & Analytics)
@@ -380,7 +380,7 @@ Essential reading for senior data engineering technical rounds:
 
 ### Filtering & Conditional Logic (5 Questions)
 - [`[2007]` **Rank Variance Per Country**](003%20Hard/2007%20rank%20variance%20per%20country/README.md) — *Hard* (Meta / Facebook)
-- [`[2036]` **Lowest Revenue Generated Restaurants**](003%20Hard/2036%20lowest%20revenue%20generated%20restaurants.md) — *Hard* (DoorDash)
+- [`[2036]` **Lowest Revenue Generated Restaurants**](003%20Hard/2036%20lowest%20revenue%20generated%20restaurants/README.md) — *Hard* (DoorDash)
 - [`[2079]` **City With Most Customers**](003%20Hard/2079%20city%20with%20most%20customers.md) — *Hard* (Lyft)
 - [`[9636]` **Cheapest Neighborhoods With Real Beds And Internet**](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet.md) — *Hard* (Airbnb)
 - [`[10315]` **Cities With The Most Expensive Homes**](002%20Medium/10315%20cities%20with%20the%20most%20expensive%20homes/README.md) — *Medium* (Tech Industry)
@@ -412,7 +412,7 @@ Essential reading for senior data engineering technical rounds:
 | `2032` | **Signups By Billing Cycle** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2032%20signups%20by%20billing%20cycle/README.md) |
 | `2033` | **Find The Most Profitable Location** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2033%20find%20the%20most%20profitable%20location/README.md) |
 | `2035` | **Avg Order Cost During Rush Hours** | 🔴 `Hard` | DoorDash | Date & Time Analytics | [View Solution](003%20Hard/2035%20avg%20order%20cost%20during%20rush%20hours/README.md) |
-| `2036` | **Lowest Revenue Generated Restaurants** | 🔴 `Hard` | DoorDash | Filtering & Conditional Logic | [View Solution](003%20Hard/2036%20lowest%20revenue%20generated%20restaurants.md) |
+| `2036` | **Lowest Revenue Generated Restaurants** | 🔴 `Hard` | DoorDash | Filtering & Conditional Logic | [View Solution](003%20Hard/2036%20lowest%20revenue%20generated%20restaurants/README.md) |
 | `2039` | **Products Report Summary** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2039%20products%20report%20summary/README.md) |
 | `2049` | **Total Order Per Status Per Service** | 🔴 `Hard` | Uber | Data Transformation & Analytics | [View Solution](003%20Hard/2049%20total%20order%20per%20status%20per%20service.md) |
 | `2050` | **Daily Active Users** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/2050%20daily%20active%20users/README.md) |
