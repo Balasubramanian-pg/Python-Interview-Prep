@@ -166,7 +166,7 @@ Essential reading for senior data engineering technical rounds:
 
 ### Salesforce (8 Questions)
 - [`[2052]` **User Growth Rate**](003%20Hard/2052%20user%20growth%20rate/README.md) — *Hard* (Data Transformation & Analytics)
-- [`[2053]` **Retention Rate**](003%20Hard/2053%20retention%20rate.md) — *Hard* (Window Functions & Ranking)
+- [`[2053]` **Retention Rate**](003%20Hard/2053%20retention%20rate/README.md) — *Hard* (Window Functions & Ranking)
 - [`[2054]` **Consecutive Days**](003%20Hard/2054%20consecutive%20days.md) — *Hard* (Window Functions & Ranking)
 - [`[2063]` **Change Of Currency Exchange Rates**](003%20Hard/2063%20change%20of%20currency%20exchange%20rates.md) — *Hard* (Date & Time Analytics)
 - [`[9905]` **Highest Target Under Manager**](001%20Easy/9905%20highest%20target%20under%20manager/README.md) — *Easy* (Aggregations & Grouping)
@@ -340,7 +340,7 @@ Essential reading for senior data engineering technical rounds:
 
 ### Window Functions & Ranking (19 Questions)
 - [`[2001]` **Share Of Loan Balance**](001%20Easy/2001%20share%20of%20loan%20balance/README.md) — *Easy* (Tech Industry)
-- [`[2053]` **Retention Rate**](003%20Hard/2053%20retention%20rate.md) — *Hard* (Salesforce)
+- [`[2053]` **Retention Rate**](003%20Hard/2053%20retention%20rate/README.md) — *Hard* (Salesforce)
 - [`[2054]` **Consecutive Days**](003%20Hard/2054%20consecutive%20days.md) — *Hard* (Salesforce)
 - [`[2058]` **Total Shipment Weight**](001%20Easy/2058%20total%20shipment%20weight/README.md) — *Easy* (Tech Industry)
 - [`[2136]` **Customer Tracking**](003%20Hard/2136%20customer%20tracking.md) — *Hard* (Amazon)
@@ -418,7 +418,7 @@ Essential reading for senior data engineering technical rounds:
 | `2050` | **Daily Active Users** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/2050%20daily%20active%20users/README.md) |
 | `2051` | **Monthly Active Users** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/2051%20monthly%20active%20users/README.md) |
 | `2052` | **User Growth Rate** | 🔴 `Hard` | Salesforce | Data Transformation & Analytics | [View Solution](003%20Hard/2052%20user%20growth%20rate/README.md) |
-| `2053` | **Retention Rate** | 🔴 `Hard` | Salesforce | Window Functions & Ranking | [View Solution](003%20Hard/2053%20retention%20rate.md) |
+| `2053` | **Retention Rate** | 🔴 `Hard` | Salesforce | Window Functions & Ranking | [View Solution](003%20Hard/2053%20retention%20rate/README.md) |
 | `2054` | **Consecutive Days** | 🔴 `Hard` | Salesforce | Window Functions & Ranking | [View Solution](003%20Hard/2054%20consecutive%20days.md) |
 | `2055` | **Average Customers Per City** | 🔴 `Hard` | LinkedIn | Data Transformation & Analytics | [View Solution](003%20Hard/2055%20average%20customers%20per%20city.md) |
 | `2057` | **Weight For First Shipment** | 🔴 `Hard` | Amazon | Date & Time Analytics | [View Solution](003%20Hard/2057%20weight%20for%20first%20shipment.md) |
