@@ -31,3 +31,8 @@ FROM Spotify
 GROUP BY artist
 ORDER BY occurrences DESC, artist ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Include the secondary tie-breaker `artist ASC` for deterministic ordering.
+- Use exact alias `occurrences`.
