@@ -19,4 +19,6 @@ Return `driver_id`, `driver_name`, `first_half_avg`, `second_half_avg`, and `eff
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Aggregate per-trip fuel efficiency (`distance_km / fuel_consumed`) conditionally for Jan–Jun and Jul–Dec, filter to drivers present in both halves with improvement > 0, and round to 2 decimals.
