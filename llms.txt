@@ -542,7 +542,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [StrataScratch Question ID: 9814 - Counting Instances In Text](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/9814.%20Counting%20Instances%20In%20Text/README.md)
 - [StrataScratch Question ID: 9818 - File Contents Shuffle](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/9818.%20File%20Contents%20Shuffle/README.md)
 - [StrataScratch Question ID: 9823 - Common Letters](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/9823.%20Common%20Letters/README.md)
-- [StrataScratch Question ID: 9897 - Highest Salary In Department](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/9897%20highest%20salary%20in%20department/README.md)
+- [StrataScratch Question ID: 9897 - Highest Salary In Department](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/9897.%20Highest%20Salary%20In%20Department/README.md)
 - [StrataScratch Question ID: 9900 - Median Salary](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/9900%20median%20salary/README.md)
 - [StrataScratch Question ID: 9908 - Customer Orders And Details](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/9908%20customer%20orders%20and%20details/README.md)
 - [StrataScratch Question ID: 9942 - Largest Olympics](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/9942%20largest%20olympics/README.md)
