@@ -99,3 +99,8 @@ ORDER BY
     budget DESC,
     h.employee_name ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
+- Confirm tie-breaker sort columns and directions match the specification.
