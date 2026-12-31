@@ -43,3 +43,8 @@ FROM RankedFraud
 WHERE fraud_percentile <= 0.05
 ORDER BY state ASC, fraud_score DESC, policy_id ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Confirm tie-breaker sort columns and directions match the specification.
