@@ -24,3 +24,11 @@ Date: 2025-07-29
 ### Approach
 
 The reference SQL query filters and projects the required columns directly from the source table(s).
+
+### Reference SQL Solution
+
+```sql
+SELECT product_id
+FROM Products
+WHERE (low_fats = 'Y') AND (recyclable = 'Y');
+```
