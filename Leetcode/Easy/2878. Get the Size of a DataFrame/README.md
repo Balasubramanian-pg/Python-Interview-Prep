@@ -11,4 +11,6 @@ Given a pandas `DataFrame` named `players`, return its dimensions as a two-eleme
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Read the `(rows, cols)` tuple from `players.shape` and convert it to a Python `list`.
