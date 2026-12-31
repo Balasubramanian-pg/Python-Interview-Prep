@@ -19,3 +19,16 @@ Let's build the solution incrementally.
 ### Approach
 
 The reference SQL query solves this problem using table joins to combine related entities, `GROUP BY` aggregation.
+
+### Reference SQL Solution
+
+```sql
+SELECT c.candidate_id
+FROM Candidates c
+JOIN (
+    SELECT interview_id, SUM(score) AS total_score
+    FROM Rounds
+    GROUP BY interview_id
+) r ON c.interview_id = r.interview_id
+WHERE c.years_of_exp >= 2 AND r.total_score > 15
+```
