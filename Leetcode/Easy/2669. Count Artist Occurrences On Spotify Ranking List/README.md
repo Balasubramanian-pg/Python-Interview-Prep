@@ -2,3 +2,19 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 2669. Count Artist Occurrences On Spotify Ranking List
+
+## Problem
+
+Count how many times each artist appears on the Spotify ranking list.
+
+**Table:**
+- **`Spotify`**: `id` (`int`, PK), `track_name` (`varchar`), `artist` (`varchar`)
+
+**Output:**
+Return `artist` and `occurrences`, ordered by `occurrences DESC`, `artist ASC`.
+
+## Solution
+
+*Solution coming soon.*
