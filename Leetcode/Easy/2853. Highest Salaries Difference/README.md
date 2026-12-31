@@ -20,3 +20,13 @@ Table: `Salaries`
 ### Approach
 
 The reference SQL query solves this problem using `CASE WHEN` conditional logic.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    -- Calculate the absolute difference between the two maximum salaries
+    ABS(MAX(CASE WHEN department = 'Marketing' THEN salary END) - MAX(CASE WHEN department = 'Engineering' THEN salary END)) AS salary_difference
+FROM Salaries;
+-- This calculates the difference between the two max salaries and takes the absolute value.
+```
