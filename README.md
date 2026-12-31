@@ -280,7 +280,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 <details>
 <summary><strong>LeetCode — Medium (139 guides)</strong></summary>
 
-- [1045. Customers Who Bought All Products](Leetcode/Medium/1045.%20Customers%20Who%20Bought%20All%20Products.md)
+- [1045. Customers Who Bought All Products](Leetcode/Medium/1045.%20Customers%20Who%20Bought%20All%20Products/README.md)
 - [1070. Product Sales Analysis Iii](Leetcode/Medium/1070.%20Product%20Sales%20Analysis%20III.md)
 - [1077. Project Employees Iii](Leetcode/Medium/1077.%20Project%20Employees%20III.md)
 - [1098. Unpopular Books](Leetcode/Medium/1098.%20Unpopular%20Books.md)
