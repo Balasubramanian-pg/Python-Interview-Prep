@@ -29,3 +29,7 @@ WHERE amount >= minAmount
 AND time_stamp >= startDate
 AND time_stamp < DATE_ADD(endDate, INTERVAL 1 DAY)
 ```
+
+### Edge Cases & Review Notes
+
+- Use `COUNT(DISTINCT ...)` carefully when source tables can contain duplicate rows.
