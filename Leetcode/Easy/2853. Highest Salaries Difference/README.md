@@ -17,4 +17,6 @@ Table: `Salaries`
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using `CASE WHEN` conditional logic.
