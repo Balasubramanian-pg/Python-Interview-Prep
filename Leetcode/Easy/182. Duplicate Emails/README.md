@@ -11,4 +11,6 @@ To solve this problem, I need to identify all email addresses that appear more t
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using `GROUP BY` aggregation, `HAVING` to filter aggregated groups.
