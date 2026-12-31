@@ -498,7 +498,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [StrataScratch Question ID: 10301 - Expensive Projects](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/10301.%20Expensive%20Projects/README.md)
 - [StrataScratch Question ID: 10302 - Distance Per Dollar](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/10302.%20Distance%20Per%20Dollar/README.md)
 - [StrataScratch Question ID: 10303 - Top Percentile Fraud](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/10303.%20Top%20Percentile%20Fraud/README.md)
-- [StrataScratch Question ID: 10304 - Risky Projects](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/10304%20risky%20projects/README.md)
+- [StrataScratch Question ID: 10304 - Risky Projects](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/10304.%20Risky%20Projects/README.md)
 - [StrataScratch Question ID: 10310 - Class Performance](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/10310%20class%20performance/README.md)
 - [StrataScratch Question ID: 10319 - Monthly Percentage Difference](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/10319%20monthly%20percentage%20difference/README.md)
 - [StrataScratch Question ID: 10324 - Distances Traveled](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/PySpark/003%20Hard/10324%20distances%20traveled/README.md)
