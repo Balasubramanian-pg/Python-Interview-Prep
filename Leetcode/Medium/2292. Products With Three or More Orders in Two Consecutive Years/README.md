@@ -36,3 +36,7 @@ JOIN (
     HAVING COUNT(*) >= 3
 ) b ON a.product_id = b.product_id AND a.year = b.year - 1
 ```
+
+### Edge Cases & Review Notes
+
+- Keep row-level filters in `WHERE` and group-level filters in `HAVING`.
