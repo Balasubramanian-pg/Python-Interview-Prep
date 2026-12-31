@@ -50,3 +50,7 @@ WHERE NOT EXISTS (
 )
 ORDER BY s.start_id;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
