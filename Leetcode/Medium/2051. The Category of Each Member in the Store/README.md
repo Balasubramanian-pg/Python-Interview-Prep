@@ -23,3 +23,29 @@ Let's build the solution incrementally.
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, outer joins to preserve unmatched rows, `GROUP BY` aggregation, `CASE WHEN` conditional logic.
+
+### Reference SQL Solution
+
+```sql
+WITH MemberStats AS (
+    SELECT
+        m.member_id,
+        m.name,
+        COUNT(v.visit_id) AS total_visits,
+        COUNT(p.visit_id) AS total_purchases
+    FROM Members m
+    LEFT JOIN Visits v ON m.member_id = v.member_id
+    LEFT JOIN Purchases p ON v.visit_id = p.visit_id
+    GROUP BY m.member_id, m.name
+)
+SELECT
+    member_id,
+    name,
+    CASE
+        WHEN total_visits = 0 THEN 'Bronze'
+        WHEN (100.0 * total_purchases / total_visits) >= 80 THEN 'Diamond'
+        WHEN (100.0 * total_purchases / total_visits) >= 50 THEN 'Gold'
+        ELSE 'Silver'
+    END AS category
+FROM MemberStats
+```
