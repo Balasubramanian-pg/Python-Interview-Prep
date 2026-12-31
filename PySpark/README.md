@@ -102,7 +102,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9881]` **Titanic Survivors And Non-survivors**](002%20Medium/9881.%20Titanic%20Survivors%20And%20Non%20Survivors/README.md) — *Medium* (Joins & Relational Data)
 - [`[9892]` **Second Highest Salary**](002%20Medium/9892.%20Second%20Highest%20Salary/README.md) — *Medium* (Window Functions & Ranking)
 - [`[9895]` **Duplicate Emails**](001%20Easy/9895.%20Duplicate%20Emails/README.md) — *Easy* (Aggregations & Grouping)
-- [`[9897]` **Highest Salary In Department**](003%20Hard/9897%20highest%20salary%20in%20department/README.md) — *Hard* (Joins & Relational Data)
+- [`[9897]` **Highest Salary In Department**](003%20Hard/9897.%20Highest%20Salary%20In%20Department/README.md) — *Hard* (Joins & Relational Data)
 - [`[9900]` **Median Salary**](003%20Hard/9900%20median%20salary/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[9908]` **Customer Orders And Details**](003%20Hard/9908%20customer%20orders%20and%20details/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[9909]` **Highest Number Of Orders**](002%20Medium/9909.%20Highest%20Number%20Of%20Orders/README.md) — *Medium* (Joins & Relational Data)
@@ -251,7 +251,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9845]` **April Admin Employees**](001%20Easy/9845.%20April%20Admin%20Employees/README.md) — *Easy* (Tech Industry)
 - [`[9847]` **Workers By Department Since April**](001%20Easy/9847.%20Workers%20By%20Department%20Since%20April/README.md) — *Easy* (Tech Industry)
 - [`[9881]` **Titanic Survivors And Non-survivors**](002%20Medium/9881.%20Titanic%20Survivors%20And%20Non%20Survivors/README.md) — *Medium* (Tech Industry)
-- [`[9897]` **Highest Salary In Department**](003%20Hard/9897%20highest%20salary%20in%20department/README.md) — *Hard* (Tech Industry)
+- [`[9897]` **Highest Salary In Department**](003%20Hard/9897.%20Highest%20Salary%20In%20Department/README.md) — *Hard* (Tech Industry)
 - [`[9909]` **Highest Number Of Orders**](002%20Medium/9909.%20Highest%20Number%20Of%20Orders/README.md) — *Medium* (Tech Industry)
 - [`[9913]` **Order Details**](001%20Easy/9913.%20Order%20Details/README.md) — *Easy* (Tech Industry)
 - [`[9915]` **Highest Cost Orders**](001%20Easy/9915.%20Highest%20Cost%20Orders/README.md) — *Easy* (Tech Industry)
@@ -471,7 +471,7 @@ Essential reading for senior data engineering technical rounds:
 | `9881` | **Titanic Survivors And Non-survivors** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/9881.%20Titanic%20Survivors%20And%20Non%20Survivors/README.md) |
 | `9892` | **Second Highest Salary** | 🟡 `Medium` | Tech Industry | Window Functions & Ranking | [View Solution](002%20Medium/9892.%20Second%20Highest%20Salary/README.md) |
 | `9895` | **Duplicate Emails** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9895.%20Duplicate%20Emails/README.md) |
-| `9897` | **Highest Salary In Department** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](003%20Hard/9897%20highest%20salary%20in%20department/README.md) |
+| `9897` | **Highest Salary In Department** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](003%20Hard/9897.%20Highest%20Salary%20In%20Department/README.md) |
 | `9900` | **Median Salary** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/9900%20median%20salary/README.md) |
 | `9905` | **Highest Target Under Manager** | 🟢 `Easy` | Salesforce | Aggregations & Grouping | [View Solution](001%20Easy/9905.%20Highest%20Target%20Under%20Manager/README.md) |
 | `9908` | **Customer Orders And Details** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/9908%20customer%20orders%20and%20details/README.md) |
