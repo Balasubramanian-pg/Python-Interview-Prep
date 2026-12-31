@@ -215,7 +215,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1978. Employees Whose Manager Left The Company](Leetcode/Easy/1978.%20Employees%20Whose%20Manager%20Left%20the%20Company/README.md)
 - [2026. Low Quality Problems](Leetcode/Easy/2026.%20Low-Quality%20Problems/README.md)
 - [2072. The Winner University](Leetcode/Easy/2072.%20The%20Winner%20University/README.md)
-- [2082. The Number Of Rich Customers](Leetcode/Easy/2082.%20The%20Number%20of%20Rich%20Customers.md)
+- [2082. The Number Of Rich Customers](Leetcode/Easy/2082.%20The%20Number%20of%20Rich%20Customers/README.md)
 - [2205. The Number Of Users That Are Eligible For Discount](Leetcode/Easy/2205.%20The%20Number%20of%20Users%20That%20Are%20Eligible%20for%20Discount.md)
 - [2230. The Users That Are Eligible For Discount](Leetcode/Easy/2230.%20The%20Users%20That%20Are%20Eligible%20for%20Discount.md)
 - [2329. Product Sales Analysis V](Leetcode/Easy/2329.%20Product%20Sales%20Analysis%20V.md)
