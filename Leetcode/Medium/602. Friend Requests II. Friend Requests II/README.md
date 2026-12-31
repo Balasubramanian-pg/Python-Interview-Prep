@@ -68,3 +68,25 @@ We need to:
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, `GROUP BY` aggregation, `UNION` to combine result sets, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH FriendCounts AS (
+    SELECT id, COUNT(*) AS num
+    FROM (
+        SELECT requester_id AS id FROM RequestAccepted
+        UNION ALL
+        SELECT accepter_id AS id FROM RequestAccepted
+    ) AllFriends
+    GROUP BY id
+),
+MaxFriends AS (
+    SELECT MAX(num) AS max_num
+    FROM FriendCounts
+)
+SELECT id, num
+FROM FriendCounts
+WHERE num = (SELECT max_num FROM MaxFriends)
+ORDER BY id;
+```
