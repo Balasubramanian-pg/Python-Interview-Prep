@@ -41,12 +41,12 @@ P:\Pyspark\
 
 Essential reading for senior data engineering technical rounds:
 
-1. [**01. Spark Architecture & Execution Model**](04_PySpark_Theory_Concepts/01_Spark_Architecture_and_Execution_Model.md) - Driver, Executors, Cluster Managers, Py4J Bridge, Jobs, Stages, and Tasks.
-2. [**02. Transformations vs. Actions & Lazy Evaluation**](04_PySpark_Theory_Concepts/02_Transformations_vs_Actions_and_Lazy_Evaluation.md) - Narrow vs. Wide dependencies, DAG compilation, Lineage graph, fault recovery.
-3. [**03. Catalyst Optimizer & Project Tungsten**](04_PySpark_Theory_Concepts/03_Catalyst_Optimizer_and_Tungsten_Engine.md) - 4-stage optimization, predicate pushdown, projection pruning, off-heap memory, WSCG.
-4. [**04. Shuffling, Partitioning & Memory Management**](04_PySpark_Theory_Concepts/04_Shuffling_Partitioning_and_Memory_Management.md) - Shuffle mechanics, `repartition` vs. `coalesce`, data skew, key salting, Spark unified memory pool.
-5. [**05. Join Strategies: Broadcast vs. Sort-Merge**](04_PySpark_Theory_Concepts/05_Join_Strategies_Broadcast_vs_SortMerge.md) - Broadcast Hash Join (BHJ), Sort-Merge Join (SMJ), Shuffle Hash Join (SHJ), Cartesian joins.
-6. [**06. Window Functions & Complex Aggregations**](04_PySpark_Theory_Concepts/06_Window_Functions_and_Complex_Aggregations.md) - Window framing (`rowsBetween` vs. `rangeBetween`), `dense_rank` vs. `rank`, `lead` / `lag`, rolling averages.
+1. [**01. Spark Architecture & Execution Model**](004%20Pyspark%20Theory%20Concepts/01%20Spark%20Architecture%20and%20Execution%20Model.md) - Driver, Executors, Cluster Managers, Py4J Bridge, Jobs, Stages, and Tasks.
+2. [**02. Transformations vs. Actions & Lazy Evaluation**](004%20Pyspark%20Theory%20Concepts/02%20Transformations%20vs%20Actions%20and%20Lazy%20Evaluation.md) - Narrow vs. Wide dependencies, DAG compilation, Lineage graph, fault recovery.
+3. [**03. Catalyst Optimizer & Project Tungsten**](004%20Pyspark%20Theory%20Concepts/03%20Catalyst%20Optimizer%20and%20Tungsten%20Engine.md) - 4-stage optimization, predicate pushdown, projection pruning, off-heap memory, WSCG.
+4. [**04. Shuffling, Partitioning & Memory Management**](004%20Pyspark%20Theory%20Concepts/04%20Shuffling%20Partitioning%20and%20Memory%20Management.md) - Shuffle mechanics, `repartition` vs. `coalesce`, data skew, key salting, Spark unified memory pool.
+5. [**05. Join Strategies: Broadcast vs. Sort-Merge**](004%20Pyspark%20Theory%20Concepts/05%20Join%20Strategies%20Broadcast%20vs%20SortMerge.md) - Broadcast Hash Join (BHJ), Sort-Merge Join (SMJ), Shuffle Hash Join (SHJ), Cartesian joins.
+6. [**06. Window Functions & Complex Aggregations**](004%20Pyspark%20Theory%20Concepts/06%20Window%20Functions%20and%20Complex%20Aggregations.md) - Window framing (`rowsBetween` vs. `rangeBetween`), `dense_rank` vs. `rank`, `lead` / `lag`, rolling averages.
 
 ---
 
@@ -57,173 +57,173 @@ Essential reading for senior data engineering technical rounds:
 
 
 ### Tech Industry (73 Questions)
-- [`[2000]` **Variable Vs Fixed Rates**](03_Hard/2000_variable_vs_fixed_rates.md) — *Hard* (Data Transformation & Analytics)
-- [`[2001]` **Share Of Loan Balance**](01_Easy/2001_share_of_loan_balance.md) — *Easy* (Window Functions & Ranking)
-- [`[2002]` **Submission Types**](03_Hard/2002_submission_types.md) — *Hard* (Data Transformation & Analytics)
-- [`[2003]` **Recent Refinance Submissions**](03_Hard/2003_recent_refinance_submissions.md) — *Hard* (Joins & Relational Data)
-- [`[2012]` **Viewers Turned Streamers**](03_Hard/2012_viewers_turned_streamers.md) — *Hard* (Data Transformation & Analytics)
-- [`[2018]` **Inactive Free Users**](03_Hard/2018_inactive_free_users.md) — *Hard* (Date & Time Analytics)
-- [`[2019]` **Top 2 Users With Most Calls**](03_Hard/2019_top_2_users_with_most_calls.md) — *Hard* (Data Transformation & Analytics)
-- [`[2024]` **Unique Users Per Client Per Month**](01_Easy/2024_unique_users_per_client_per_month.md) — *Easy* (Aggregations & Grouping)
-- [`[2029]` **Most Popular Client For Calls**](03_Hard/2029_most_popular_client_for_calls.md) — *Hard* (Joins & Relational Data)
-- [`[2032]` **Signups By Billing Cycle**](02_Medium/2032_signups_by_billing_cycle.md) — *Medium* (Joins & Relational Data)
-- [`[2033]` **Find The Most Profitable Location**](03_Hard/2033_find_the_most_profitable_location.md) — *Hard* (Data Transformation & Analytics)
-- [`[2039]` **Products Report Summary**](02_Medium/2039_products_report_summary.md) — *Medium* (Joins & Relational Data)
-- [`[2050]` **Daily Active Users**](01_Easy/2050_daily_active_users.md) — *Easy* (Aggregations & Grouping)
-- [`[2051]` **Monthly Active Users**](02_Medium/2051_monthly_active_users.md) — *Medium* (Aggregations & Grouping)
-- [`[2058]` **Total Shipment Weight**](01_Easy/2058_total_shipment_weight.md) — *Easy* (Window Functions & Ranking)
-- [`[2059]` **Player With Longest Streak**](03_Hard/2059_player_with_longest_streak.md) — *Hard* (Date & Time Analytics)
-- [`[2060]` **Manager Of The Largest Department**](03_Hard/2060_manager_of_the_largest_department.md) — *Hard* (Data Transformation & Analytics)
-- [`[2072]` **Active Users Per Platform**](01_Easy/2072_active_users_per_platform.md) — *Easy* (Aggregations & Grouping)
-- [`[2075]` **Homework Results**](03_Hard/2075_homework_results.md) — *Hard* (Data Transformation & Analytics)
-- [`[2097]` **Premium Accounts**](02_Medium/2097_premium_accounts.md) — *Medium* (Joins & Relational Data)
-- [`[2099]` **Election Results**](02_Medium/2099_election_results.md) — *Medium* (Joins & Relational Data)
-- [`[2102]` **Flags Per Video**](02_Medium/2102_flags_per_video.md) — *Medium* (Aggregations & Grouping)
-- [`[2104]` **User With Most Approved Flags**](02_Medium/2104_user_with_most_approved_flags.md) — *Medium* (Joins & Relational Data)
-- [`[2125]` **Process A Refund**](02_Medium/2125_process_a_refund.md) — *Medium* (Joins & Relational Data)
-- [`[2126]` **Account Registrations**](02_Medium/2126_account_registrations.md) — *Medium* (Aggregations & Grouping)
-- [`[2150]` **Customers Who Purchased The Same Product**](02_Medium/2150_customers_who_purchased_the_same_product.md) — *Medium* (Joins & Relational Data)
-- [`[2160]` **Oregon's Prior Month's Sales**](01_Easy/2160_oregon_s_prior_month_s_sales.md) — *Easy* (Joins & Relational Data)
-- [`[9610]` **Find Students At Median Writing**](02_Medium/9610_find_students_at_median_writing.md) — *Medium* (Date & Time Analytics)
-- [`[9613]` **Find The Date With The Highest Opening Stock Price**](02_Medium/9613_find_the_date_with_the_highest_opening_stock_price.md) — *Medium* (Aggregations & Grouping)
-- [`[9614]` **Find The Average Difference Between Booking And Check-in Dates**](01_Easy/9614_find_the_average_difference_between_booking_and_ch.md) — *Easy* (Aggregations & Grouping)
-- [`[9615]` **Solo Apartment Search**](01_Easy/9615_solo_apartment_search.md) — *Easy* (Aggregations & Grouping)
-- [`[9650]` **Top 10 Songs 2010**](02_Medium/9650_top_10_songs_2010.md) — *Medium* (Date & Time Analytics)
-- [`[9653]` **Macbookpro User Event Count**](01_Easy/9653_macbookpro_user_event_count.md) — *Easy* (Aggregations & Grouping)
-- [`[9669]` **Count The Number Of Speakers Per Each Language**](01_Easy/9669_count_the_number_of_speakers_per_each_language.md) — *Easy* (Joins & Relational Data)
-- [`[9672]` **Count The Unique Origin Airports**](01_Easy/9672_count_the_unique_origin_airports.md) — *Easy* (Data Transformation & Analytics)
-- [`[9680]` **Most Profitable Companies**](03_Hard/9680_most_profitable_companies.md) — *Hard* (Data Transformation & Analytics)
-- [`[9712]` **Find The First And Last Times The Maximum Score Was Awarded**](02_Medium/9712_find_the_first_and_last_times_the_maximum_score_wa.md) — *Medium* (Aggregations & Grouping)
-- [`[9762]` **Find The Day Of The Week That Most People Check In**](02_Medium/9762_find_the_day_of_the_week_that_most_people_check_in.md) — *Medium* (Aggregations & Grouping)
-- [`[9782]` **Customer Revenue In March**](02_Medium/9782_customer_revenue_in_march.md) — *Medium* (Aggregations & Grouping)
-- [`[9845]` **April Admin Employees**](01_Easy/9845_april_admin_employees.md) — *Easy* (Joins & Relational Data)
-- [`[9847]` **Workers By Department Since April**](01_Easy/9847_workers_by_department_since_april.md) — *Easy* (Joins & Relational Data)
-- [`[9870]` **Highest Salary**](02_Medium/9870_highest_salary.md) — *Medium* (Aggregations & Grouping)
-- [`[9881]` **Titanic Survivors And Non-survivors**](02_Medium/9881_titanic_survivors_and_non_survivors.md) — *Medium* (Joins & Relational Data)
-- [`[9892]` **Second Highest Salary**](02_Medium/9892_second_highest_salary.md) — *Medium* (Window Functions & Ranking)
-- [`[9895]` **Duplicate Emails**](01_Easy/9895_duplicate_emails.md) — *Easy* (Aggregations & Grouping)
-- [`[9897]` **Highest Salary In Department**](03_Hard/9897_highest_salary_in_department.md) — *Hard* (Joins & Relational Data)
-- [`[9900]` **Median Salary**](03_Hard/9900_median_salary.md) — *Hard* (Data Transformation & Analytics)
-- [`[9908]` **Customer Orders And Details**](03_Hard/9908_customer_orders_and_details.md) — *Hard* (Data Transformation & Analytics)
-- [`[9909]` **Highest Number Of Orders**](02_Medium/9909_highest_number_of_orders.md) — *Medium* (Joins & Relational Data)
-- [`[9913]` **Order Details**](01_Easy/9913_order_details.md) — *Easy* (Joins & Relational Data)
-- [`[9915]` **Highest Cost Orders**](01_Easy/9915_highest_cost_orders.md) — *Easy* (Joins & Relational Data)
-- [`[9924]` **Email Preference Missing**](01_Easy/9924_email_preference_missing.md) — *Easy* (Aggregations & Grouping)
-- [`[10005]` **Hour Of Highest Gas Expense**](01_Easy/10005_hour_of_highest_gas_expense.md) — *Easy* (Aggregations & Grouping)
-- [`[10006]` **Find The Averag Distance Traveled In Each Hour**](01_Easy/10006_find_the_averag_distance_traveled_in_each_hour.md) — *Easy* (Aggregations & Grouping)
-- [`[10026]` **Aroma-based Winery Search.**](03_Hard/10026_aroma_based_winery_search.md) — *Hard* (Aggregations & Grouping)
-- [`[10042]` **Top 3 Wineries In The World**](03_Hard/10042_top_3_wineries_in_the_world.md) — *Hard* (String & Text Processing)
-- [`[10128]` **Abigail Breslin Nominations**](01_Easy/10128_abigail_breslin_nominations.md) — *Easy* (Date & Time Analytics)
-- [`[10148]` **Find The Top 5 Cities With The Most 5 Star Businesses**](03_Hard/10148_find_the_top_5_cities_with_the_most_5_star_busines.md) — *Hard* (Window Functions & Ranking)
-- [`[10161]` **Ranking Hosts By Beds**](02_Medium/10161_ranking_hosts_by_beds.md) — *Medium* (Window Functions & Ranking)
-- [`[10164]` **Total Adwords Earnings**](01_Easy/10164_total_adwords_earnings.md) — *Easy* (Aggregations & Grouping)
-- [`[10167]` **Total Number Of Housing Units**](01_Easy/10167_total_number_of_housing_units.md) — *Easy* (Date & Time Analytics)
-- [`[10170]` **Gende With Most Doctor Appointments**](01_Easy/10170_gende_with_most_doctor_appointments.md) — *Easy* (Aggregations & Grouping)
-- [`[10172]` **Best Selling Item**](03_Hard/10172_best_selling_item.md) — *Hard* (Joins & Relational Data)
-- [`[10176]` **Bikes Last Used**](01_Easy/10176_bikes_last_used.md) — *Easy* (Aggregations & Grouping)
-- [`[10183]` **Total Cost Of Orders**](01_Easy/10183_total_cost_of_orders.md) — *Easy* (Joins & Relational Data)
-- [`[10283]` **Find The Top-ranked Songs For The Past 30 Years.**](02_Medium/10283_find_the_top_ranked_songs_for_the_past_30_years.md) — *Medium* (Date & Time Analytics)
-- [`[10303]` **Top Percentile Fraud**](03_Hard/10303_top_percentile_fraud.md) — *Hard* (Window Functions & Ranking)
-- [`[10308]` **Salaries Differences**](01_Easy/10308_salaries_differences.md) — *Easy* (Joins & Relational Data)
-- [`[10310]` **Class Performance**](03_Hard/10310_class_performance.md) — *Hard* (Data Transformation & Analytics)
-- [`[10315]` **Cities With The Most Expensive Homes**](02_Medium/10315_cities_with_the_most_expensive_homes.md) — *Medium* (Filtering & Conditional Logic)
-- [`[10318]` **New Products**](02_Medium/10318_new_products.md) — *Medium* (Joins & Relational Data)
-- [`[10353]` **Workers With The Highest Salaries**](01_Easy/10353_workers_with_the_highest_salaries.md) — *Easy* (Joins & Relational Data)
-- [`[10354]` **Most Profitable Companies**](03_Hard/10354_most_profitable_companies.md) — *Hard* (Data Transformation & Analytics)
+- [`[2000]` **Variable Vs Fixed Rates**](003%20Hard/2000%20variable%20vs%20fixed%20rates.md) — *Hard* (Data Transformation & Analytics)
+- [`[2001]` **Share Of Loan Balance**](001%20Easy/2001%20share%20of%20loan%20balance.md) — *Easy* (Window Functions & Ranking)
+- [`[2002]` **Submission Types**](003%20Hard/2002%20submission%20types.md) — *Hard* (Data Transformation & Analytics)
+- [`[2003]` **Recent Refinance Submissions**](003%20Hard/2003%20recent%20refinance%20submissions.md) — *Hard* (Joins & Relational Data)
+- [`[2012]` **Viewers Turned Streamers**](003%20Hard/2012%20viewers%20turned%20streamers.md) — *Hard* (Data Transformation & Analytics)
+- [`[2018]` **Inactive Free Users**](003%20Hard/2018%20inactive%20free%20users.md) — *Hard* (Date & Time Analytics)
+- [`[2019]` **Top 2 Users With Most Calls**](003%20Hard/2019%20top%202%20users%20with%20most%20calls.md) — *Hard* (Data Transformation & Analytics)
+- [`[2024]` **Unique Users Per Client Per Month**](001%20Easy/2024%20unique%20users%20per%20client%20per%20month.md) — *Easy* (Aggregations & Grouping)
+- [`[2029]` **Most Popular Client For Calls**](003%20Hard/2029%20most%20popular%20client%20for%20calls.md) — *Hard* (Joins & Relational Data)
+- [`[2032]` **Signups By Billing Cycle**](002%20Medium/2032%20signups%20by%20billing%20cycle.md) — *Medium* (Joins & Relational Data)
+- [`[2033]` **Find The Most Profitable Location**](003%20Hard/2033%20find%20the%20most%20profitable%20location.md) — *Hard* (Data Transformation & Analytics)
+- [`[2039]` **Products Report Summary**](002%20Medium/2039%20products%20report%20summary.md) — *Medium* (Joins & Relational Data)
+- [`[2050]` **Daily Active Users**](001%20Easy/2050%20daily%20active%20users.md) — *Easy* (Aggregations & Grouping)
+- [`[2051]` **Monthly Active Users**](002%20Medium/2051%20monthly%20active%20users.md) — *Medium* (Aggregations & Grouping)
+- [`[2058]` **Total Shipment Weight**](001%20Easy/2058%20total%20shipment%20weight.md) — *Easy* (Window Functions & Ranking)
+- [`[2059]` **Player With Longest Streak**](003%20Hard/2059%20player%20with%20longest%20streak.md) — *Hard* (Date & Time Analytics)
+- [`[2060]` **Manager Of The Largest Department**](003%20Hard/2060%20manager%20of%20the%20largest%20department.md) — *Hard* (Data Transformation & Analytics)
+- [`[2072]` **Active Users Per Platform**](001%20Easy/2072%20active%20users%20per%20platform.md) — *Easy* (Aggregations & Grouping)
+- [`[2075]` **Homework Results**](003%20Hard/2075%20homework%20results.md) — *Hard* (Data Transformation & Analytics)
+- [`[2097]` **Premium Accounts**](002%20Medium/2097%20premium%20accounts.md) — *Medium* (Joins & Relational Data)
+- [`[2099]` **Election Results**](002%20Medium/2099%20election%20results.md) — *Medium* (Joins & Relational Data)
+- [`[2102]` **Flags Per Video**](002%20Medium/2102%20flags%20per%20video.md) — *Medium* (Aggregations & Grouping)
+- [`[2104]` **User With Most Approved Flags**](002%20Medium/2104%20user%20with%20most%20approved%20flags.md) — *Medium* (Joins & Relational Data)
+- [`[2125]` **Process A Refund**](002%20Medium/2125%20process%20a%20refund.md) — *Medium* (Joins & Relational Data)
+- [`[2126]` **Account Registrations**](002%20Medium/2126%20account%20registrations.md) — *Medium* (Aggregations & Grouping)
+- [`[2150]` **Customers Who Purchased The Same Product**](002%20Medium/2150%20customers%20who%20purchased%20the%20same%20product.md) — *Medium* (Joins & Relational Data)
+- [`[2160]` **Oregon's Prior Month's Sales**](001%20Easy/2160%20oregon%20s%20prior%20month%20s%20sales.md) — *Easy* (Joins & Relational Data)
+- [`[9610]` **Find Students At Median Writing**](002%20Medium/9610%20find%20students%20at%20median%20writing.md) — *Medium* (Date & Time Analytics)
+- [`[9613]` **Find The Date With The Highest Opening Stock Price**](002%20Medium/9613%20find%20the%20date%20with%20the%20highest%20opening%20stock%20price.md) — *Medium* (Aggregations & Grouping)
+- [`[9614]` **Find The Average Difference Between Booking And Check-in Dates**](001%20Easy/9614%20find%20the%20average%20difference%20between%20booking%20and%20ch.md) — *Easy* (Aggregations & Grouping)
+- [`[9615]` **Solo Apartment Search**](001%20Easy/9615%20solo%20apartment%20search.md) — *Easy* (Aggregations & Grouping)
+- [`[9650]` **Top 10 Songs 2010**](002%20Medium/9650%20top%2010%20songs%202010.md) — *Medium* (Date & Time Analytics)
+- [`[9653]` **Macbookpro User Event Count**](001%20Easy/9653%20macbookpro%20user%20event%20count.md) — *Easy* (Aggregations & Grouping)
+- [`[9669]` **Count The Number Of Speakers Per Each Language**](001%20Easy/9669%20count%20the%20number%20of%20speakers%20per%20each%20language.md) — *Easy* (Joins & Relational Data)
+- [`[9672]` **Count The Unique Origin Airports**](001%20Easy/9672%20count%20the%20unique%20origin%20airports.md) — *Easy* (Data Transformation & Analytics)
+- [`[9680]` **Most Profitable Companies**](003%20Hard/9680%20most%20profitable%20companies.md) — *Hard* (Data Transformation & Analytics)
+- [`[9712]` **Find The First And Last Times The Maximum Score Was Awarded**](002%20Medium/9712%20find%20the%20first%20and%20last%20times%20the%20maximum%20score%20wa.md) — *Medium* (Aggregations & Grouping)
+- [`[9762]` **Find The Day Of The Week That Most People Check In**](002%20Medium/9762%20find%20the%20day%20of%20the%20week%20that%20most%20people%20check%20in.md) — *Medium* (Aggregations & Grouping)
+- [`[9782]` **Customer Revenue In March**](002%20Medium/9782%20customer%20revenue%20in%20march.md) — *Medium* (Aggregations & Grouping)
+- [`[9845]` **April Admin Employees**](001%20Easy/9845%20april%20admin%20employees.md) — *Easy* (Joins & Relational Data)
+- [`[9847]` **Workers By Department Since April**](001%20Easy/9847%20workers%20by%20department%20since%20april.md) — *Easy* (Joins & Relational Data)
+- [`[9870]` **Highest Salary**](002%20Medium/9870%20highest%20salary.md) — *Medium* (Aggregations & Grouping)
+- [`[9881]` **Titanic Survivors And Non-survivors**](002%20Medium/9881%20titanic%20survivors%20and%20non%20survivors.md) — *Medium* (Joins & Relational Data)
+- [`[9892]` **Second Highest Salary**](002%20Medium/9892%20second%20highest%20salary.md) — *Medium* (Window Functions & Ranking)
+- [`[9895]` **Duplicate Emails**](001%20Easy/9895%20duplicate%20emails.md) — *Easy* (Aggregations & Grouping)
+- [`[9897]` **Highest Salary In Department**](003%20Hard/9897%20highest%20salary%20in%20department.md) — *Hard* (Joins & Relational Data)
+- [`[9900]` **Median Salary**](003%20Hard/9900%20median%20salary.md) — *Hard* (Data Transformation & Analytics)
+- [`[9908]` **Customer Orders And Details**](003%20Hard/9908%20customer%20orders%20and%20details.md) — *Hard* (Data Transformation & Analytics)
+- [`[9909]` **Highest Number Of Orders**](002%20Medium/9909%20highest%20number%20of%20orders.md) — *Medium* (Joins & Relational Data)
+- [`[9913]` **Order Details**](001%20Easy/9913%20order%20details.md) — *Easy* (Joins & Relational Data)
+- [`[9915]` **Highest Cost Orders**](001%20Easy/9915%20highest%20cost%20orders.md) — *Easy* (Joins & Relational Data)
+- [`[9924]` **Email Preference Missing**](001%20Easy/9924%20email%20preference%20missing.md) — *Easy* (Aggregations & Grouping)
+- [`[10005]` **Hour Of Highest Gas Expense**](001%20Easy/10005%20hour%20of%20highest%20gas%20expense.md) — *Easy* (Aggregations & Grouping)
+- [`[10006]` **Find The Averag Distance Traveled In Each Hour**](001%20Easy/10006%20find%20the%20averag%20distance%20traveled%20in%20each%20hour.md) — *Easy* (Aggregations & Grouping)
+- [`[10026]` **Aroma-based Winery Search.**](003%20Hard/10026%20aroma%20based%20winery%20search.md) — *Hard* (Aggregations & Grouping)
+- [`[10042]` **Top 3 Wineries In The World**](003%20Hard/10042%20top%203%20wineries%20in%20the%20world.md) — *Hard* (String & Text Processing)
+- [`[10128]` **Abigail Breslin Nominations**](001%20Easy/10128%20abigail%20breslin%20nominations.md) — *Easy* (Date & Time Analytics)
+- [`[10148]` **Find The Top 5 Cities With The Most 5 Star Businesses**](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines.md) — *Hard* (Window Functions & Ranking)
+- [`[10161]` **Ranking Hosts By Beds**](002%20Medium/10161%20ranking%20hosts%20by%20beds.md) — *Medium* (Window Functions & Ranking)
+- [`[10164]` **Total Adwords Earnings**](001%20Easy/10164%20total%20adwords%20earnings.md) — *Easy* (Aggregations & Grouping)
+- [`[10167]` **Total Number Of Housing Units**](001%20Easy/10167%20total%20number%20of%20housing%20units.md) — *Easy* (Date & Time Analytics)
+- [`[10170]` **Gende With Most Doctor Appointments**](001%20Easy/10170%20gende%20with%20most%20doctor%20appointments.md) — *Easy* (Aggregations & Grouping)
+- [`[10172]` **Best Selling Item**](003%20Hard/10172%20best%20selling%20item.md) — *Hard* (Joins & Relational Data)
+- [`[10176]` **Bikes Last Used**](001%20Easy/10176%20bikes%20last%20used.md) — *Easy* (Aggregations & Grouping)
+- [`[10183]` **Total Cost Of Orders**](001%20Easy/10183%20total%20cost%20of%20orders.md) — *Easy* (Joins & Relational Data)
+- [`[10283]` **Find The Top-ranked Songs For The Past 30 Years.**](002%20Medium/10283%20find%20the%20top%20ranked%20songs%20for%20the%20past%2030%20years.md) — *Medium* (Date & Time Analytics)
+- [`[10303]` **Top Percentile Fraud**](003%20Hard/10303%20top%20percentile%20fraud.md) — *Hard* (Window Functions & Ranking)
+- [`[10308]` **Salaries Differences**](001%20Easy/10308%20salaries%20differences.md) — *Easy* (Joins & Relational Data)
+- [`[10310]` **Class Performance**](003%20Hard/10310%20class%20performance.md) — *Hard* (Data Transformation & Analytics)
+- [`[10315]` **Cities With The Most Expensive Homes**](002%20Medium/10315%20cities%20with%20the%20most%20expensive%20homes.md) — *Medium* (Filtering & Conditional Logic)
+- [`[10318]` **New Products**](002%20Medium/10318%20new%20products.md) — *Medium* (Joins & Relational Data)
+- [`[10353]` **Workers With The Highest Salaries**](001%20Easy/10353%20workers%20with%20the%20highest%20salaries.md) — *Easy* (Joins & Relational Data)
+- [`[10354]` **Most Profitable Companies**](003%20Hard/10354%20most%20profitable%20companies.md) — *Hard* (Data Transformation & Analytics)
 
 ### Meta / Facebook (20 Questions)
-- [`[2004]` **Number Of Comments Per User In Past 30 Days**](03_Hard/2004_number_of_comments_per_user_in_past_30_days.md) — *Hard* (Data Transformation & Analytics)
-- [`[2005]` **Share Of Active Users**](03_Hard/2005_share_of_active_users.md) — *Hard* (Aggregations & Grouping)
-- [`[2006]` **Users Activity Per Month Day**](01_Easy/2006_users_activity_per_month_day.md) — *Easy* (Aggregations & Grouping)
-- [`[2007]` **Rank Variance Per Country**](03_Hard/2007_rank_variance_per_country.md) — *Hard* (Filtering & Conditional Logic)
-- [`[2062]` **Questions In Second Quarter**](03_Hard/2062_questions_in_second_quarter.md) — *Hard* (Data Transformation & Analytics)
-- [`[9781]` **Processed Ticket Rate By Type**](02_Medium/9781_processed_ticket_rate_by_type.md) — *Medium* (Joins & Relational Data)
-- [`[9791]` **Views Per Keyword**](03_Hard/9791_views_per_keyword.md) — *Hard* (Data Transformation & Analytics)
-- [`[10046]` **Top 5 States With 5 Star Businesses**](03_Hard/10046_top_5_states_with_5_star_businesses.md) — *Hard* (Window Functions & Ranking)
-- [`[10049]` **Reviews Of Categories**](02_Medium/10049_reviews_of_categories.md) — *Medium* (Aggregations & Grouping)
-- [`[10061]` **Popularity Of Hack**](01_Easy/10061_popularity_of_hack.md) — *Easy* (Date & Time Analytics)
-- [`[10065]` **Find Whether The Number Of Seniors Works At Meta Facebook**](02_Medium/10065_find_whether_the_number_of_seniors_works_at_meta_f.md) — *Medium* (Joins & Relational Data)
-- [`[10087]` **Find All Posts Which Were Reacted To With A Heart**](02_Medium/10087_find_all_posts_which_were_reacted_to_with_a_heart.md) — *Medium* (Joins & Relational Data)
-- [`[10134]` **Spam Posts**](02_Medium/10134_spam_posts.md) — *Medium* (Data Transformation & Analytics)
-- [`[10284]` **Popularity Percentage**](03_Hard/10284_popularity_percentage.md) — *Hard* (Aggregations & Grouping)
-- [`[10285]` **Acceptance Rate By Date**](02_Medium/10285_acceptance_rate_by_date.md) — *Medium* (Joins & Relational Data)
-- [`[10295]` **Most Active Users On Messenger**](03_Hard/10295_most_active_users_on_messenger.md) — *Hard* (Data Transformation & Analytics)
-- [`[10296]` **Meta/facebook Accounts**](02_Medium/10296_meta_facebook_accounts.md) — *Medium* (Aggregations & Grouping)
-- [`[10297]` **Comments Distribution**](03_Hard/10297_comments_distribution.md) — *Hard* (Joins & Relational Data)
-- [`[10352]` **Users By Average Session Time**](03_Hard/10352_users_by_average_session_time.md) — *Hard* (Window Functions & Ranking)
-- [`[10548]` **Top Actor Ratings By Genre**](03_Hard/10548_top_actor_ratings_by_genre.md) — *Hard* (Window Functions & Ranking)
+- [`[2004]` **Number Of Comments Per User In Past 30 Days**](003%20Hard/2004%20number%20of%20comments%20per%20user%20in%20past%2030%20days.md) — *Hard* (Data Transformation & Analytics)
+- [`[2005]` **Share Of Active Users**](003%20Hard/2005%20share%20of%20active%20users.md) — *Hard* (Aggregations & Grouping)
+- [`[2006]` **Users Activity Per Month Day**](001%20Easy/2006%20users%20activity%20per%20month%20day.md) — *Easy* (Aggregations & Grouping)
+- [`[2007]` **Rank Variance Per Country**](003%20Hard/2007%20rank%20variance%20per%20country.md) — *Hard* (Filtering & Conditional Logic)
+- [`[2062]` **Questions In Second Quarter**](003%20Hard/2062%20questions%20in%20second%20quarter.md) — *Hard* (Data Transformation & Analytics)
+- [`[9781]` **Processed Ticket Rate By Type**](002%20Medium/9781%20processed%20ticket%20rate%20by%20type.md) — *Medium* (Joins & Relational Data)
+- [`[9791]` **Views Per Keyword**](003%20Hard/9791%20views%20per%20keyword.md) — *Hard* (Data Transformation & Analytics)
+- [`[10046]` **Top 5 States With 5 Star Businesses**](003%20Hard/10046%20top%205%20states%20with%205%20star%20businesses.md) — *Hard* (Window Functions & Ranking)
+- [`[10049]` **Reviews Of Categories**](002%20Medium/10049%20reviews%20of%20categories.md) — *Medium* (Aggregations & Grouping)
+- [`[10061]` **Popularity Of Hack**](001%20Easy/10061%20popularity%20of%20hack.md) — *Easy* (Date & Time Analytics)
+- [`[10065]` **Find Whether The Number Of Seniors Works At Meta Facebook**](002%20Medium/10065%20find%20whether%20the%20number%20of%20seniors%20works%20at%20meta%20f.md) — *Medium* (Joins & Relational Data)
+- [`[10087]` **Find All Posts Which Were Reacted To With A Heart**](002%20Medium/10087%20find%20all%20posts%20which%20were%20reacted%20to%20with%20a%20heart.md) — *Medium* (Joins & Relational Data)
+- [`[10134]` **Spam Posts**](002%20Medium/10134%20spam%20posts.md) — *Medium* (Data Transformation & Analytics)
+- [`[10284]` **Popularity Percentage**](003%20Hard/10284%20popularity%20percentage.md) — *Hard* (Aggregations & Grouping)
+- [`[10285]` **Acceptance Rate By Date**](002%20Medium/10285%20acceptance%20rate%20by%20date.md) — *Medium* (Joins & Relational Data)
+- [`[10295]` **Most Active Users On Messenger**](003%20Hard/10295%20most%20active%20users%20on%20messenger.md) — *Hard* (Data Transformation & Analytics)
+- [`[10296]` **Meta/facebook Accounts**](002%20Medium/10296%20meta%20facebook%20accounts.md) — *Medium* (Aggregations & Grouping)
+- [`[10297]` **Comments Distribution**](003%20Hard/10297%20comments%20distribution.md) — *Hard* (Joins & Relational Data)
+- [`[10352]` **Users By Average Session Time**](003%20Hard/10352%20users%20by%20average%20session%20time.md) — *Hard* (Window Functions & Ranking)
+- [`[10548]` **Top Actor Ratings By Genre**](003%20Hard/10548%20top%20actor%20ratings%20by%20genre.md) — *Hard* (Window Functions & Ranking)
 
 ### Airbnb (9 Questions)
-- [`[9624]` **Accommodates-to-bed Ratio**](03_Hard/9624_accommodates_to_bed_ratio.md) — *Hard* (Date & Time Analytics)
-- [`[9628]` **Reviews Bins On Reviews Number**](03_Hard/9628_reviews_bins_on_reviews_number.md) — *Hard* (Date & Time Analytics)
-- [`[9632]` **Host Popularity Rental Prices**](02_Medium/9632_host_popularity_rental_prices.md) — *Medium* (Aggregations & Grouping)
-- [`[9633]` **City With Most Amenities**](03_Hard/9633_city_with_most_amenities.md) — *Hard* (Aggregations & Grouping)
-- [`[9636]` **Cheapest Neighborhoods With Real Beds And Internet**](03_Hard/9636_cheapest_neighborhoods_with_real_beds_and_internet.md) — *Hard* (Filtering & Conditional Logic)
-- [`[9642]` **Find The Number Of Unique Properties**](03_Hard/9642_find_the_number_of_unique_properties.md) — *Hard* (Data Transformation & Analytics)
-- [`[10073]` **Favorite Host Nationality**](02_Medium/10073_favorite_host_nationality.md) — *Medium* (Data Transformation & Analytics)
-- [`[10078]` **Matching Similar Hosts And Guests**](02_Medium/10078_matching_similar_hosts_and_guests.md) — *Medium* (Joins & Relational Data)
-- [`[10159]` **Ranking Most Active Guests**](02_Medium/10159_ranking_most_active_guests.md) — *Medium* (Window Functions & Ranking)
+- [`[9624]` **Accommodates-to-bed Ratio**](003%20Hard/9624%20accommodates%20to%20bed%20ratio.md) — *Hard* (Date & Time Analytics)
+- [`[9628]` **Reviews Bins On Reviews Number**](003%20Hard/9628%20reviews%20bins%20on%20reviews%20number.md) — *Hard* (Date & Time Analytics)
+- [`[9632]` **Host Popularity Rental Prices**](002%20Medium/9632%20host%20popularity%20rental%20prices.md) — *Medium* (Aggregations & Grouping)
+- [`[9633]` **City With Most Amenities**](003%20Hard/9633%20city%20with%20most%20amenities.md) — *Hard* (Aggregations & Grouping)
+- [`[9636]` **Cheapest Neighborhoods With Real Beds And Internet**](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet.md) — *Hard* (Filtering & Conditional Logic)
+- [`[9642]` **Find The Number Of Unique Properties**](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties.md) — *Hard* (Data Transformation & Analytics)
+- [`[10073]` **Favorite Host Nationality**](002%20Medium/10073%20favorite%20host%20nationality.md) — *Medium* (Data Transformation & Analytics)
+- [`[10078]` **Matching Similar Hosts And Guests**](002%20Medium/10078%20matching%20similar%20hosts%20and%20guests.md) — *Medium* (Joins & Relational Data)
+- [`[10159]` **Ranking Most Active Guests**](002%20Medium/10159%20ranking%20most%20active%20guests.md) — *Medium* (Window Functions & Ranking)
 
 ### Salesforce (8 Questions)
-- [`[2052]` **User Growth Rate**](03_Hard/2052_user_growth_rate.md) — *Hard* (Data Transformation & Analytics)
-- [`[2053]` **Retention Rate**](03_Hard/2053_retention_rate.md) — *Hard* (Window Functions & Ranking)
-- [`[2054]` **Consecutive Days**](03_Hard/2054_consecutive_days.md) — *Hard* (Window Functions & Ranking)
-- [`[2063]` **Change Of Currency Exchange Rates**](03_Hard/2063_change_of_currency_exchange_rates.md) — *Hard* (Date & Time Analytics)
-- [`[9905]` **Highest Target Under Manager**](01_Easy/9905_highest_target_under_manager.md) — *Easy* (Aggregations & Grouping)
-- [`[10077]` **Income By Title And Gender**](02_Medium/10077_income_by_title_and_gender.md) — *Medium* (Joins & Relational Data)
-- [`[10182]` **Number Of Streets Per Zip Code**](02_Medium/10182_number_of_streets_per_zip_code.md) — *Medium* (Aggregations & Grouping)
-- [`[10319]` **Monthly Percentage Difference**](03_Hard/10319_monthly_percentage_difference.md) — *Hard* (Window Functions & Ranking)
+- [`[2052]` **User Growth Rate**](003%20Hard/2052%20user%20growth%20rate.md) — *Hard* (Data Transformation & Analytics)
+- [`[2053]` **Retention Rate**](003%20Hard/2053%20retention%20rate.md) — *Hard* (Window Functions & Ranking)
+- [`[2054]` **Consecutive Days**](003%20Hard/2054%20consecutive%20days.md) — *Hard* (Window Functions & Ranking)
+- [`[2063]` **Change Of Currency Exchange Rates**](003%20Hard/2063%20change%20of%20currency%20exchange%20rates.md) — *Hard* (Date & Time Analytics)
+- [`[9905]` **Highest Target Under Manager**](001%20Easy/9905%20highest%20target%20under%20manager.md) — *Easy* (Aggregations & Grouping)
+- [`[10077]` **Income By Title And Gender**](002%20Medium/10077%20income%20by%20title%20and%20gender.md) — *Medium* (Joins & Relational Data)
+- [`[10182]` **Number Of Streets Per Zip Code**](002%20Medium/10182%20number%20of%20streets%20per%20zip%20code.md) — *Medium* (Aggregations & Grouping)
+- [`[10319]` **Monthly Percentage Difference**](003%20Hard/10319%20monthly%20percentage%20difference.md) — *Hard* (Window Functions & Ranking)
 
 ### Google (7 Questions)
-- [`[9794]` **Words With Two Vowels**](03_Hard/9794_words_with_two_vowels.md) — *Hard* (Data Transformation & Analytics)
-- [`[9814]` **Counting Instances In Text**](03_Hard/9814_counting_instances_in_text.md) — *Hard* (Aggregations & Grouping)
-- [`[9817]` **Count Occurrences Of Words In Drafts**](02_Medium/9817_count_occurrences_of_words_in_drafts.md) — *Medium* (Date & Time Analytics)
-- [`[9818]` **File Contents Shuffle**](03_Hard/9818_file_contents_shuffle.md) — *Hard* (Data Transformation & Analytics)
-- [`[9823]` **Common Letters**](03_Hard/9823_common_letters.md) — *Hard* (Data Transformation & Analytics)
-- [`[10068]` **User Email Labels**](02_Medium/10068_user_email_labels.md) — *Medium* (Data Transformation & Analytics)
-- [`[10351]` **Activity Rank**](02_Medium/10351_activity_rank.md) — *Medium* (Window Functions & Ranking)
+- [`[9794]` **Words With Two Vowels**](003%20Hard/9794%20words%20with%20two%20vowels.md) — *Hard* (Data Transformation & Analytics)
+- [`[9814]` **Counting Instances In Text**](003%20Hard/9814%20counting%20instances%20in%20text.md) — *Hard* (Aggregations & Grouping)
+- [`[9817]` **Count Occurrences Of Words In Drafts**](002%20Medium/9817%20count%20occurrences%20of%20words%20in%20drafts.md) — *Medium* (Date & Time Analytics)
+- [`[9818]` **File Contents Shuffle**](003%20Hard/9818%20file%20contents%20shuffle.md) — *Hard* (Data Transformation & Analytics)
+- [`[9823]` **Common Letters**](003%20Hard/9823%20common%20letters.md) — *Hard* (Data Transformation & Analytics)
+- [`[10068]` **User Email Labels**](002%20Medium/10068%20user%20email%20labels.md) — *Medium* (Data Transformation & Analytics)
+- [`[10351]` **Activity Rank**](002%20Medium/10351%20activity%20rank.md) — *Medium* (Window Functions & Ranking)
 
 ### Amazon (4 Questions)
-- [`[2057]` **Weight For First Shipment**](03_Hard/2057_weight_for_first_shipment.md) — *Hard* (Date & Time Analytics)
-- [`[2136]` **Customer Tracking**](03_Hard/2136_customer_tracking.md) — *Hard* (Window Functions & Ranking)
-- [`[10322]` **Finding User Purchases**](02_Medium/10322_finding_user_purchases.md) — *Medium* (Window Functions & Ranking)
-- [`[10553]` **Finding Purchases**](02_Medium/10553_finding_purchases.md) — *Medium* (Window Functions & Ranking)
+- [`[2057]` **Weight For First Shipment**](003%20Hard/2057%20weight%20for%20first%20shipment.md) — *Hard* (Date & Time Analytics)
+- [`[2136]` **Customer Tracking**](003%20Hard/2136%20customer%20tracking.md) — *Hard* (Window Functions & Ranking)
+- [`[10322]` **Finding User Purchases**](002%20Medium/10322%20finding%20user%20purchases.md) — *Medium* (Window Functions & Ranking)
+- [`[10553]` **Finding Purchases**](002%20Medium/10553%20finding%20purchases.md) — *Medium* (Window Functions & Ranking)
 
 ### Lyft (3 Questions)
-- [`[2079]` **City With Most Customers**](03_Hard/2079_city_with_most_customers.md) — *Hard* (Filtering & Conditional Logic)
-- [`[10004]` **Find All Lyft Rides Which Happened On Rainy Days Before Noon**](01_Easy/10004_find_all_lyft_rides_which_happened_on_rainy_days_b.md) — *Easy* (Date & Time Analytics)
-- [`[10324]` **Distances Traveled**](03_Hard/10324_distances_traveled.md) — *Hard* (Data Transformation & Analytics)
+- [`[2079]` **City With Most Customers**](003%20Hard/2079%20city%20with%20most%20customers.md) — *Hard* (Filtering & Conditional Logic)
+- [`[10004]` **Find All Lyft Rides Which Happened On Rainy Days Before Noon**](001%20Easy/10004%20find%20all%20lyft%20rides%20which%20happened%20on%20rainy%20days%20b.md) — *Easy* (Date & Time Analytics)
+- [`[10324]` **Distances Traveled**](003%20Hard/10324%20distances%20traveled.md) — *Hard* (Data Transformation & Analytics)
 
 ### Microsoft (3 Questions)
-- [`[10299]` **Finding Updated Records**](01_Easy/10299_finding_updated_records.md) — *Easy* (Window Functions & Ranking)
-- [`[10300]` **Premium Vs Freemium**](02_Medium/10300_premium_vs_freemium.md) — *Medium* (Joins & Relational Data)
-- [`[10301]` **Expensive Projects**](03_Hard/10301_expensive_projects.md) — *Hard* (Data Transformation & Analytics)
+- [`[10299]` **Finding Updated Records**](001%20Easy/10299%20finding%20updated%20records.md) — *Easy* (Window Functions & Ranking)
+- [`[10300]` **Premium Vs Freemium**](002%20Medium/10300%20premium%20vs%20freemium.md) — *Medium* (Joins & Relational Data)
+- [`[10301]` **Expensive Projects**](003%20Hard/10301%20expensive%20projects.md) — *Hard* (Data Transformation & Analytics)
 
 ### DoorDash (2 Questions)
-- [`[2035]` **Avg Order Cost During Rush Hours**](03_Hard/2035_avg_order_cost_during_rush_hours.md) — *Hard* (Date & Time Analytics)
-- [`[2036]` **Lowest Revenue Generated Restaurants**](03_Hard/2036_lowest_revenue_generated_restaurants.md) — *Hard* (Filtering & Conditional Logic)
+- [`[2035]` **Avg Order Cost During Rush Hours**](003%20Hard/2035%20avg%20order%20cost%20during%20rush%20hours.md) — *Hard* (Date & Time Analytics)
+- [`[2036]` **Lowest Revenue Generated Restaurants**](003%20Hard/2036%20lowest%20revenue%20generated%20restaurants.md) — *Hard* (Filtering & Conditional Logic)
 
 ### Uber (2 Questions)
-- [`[2049]` **Total Order Per Status Per Service**](03_Hard/2049_total_order_per_status_per_service.md) — *Hard* (Data Transformation & Analytics)
-- [`[10302]` **Distance Per Dollar**](03_Hard/10302_distance_per_dollar.md) — *Hard* (Date & Time Analytics)
+- [`[2049]` **Total Order Per Status Per Service**](003%20Hard/2049%20total%20order%20per%20status%20per%20service.md) — *Hard* (Data Transformation & Analytics)
+- [`[10302]` **Distance Per Dollar**](003%20Hard/10302%20distance%20per%20dollar.md) — *Hard* (Date & Time Analytics)
 
 ### LinkedIn (2 Questions)
-- [`[2055]` **Average Customers Per City**](03_Hard/2055_average_customers_per_city.md) — *Hard* (Data Transformation & Analytics)
-- [`[10304]` **Risky Projects**](03_Hard/10304_risky_projects.md) — *Hard* (Data Transformation & Analytics)
+- [`[2055]` **Average Customers Per City**](003%20Hard/2055%20average%20customers%20per%20city.md) — *Hard* (Data Transformation & Analytics)
+- [`[10304]` **Risky Projects**](003%20Hard/10304%20risky%20projects.md) — *Hard* (Data Transformation & Analytics)
 
 ### Netflix (2 Questions)
-- [`[2163]` **Sorting Movies By Duration Time**](02_Medium/2163_sorting_movies_by_duration_time.md) — *Medium* (Date & Time Analytics)
-- [`[10171]` **Find The Genre Of The Person With The Most Number Of Oscar Winnings**](03_Hard/10171_find_the_genre_of_the_person_with_the_most_number_.md) — *Hard* (Joins & Relational Data)
+- [`[2163]` **Sorting Movies By Duration Time**](002%20Medium/2163%20sorting%20movies%20by%20duration%20time.md) — *Medium* (Date & Time Analytics)
+- [`[10171]` **Find The Genre Of The Person With The Most Number Of Oscar Winnings**](003%20Hard/10171%20find%20the%20genre%20of%20the%20person%20with%20the%20most%20number%20.md) — *Hard* (Joins & Relational Data)
 
 ### City of Los Angeles (2 Questions)
-- [`[10090]` **Find The Percentage Of Shipable Orders**](02_Medium/10090_find_the_percentage_of_shipable_orders.md) — *Medium* (Window Functions & Ranking)
-- [`[10142]` **No Order Customers**](02_Medium/10142_no_order_customers.md) — *Medium* (Joins & Relational Data)
+- [`[10090]` **Find The Percentage Of Shipable Orders**](002%20Medium/10090%20find%20the%20percentage%20of%20shipable%20orders.md) — *Medium* (Window Functions & Ranking)
+- [`[10142]` **No Order Customers**](002%20Medium/10142%20no%20order%20customers.md) — *Medium* (Joins & Relational Data)
 
 ### ESPN (1 Questions)
-- [`[9942]` **Largest Olympics**](03_Hard/9942_largest_olympics.md) — *Hard* (Aggregations & Grouping)
+- [`[9942]` **Largest Olympics**](003%20Hard/9942%20largest%20olympics.md) — *Hard* (Aggregations & Grouping)
 
 ### Yelp (1 Questions)
-- [`[10060]` **Top Cool Votes**](02_Medium/10060_top_cool_votes.md) — *Medium* (Data Transformation & Analytics)
+- [`[10060]` **Top Cool Votes**](002%20Medium/10060%20top%20cool%20votes.md) — *Medium* (Data Transformation & Analytics)
 
 </details>
 
@@ -236,157 +236,157 @@ Essential reading for senior data engineering technical rounds:
 
 
 ### Joins & Relational Data (33 Questions)
-- [`[2003]` **Recent Refinance Submissions**](03_Hard/2003_recent_refinance_submissions.md) — *Hard* (Tech Industry)
-- [`[2029]` **Most Popular Client For Calls**](03_Hard/2029_most_popular_client_for_calls.md) — *Hard* (Tech Industry)
-- [`[2032]` **Signups By Billing Cycle**](02_Medium/2032_signups_by_billing_cycle.md) — *Medium* (Tech Industry)
-- [`[2039]` **Products Report Summary**](02_Medium/2039_products_report_summary.md) — *Medium* (Tech Industry)
-- [`[2097]` **Premium Accounts**](02_Medium/2097_premium_accounts.md) — *Medium* (Tech Industry)
-- [`[2099]` **Election Results**](02_Medium/2099_election_results.md) — *Medium* (Tech Industry)
-- [`[2104]` **User With Most Approved Flags**](02_Medium/2104_user_with_most_approved_flags.md) — *Medium* (Tech Industry)
-- [`[2125]` **Process A Refund**](02_Medium/2125_process_a_refund.md) — *Medium* (Tech Industry)
-- [`[2150]` **Customers Who Purchased The Same Product**](02_Medium/2150_customers_who_purchased_the_same_product.md) — *Medium* (Tech Industry)
-- [`[2160]` **Oregon's Prior Month's Sales**](01_Easy/2160_oregon_s_prior_month_s_sales.md) — *Easy* (Tech Industry)
-- [`[9669]` **Count The Number Of Speakers Per Each Language**](01_Easy/9669_count_the_number_of_speakers_per_each_language.md) — *Easy* (Tech Industry)
-- [`[9781]` **Processed Ticket Rate By Type**](02_Medium/9781_processed_ticket_rate_by_type.md) — *Medium* (Meta / Facebook)
-- [`[9845]` **April Admin Employees**](01_Easy/9845_april_admin_employees.md) — *Easy* (Tech Industry)
-- [`[9847]` **Workers By Department Since April**](01_Easy/9847_workers_by_department_since_april.md) — *Easy* (Tech Industry)
-- [`[9881]` **Titanic Survivors And Non-survivors**](02_Medium/9881_titanic_survivors_and_non_survivors.md) — *Medium* (Tech Industry)
-- [`[9897]` **Highest Salary In Department**](03_Hard/9897_highest_salary_in_department.md) — *Hard* (Tech Industry)
-- [`[9909]` **Highest Number Of Orders**](02_Medium/9909_highest_number_of_orders.md) — *Medium* (Tech Industry)
-- [`[9913]` **Order Details**](01_Easy/9913_order_details.md) — *Easy* (Tech Industry)
-- [`[9915]` **Highest Cost Orders**](01_Easy/9915_highest_cost_orders.md) — *Easy* (Tech Industry)
-- [`[10065]` **Find Whether The Number Of Seniors Works At Meta Facebook**](02_Medium/10065_find_whether_the_number_of_seniors_works_at_meta_f.md) — *Medium* (Meta / Facebook)
-- [`[10077]` **Income By Title And Gender**](02_Medium/10077_income_by_title_and_gender.md) — *Medium* (Salesforce)
-- [`[10078]` **Matching Similar Hosts And Guests**](02_Medium/10078_matching_similar_hosts_and_guests.md) — *Medium* (Airbnb)
-- [`[10087]` **Find All Posts Which Were Reacted To With A Heart**](02_Medium/10087_find_all_posts_which_were_reacted_to_with_a_heart.md) — *Medium* (Meta / Facebook)
-- [`[10142]` **No Order Customers**](02_Medium/10142_no_order_customers.md) — *Medium* (City of Los Angeles)
-- [`[10171]` **Find The Genre Of The Person With The Most Number Of Oscar Winnings**](03_Hard/10171_find_the_genre_of_the_person_with_the_most_number_.md) — *Hard* (Netflix)
-- [`[10172]` **Best Selling Item**](03_Hard/10172_best_selling_item.md) — *Hard* (Tech Industry)
-- [`[10183]` **Total Cost Of Orders**](01_Easy/10183_total_cost_of_orders.md) — *Easy* (Tech Industry)
-- [`[10285]` **Acceptance Rate By Date**](02_Medium/10285_acceptance_rate_by_date.md) — *Medium* (Meta / Facebook)
-- [`[10297]` **Comments Distribution**](03_Hard/10297_comments_distribution.md) — *Hard* (Meta / Facebook)
-- [`[10300]` **Premium Vs Freemium**](02_Medium/10300_premium_vs_freemium.md) — *Medium* (Microsoft)
-- [`[10308]` **Salaries Differences**](01_Easy/10308_salaries_differences.md) — *Easy* (Tech Industry)
-- [`[10318]` **New Products**](02_Medium/10318_new_products.md) — *Medium* (Tech Industry)
-- [`[10353]` **Workers With The Highest Salaries**](01_Easy/10353_workers_with_the_highest_salaries.md) — *Easy* (Tech Industry)
+- [`[2003]` **Recent Refinance Submissions**](003%20Hard/2003%20recent%20refinance%20submissions.md) — *Hard* (Tech Industry)
+- [`[2029]` **Most Popular Client For Calls**](003%20Hard/2029%20most%20popular%20client%20for%20calls.md) — *Hard* (Tech Industry)
+- [`[2032]` **Signups By Billing Cycle**](002%20Medium/2032%20signups%20by%20billing%20cycle.md) — *Medium* (Tech Industry)
+- [`[2039]` **Products Report Summary**](002%20Medium/2039%20products%20report%20summary.md) — *Medium* (Tech Industry)
+- [`[2097]` **Premium Accounts**](002%20Medium/2097%20premium%20accounts.md) — *Medium* (Tech Industry)
+- [`[2099]` **Election Results**](002%20Medium/2099%20election%20results.md) — *Medium* (Tech Industry)
+- [`[2104]` **User With Most Approved Flags**](002%20Medium/2104%20user%20with%20most%20approved%20flags.md) — *Medium* (Tech Industry)
+- [`[2125]` **Process A Refund**](002%20Medium/2125%20process%20a%20refund.md) — *Medium* (Tech Industry)
+- [`[2150]` **Customers Who Purchased The Same Product**](002%20Medium/2150%20customers%20who%20purchased%20the%20same%20product.md) — *Medium* (Tech Industry)
+- [`[2160]` **Oregon's Prior Month's Sales**](001%20Easy/2160%20oregon%20s%20prior%20month%20s%20sales.md) — *Easy* (Tech Industry)
+- [`[9669]` **Count The Number Of Speakers Per Each Language**](001%20Easy/9669%20count%20the%20number%20of%20speakers%20per%20each%20language.md) — *Easy* (Tech Industry)
+- [`[9781]` **Processed Ticket Rate By Type**](002%20Medium/9781%20processed%20ticket%20rate%20by%20type.md) — *Medium* (Meta / Facebook)
+- [`[9845]` **April Admin Employees**](001%20Easy/9845%20april%20admin%20employees.md) — *Easy* (Tech Industry)
+- [`[9847]` **Workers By Department Since April**](001%20Easy/9847%20workers%20by%20department%20since%20april.md) — *Easy* (Tech Industry)
+- [`[9881]` **Titanic Survivors And Non-survivors**](002%20Medium/9881%20titanic%20survivors%20and%20non%20survivors.md) — *Medium* (Tech Industry)
+- [`[9897]` **Highest Salary In Department**](003%20Hard/9897%20highest%20salary%20in%20department.md) — *Hard* (Tech Industry)
+- [`[9909]` **Highest Number Of Orders**](002%20Medium/9909%20highest%20number%20of%20orders.md) — *Medium* (Tech Industry)
+- [`[9913]` **Order Details**](001%20Easy/9913%20order%20details.md) — *Easy* (Tech Industry)
+- [`[9915]` **Highest Cost Orders**](001%20Easy/9915%20highest%20cost%20orders.md) — *Easy* (Tech Industry)
+- [`[10065]` **Find Whether The Number Of Seniors Works At Meta Facebook**](002%20Medium/10065%20find%20whether%20the%20number%20of%20seniors%20works%20at%20meta%20f.md) — *Medium* (Meta / Facebook)
+- [`[10077]` **Income By Title And Gender**](002%20Medium/10077%20income%20by%20title%20and%20gender.md) — *Medium* (Salesforce)
+- [`[10078]` **Matching Similar Hosts And Guests**](002%20Medium/10078%20matching%20similar%20hosts%20and%20guests.md) — *Medium* (Airbnb)
+- [`[10087]` **Find All Posts Which Were Reacted To With A Heart**](002%20Medium/10087%20find%20all%20posts%20which%20were%20reacted%20to%20with%20a%20heart.md) — *Medium* (Meta / Facebook)
+- [`[10142]` **No Order Customers**](002%20Medium/10142%20no%20order%20customers.md) — *Medium* (City of Los Angeles)
+- [`[10171]` **Find The Genre Of The Person With The Most Number Of Oscar Winnings**](003%20Hard/10171%20find%20the%20genre%20of%20the%20person%20with%20the%20most%20number%20.md) — *Hard* (Netflix)
+- [`[10172]` **Best Selling Item**](003%20Hard/10172%20best%20selling%20item.md) — *Hard* (Tech Industry)
+- [`[10183]` **Total Cost Of Orders**](001%20Easy/10183%20total%20cost%20of%20orders.md) — *Easy* (Tech Industry)
+- [`[10285]` **Acceptance Rate By Date**](002%20Medium/10285%20acceptance%20rate%20by%20date.md) — *Medium* (Meta / Facebook)
+- [`[10297]` **Comments Distribution**](003%20Hard/10297%20comments%20distribution.md) — *Hard* (Meta / Facebook)
+- [`[10300]` **Premium Vs Freemium**](002%20Medium/10300%20premium%20vs%20freemium.md) — *Medium* (Microsoft)
+- [`[10308]` **Salaries Differences**](001%20Easy/10308%20salaries%20differences.md) — *Easy* (Tech Industry)
+- [`[10318]` **New Products**](002%20Medium/10318%20new%20products.md) — *Medium* (Tech Industry)
+- [`[10353]` **Workers With The Highest Salaries**](001%20Easy/10353%20workers%20with%20the%20highest%20salaries.md) — *Easy* (Tech Industry)
 
 ### Aggregations & Grouping (33 Questions)
-- [`[2005]` **Share Of Active Users**](03_Hard/2005_share_of_active_users.md) — *Hard* (Meta / Facebook)
-- [`[2006]` **Users Activity Per Month Day**](01_Easy/2006_users_activity_per_month_day.md) — *Easy* (Meta / Facebook)
-- [`[2024]` **Unique Users Per Client Per Month**](01_Easy/2024_unique_users_per_client_per_month.md) — *Easy* (Tech Industry)
-- [`[2050]` **Daily Active Users**](01_Easy/2050_daily_active_users.md) — *Easy* (Tech Industry)
-- [`[2051]` **Monthly Active Users**](02_Medium/2051_monthly_active_users.md) — *Medium* (Tech Industry)
-- [`[2072]` **Active Users Per Platform**](01_Easy/2072_active_users_per_platform.md) — *Easy* (Tech Industry)
-- [`[2102]` **Flags Per Video**](02_Medium/2102_flags_per_video.md) — *Medium* (Tech Industry)
-- [`[2126]` **Account Registrations**](02_Medium/2126_account_registrations.md) — *Medium* (Tech Industry)
-- [`[9613]` **Find The Date With The Highest Opening Stock Price**](02_Medium/9613_find_the_date_with_the_highest_opening_stock_price.md) — *Medium* (Tech Industry)
-- [`[9614]` **Find The Average Difference Between Booking And Check-in Dates**](01_Easy/9614_find_the_average_difference_between_booking_and_ch.md) — *Easy* (Tech Industry)
-- [`[9615]` **Solo Apartment Search**](01_Easy/9615_solo_apartment_search.md) — *Easy* (Tech Industry)
-- [`[9632]` **Host Popularity Rental Prices**](02_Medium/9632_host_popularity_rental_prices.md) — *Medium* (Airbnb)
-- [`[9633]` **City With Most Amenities**](03_Hard/9633_city_with_most_amenities.md) — *Hard* (Airbnb)
-- [`[9653]` **Macbookpro User Event Count**](01_Easy/9653_macbookpro_user_event_count.md) — *Easy* (Tech Industry)
-- [`[9712]` **Find The First And Last Times The Maximum Score Was Awarded**](02_Medium/9712_find_the_first_and_last_times_the_maximum_score_wa.md) — *Medium* (Tech Industry)
-- [`[9762]` **Find The Day Of The Week That Most People Check In**](02_Medium/9762_find_the_day_of_the_week_that_most_people_check_in.md) — *Medium* (Tech Industry)
-- [`[9782]` **Customer Revenue In March**](02_Medium/9782_customer_revenue_in_march.md) — *Medium* (Tech Industry)
-- [`[9814]` **Counting Instances In Text**](03_Hard/9814_counting_instances_in_text.md) — *Hard* (Google)
-- [`[9870]` **Highest Salary**](02_Medium/9870_highest_salary.md) — *Medium* (Tech Industry)
-- [`[9895]` **Duplicate Emails**](01_Easy/9895_duplicate_emails.md) — *Easy* (Tech Industry)
-- [`[9905]` **Highest Target Under Manager**](01_Easy/9905_highest_target_under_manager.md) — *Easy* (Salesforce)
-- [`[9924]` **Email Preference Missing**](01_Easy/9924_email_preference_missing.md) — *Easy* (Tech Industry)
-- [`[9942]` **Largest Olympics**](03_Hard/9942_largest_olympics.md) — *Hard* (ESPN)
-- [`[10005]` **Hour Of Highest Gas Expense**](01_Easy/10005_hour_of_highest_gas_expense.md) — *Easy* (Tech Industry)
-- [`[10006]` **Find The Averag Distance Traveled In Each Hour**](01_Easy/10006_find_the_averag_distance_traveled_in_each_hour.md) — *Easy* (Tech Industry)
-- [`[10026]` **Aroma-based Winery Search.**](03_Hard/10026_aroma_based_winery_search.md) — *Hard* (Tech Industry)
-- [`[10049]` **Reviews Of Categories**](02_Medium/10049_reviews_of_categories.md) — *Medium* (Meta / Facebook)
-- [`[10164]` **Total Adwords Earnings**](01_Easy/10164_total_adwords_earnings.md) — *Easy* (Tech Industry)
-- [`[10170]` **Gende With Most Doctor Appointments**](01_Easy/10170_gende_with_most_doctor_appointments.md) — *Easy* (Tech Industry)
-- [`[10176]` **Bikes Last Used**](01_Easy/10176_bikes_last_used.md) — *Easy* (Tech Industry)
-- [`[10182]` **Number Of Streets Per Zip Code**](02_Medium/10182_number_of_streets_per_zip_code.md) — *Medium* (Salesforce)
-- [`[10284]` **Popularity Percentage**](03_Hard/10284_popularity_percentage.md) — *Hard* (Meta / Facebook)
-- [`[10296]` **Meta/facebook Accounts**](02_Medium/10296_meta_facebook_accounts.md) — *Medium* (Meta / Facebook)
+- [`[2005]` **Share Of Active Users**](003%20Hard/2005%20share%20of%20active%20users.md) — *Hard* (Meta / Facebook)
+- [`[2006]` **Users Activity Per Month Day**](001%20Easy/2006%20users%20activity%20per%20month%20day.md) — *Easy* (Meta / Facebook)
+- [`[2024]` **Unique Users Per Client Per Month**](001%20Easy/2024%20unique%20users%20per%20client%20per%20month.md) — *Easy* (Tech Industry)
+- [`[2050]` **Daily Active Users**](001%20Easy/2050%20daily%20active%20users.md) — *Easy* (Tech Industry)
+- [`[2051]` **Monthly Active Users**](002%20Medium/2051%20monthly%20active%20users.md) — *Medium* (Tech Industry)
+- [`[2072]` **Active Users Per Platform**](001%20Easy/2072%20active%20users%20per%20platform.md) — *Easy* (Tech Industry)
+- [`[2102]` **Flags Per Video**](002%20Medium/2102%20flags%20per%20video.md) — *Medium* (Tech Industry)
+- [`[2126]` **Account Registrations**](002%20Medium/2126%20account%20registrations.md) — *Medium* (Tech Industry)
+- [`[9613]` **Find The Date With The Highest Opening Stock Price**](002%20Medium/9613%20find%20the%20date%20with%20the%20highest%20opening%20stock%20price.md) — *Medium* (Tech Industry)
+- [`[9614]` **Find The Average Difference Between Booking And Check-in Dates**](001%20Easy/9614%20find%20the%20average%20difference%20between%20booking%20and%20ch.md) — *Easy* (Tech Industry)
+- [`[9615]` **Solo Apartment Search**](001%20Easy/9615%20solo%20apartment%20search.md) — *Easy* (Tech Industry)
+- [`[9632]` **Host Popularity Rental Prices**](002%20Medium/9632%20host%20popularity%20rental%20prices.md) — *Medium* (Airbnb)
+- [`[9633]` **City With Most Amenities**](003%20Hard/9633%20city%20with%20most%20amenities.md) — *Hard* (Airbnb)
+- [`[9653]` **Macbookpro User Event Count**](001%20Easy/9653%20macbookpro%20user%20event%20count.md) — *Easy* (Tech Industry)
+- [`[9712]` **Find The First And Last Times The Maximum Score Was Awarded**](002%20Medium/9712%20find%20the%20first%20and%20last%20times%20the%20maximum%20score%20wa.md) — *Medium* (Tech Industry)
+- [`[9762]` **Find The Day Of The Week That Most People Check In**](002%20Medium/9762%20find%20the%20day%20of%20the%20week%20that%20most%20people%20check%20in.md) — *Medium* (Tech Industry)
+- [`[9782]` **Customer Revenue In March**](002%20Medium/9782%20customer%20revenue%20in%20march.md) — *Medium* (Tech Industry)
+- [`[9814]` **Counting Instances In Text**](003%20Hard/9814%20counting%20instances%20in%20text.md) — *Hard* (Google)
+- [`[9870]` **Highest Salary**](002%20Medium/9870%20highest%20salary.md) — *Medium* (Tech Industry)
+- [`[9895]` **Duplicate Emails**](001%20Easy/9895%20duplicate%20emails.md) — *Easy* (Tech Industry)
+- [`[9905]` **Highest Target Under Manager**](001%20Easy/9905%20highest%20target%20under%20manager.md) — *Easy* (Salesforce)
+- [`[9924]` **Email Preference Missing**](001%20Easy/9924%20email%20preference%20missing.md) — *Easy* (Tech Industry)
+- [`[9942]` **Largest Olympics**](003%20Hard/9942%20largest%20olympics.md) — *Hard* (ESPN)
+- [`[10005]` **Hour Of Highest Gas Expense**](001%20Easy/10005%20hour%20of%20highest%20gas%20expense.md) — *Easy* (Tech Industry)
+- [`[10006]` **Find The Averag Distance Traveled In Each Hour**](001%20Easy/10006%20find%20the%20averag%20distance%20traveled%20in%20each%20hour.md) — *Easy* (Tech Industry)
+- [`[10026]` **Aroma-based Winery Search.**](003%20Hard/10026%20aroma%20based%20winery%20search.md) — *Hard* (Tech Industry)
+- [`[10049]` **Reviews Of Categories**](002%20Medium/10049%20reviews%20of%20categories.md) — *Medium* (Meta / Facebook)
+- [`[10164]` **Total Adwords Earnings**](001%20Easy/10164%20total%20adwords%20earnings.md) — *Easy* (Tech Industry)
+- [`[10170]` **Gende With Most Doctor Appointments**](001%20Easy/10170%20gende%20with%20most%20doctor%20appointments.md) — *Easy* (Tech Industry)
+- [`[10176]` **Bikes Last Used**](001%20Easy/10176%20bikes%20last%20used.md) — *Easy* (Tech Industry)
+- [`[10182]` **Number Of Streets Per Zip Code**](002%20Medium/10182%20number%20of%20streets%20per%20zip%20code.md) — *Medium* (Salesforce)
+- [`[10284]` **Popularity Percentage**](003%20Hard/10284%20popularity%20percentage.md) — *Hard* (Meta / Facebook)
+- [`[10296]` **Meta/facebook Accounts**](002%20Medium/10296%20meta%20facebook%20accounts.md) — *Medium* (Meta / Facebook)
 
 ### Data Transformation & Analytics (31 Questions)
-- [`[2000]` **Variable Vs Fixed Rates**](03_Hard/2000_variable_vs_fixed_rates.md) — *Hard* (Tech Industry)
-- [`[2002]` **Submission Types**](03_Hard/2002_submission_types.md) — *Hard* (Tech Industry)
-- [`[2004]` **Number Of Comments Per User In Past 30 Days**](03_Hard/2004_number_of_comments_per_user_in_past_30_days.md) — *Hard* (Meta / Facebook)
-- [`[2012]` **Viewers Turned Streamers**](03_Hard/2012_viewers_turned_streamers.md) — *Hard* (Tech Industry)
-- [`[2019]` **Top 2 Users With Most Calls**](03_Hard/2019_top_2_users_with_most_calls.md) — *Hard* (Tech Industry)
-- [`[2033]` **Find The Most Profitable Location**](03_Hard/2033_find_the_most_profitable_location.md) — *Hard* (Tech Industry)
-- [`[2049]` **Total Order Per Status Per Service**](03_Hard/2049_total_order_per_status_per_service.md) — *Hard* (Uber)
-- [`[2052]` **User Growth Rate**](03_Hard/2052_user_growth_rate.md) — *Hard* (Salesforce)
-- [`[2055]` **Average Customers Per City**](03_Hard/2055_average_customers_per_city.md) — *Hard* (LinkedIn)
-- [`[2060]` **Manager Of The Largest Department**](03_Hard/2060_manager_of_the_largest_department.md) — *Hard* (Tech Industry)
-- [`[2062]` **Questions In Second Quarter**](03_Hard/2062_questions_in_second_quarter.md) — *Hard* (Meta / Facebook)
-- [`[2075]` **Homework Results**](03_Hard/2075_homework_results.md) — *Hard* (Tech Industry)
-- [`[9642]` **Find The Number Of Unique Properties**](03_Hard/9642_find_the_number_of_unique_properties.md) — *Hard* (Airbnb)
-- [`[9672]` **Count The Unique Origin Airports**](01_Easy/9672_count_the_unique_origin_airports.md) — *Easy* (Tech Industry)
-- [`[9680]` **Most Profitable Companies**](03_Hard/9680_most_profitable_companies.md) — *Hard* (Tech Industry)
-- [`[9791]` **Views Per Keyword**](03_Hard/9791_views_per_keyword.md) — *Hard* (Meta / Facebook)
-- [`[9794]` **Words With Two Vowels**](03_Hard/9794_words_with_two_vowels.md) — *Hard* (Google)
-- [`[9818]` **File Contents Shuffle**](03_Hard/9818_file_contents_shuffle.md) — *Hard* (Google)
-- [`[9823]` **Common Letters**](03_Hard/9823_common_letters.md) — *Hard* (Google)
-- [`[9900]` **Median Salary**](03_Hard/9900_median_salary.md) — *Hard* (Tech Industry)
-- [`[9908]` **Customer Orders And Details**](03_Hard/9908_customer_orders_and_details.md) — *Hard* (Tech Industry)
-- [`[10060]` **Top Cool Votes**](02_Medium/10060_top_cool_votes.md) — *Medium* (Yelp)
-- [`[10068]` **User Email Labels**](02_Medium/10068_user_email_labels.md) — *Medium* (Google)
-- [`[10073]` **Favorite Host Nationality**](02_Medium/10073_favorite_host_nationality.md) — *Medium* (Airbnb)
-- [`[10134]` **Spam Posts**](02_Medium/10134_spam_posts.md) — *Medium* (Meta / Facebook)
-- [`[10295]` **Most Active Users On Messenger**](03_Hard/10295_most_active_users_on_messenger.md) — *Hard* (Meta / Facebook)
-- [`[10301]` **Expensive Projects**](03_Hard/10301_expensive_projects.md) — *Hard* (Microsoft)
-- [`[10304]` **Risky Projects**](03_Hard/10304_risky_projects.md) — *Hard* (LinkedIn)
-- [`[10310]` **Class Performance**](03_Hard/10310_class_performance.md) — *Hard* (Tech Industry)
-- [`[10324]` **Distances Traveled**](03_Hard/10324_distances_traveled.md) — *Hard* (Lyft)
-- [`[10354]` **Most Profitable Companies**](03_Hard/10354_most_profitable_companies.md) — *Hard* (Tech Industry)
+- [`[2000]` **Variable Vs Fixed Rates**](003%20Hard/2000%20variable%20vs%20fixed%20rates.md) — *Hard* (Tech Industry)
+- [`[2002]` **Submission Types**](003%20Hard/2002%20submission%20types.md) — *Hard* (Tech Industry)
+- [`[2004]` **Number Of Comments Per User In Past 30 Days**](003%20Hard/2004%20number%20of%20comments%20per%20user%20in%20past%2030%20days.md) — *Hard* (Meta / Facebook)
+- [`[2012]` **Viewers Turned Streamers**](003%20Hard/2012%20viewers%20turned%20streamers.md) — *Hard* (Tech Industry)
+- [`[2019]` **Top 2 Users With Most Calls**](003%20Hard/2019%20top%202%20users%20with%20most%20calls.md) — *Hard* (Tech Industry)
+- [`[2033]` **Find The Most Profitable Location**](003%20Hard/2033%20find%20the%20most%20profitable%20location.md) — *Hard* (Tech Industry)
+- [`[2049]` **Total Order Per Status Per Service**](003%20Hard/2049%20total%20order%20per%20status%20per%20service.md) — *Hard* (Uber)
+- [`[2052]` **User Growth Rate**](003%20Hard/2052%20user%20growth%20rate.md) — *Hard* (Salesforce)
+- [`[2055]` **Average Customers Per City**](003%20Hard/2055%20average%20customers%20per%20city.md) — *Hard* (LinkedIn)
+- [`[2060]` **Manager Of The Largest Department**](003%20Hard/2060%20manager%20of%20the%20largest%20department.md) — *Hard* (Tech Industry)
+- [`[2062]` **Questions In Second Quarter**](003%20Hard/2062%20questions%20in%20second%20quarter.md) — *Hard* (Meta / Facebook)
+- [`[2075]` **Homework Results**](003%20Hard/2075%20homework%20results.md) — *Hard* (Tech Industry)
+- [`[9642]` **Find The Number Of Unique Properties**](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties.md) — *Hard* (Airbnb)
+- [`[9672]` **Count The Unique Origin Airports**](001%20Easy/9672%20count%20the%20unique%20origin%20airports.md) — *Easy* (Tech Industry)
+- [`[9680]` **Most Profitable Companies**](003%20Hard/9680%20most%20profitable%20companies.md) — *Hard* (Tech Industry)
+- [`[9791]` **Views Per Keyword**](003%20Hard/9791%20views%20per%20keyword.md) — *Hard* (Meta / Facebook)
+- [`[9794]` **Words With Two Vowels**](003%20Hard/9794%20words%20with%20two%20vowels.md) — *Hard* (Google)
+- [`[9818]` **File Contents Shuffle**](003%20Hard/9818%20file%20contents%20shuffle.md) — *Hard* (Google)
+- [`[9823]` **Common Letters**](003%20Hard/9823%20common%20letters.md) — *Hard* (Google)
+- [`[9900]` **Median Salary**](003%20Hard/9900%20median%20salary.md) — *Hard* (Tech Industry)
+- [`[9908]` **Customer Orders And Details**](003%20Hard/9908%20customer%20orders%20and%20details.md) — *Hard* (Tech Industry)
+- [`[10060]` **Top Cool Votes**](002%20Medium/10060%20top%20cool%20votes.md) — *Medium* (Yelp)
+- [`[10068]` **User Email Labels**](002%20Medium/10068%20user%20email%20labels.md) — *Medium* (Google)
+- [`[10073]` **Favorite Host Nationality**](002%20Medium/10073%20favorite%20host%20nationality.md) — *Medium* (Airbnb)
+- [`[10134]` **Spam Posts**](002%20Medium/10134%20spam%20posts.md) — *Medium* (Meta / Facebook)
+- [`[10295]` **Most Active Users On Messenger**](003%20Hard/10295%20most%20active%20users%20on%20messenger.md) — *Hard* (Meta / Facebook)
+- [`[10301]` **Expensive Projects**](003%20Hard/10301%20expensive%20projects.md) — *Hard* (Microsoft)
+- [`[10304]` **Risky Projects**](003%20Hard/10304%20risky%20projects.md) — *Hard* (LinkedIn)
+- [`[10310]` **Class Performance**](003%20Hard/10310%20class%20performance.md) — *Hard* (Tech Industry)
+- [`[10324]` **Distances Traveled**](003%20Hard/10324%20distances%20traveled.md) — *Hard* (Lyft)
+- [`[10354]` **Most Profitable Companies**](003%20Hard/10354%20most%20profitable%20companies.md) — *Hard* (Tech Industry)
 
 ### Window Functions & Ranking (19 Questions)
-- [`[2001]` **Share Of Loan Balance**](01_Easy/2001_share_of_loan_balance.md) — *Easy* (Tech Industry)
-- [`[2053]` **Retention Rate**](03_Hard/2053_retention_rate.md) — *Hard* (Salesforce)
-- [`[2054]` **Consecutive Days**](03_Hard/2054_consecutive_days.md) — *Hard* (Salesforce)
-- [`[2058]` **Total Shipment Weight**](01_Easy/2058_total_shipment_weight.md) — *Easy* (Tech Industry)
-- [`[2136]` **Customer Tracking**](03_Hard/2136_customer_tracking.md) — *Hard* (Amazon)
-- [`[9892]` **Second Highest Salary**](02_Medium/9892_second_highest_salary.md) — *Medium* (Tech Industry)
-- [`[10046]` **Top 5 States With 5 Star Businesses**](03_Hard/10046_top_5_states_with_5_star_businesses.md) — *Hard* (Meta / Facebook)
-- [`[10090]` **Find The Percentage Of Shipable Orders**](02_Medium/10090_find_the_percentage_of_shipable_orders.md) — *Medium* (City of Los Angeles)
-- [`[10148]` **Find The Top 5 Cities With The Most 5 Star Businesses**](03_Hard/10148_find_the_top_5_cities_with_the_most_5_star_busines.md) — *Hard* (Tech Industry)
-- [`[10159]` **Ranking Most Active Guests**](02_Medium/10159_ranking_most_active_guests.md) — *Medium* (Airbnb)
-- [`[10161]` **Ranking Hosts By Beds**](02_Medium/10161_ranking_hosts_by_beds.md) — *Medium* (Tech Industry)
-- [`[10299]` **Finding Updated Records**](01_Easy/10299_finding_updated_records.md) — *Easy* (Microsoft)
-- [`[10303]` **Top Percentile Fraud**](03_Hard/10303_top_percentile_fraud.md) — *Hard* (Tech Industry)
-- [`[10319]` **Monthly Percentage Difference**](03_Hard/10319_monthly_percentage_difference.md) — *Hard* (Salesforce)
-- [`[10322]` **Finding User Purchases**](02_Medium/10322_finding_user_purchases.md) — *Medium* (Amazon)
-- [`[10351]` **Activity Rank**](02_Medium/10351_activity_rank.md) — *Medium* (Google)
-- [`[10352]` **Users By Average Session Time**](03_Hard/10352_users_by_average_session_time.md) — *Hard* (Meta / Facebook)
-- [`[10548]` **Top Actor Ratings By Genre**](03_Hard/10548_top_actor_ratings_by_genre.md) — *Hard* (Meta / Facebook)
-- [`[10553]` **Finding Purchases**](02_Medium/10553_finding_purchases.md) — *Medium* (Amazon)
+- [`[2001]` **Share Of Loan Balance**](001%20Easy/2001%20share%20of%20loan%20balance.md) — *Easy* (Tech Industry)
+- [`[2053]` **Retention Rate**](003%20Hard/2053%20retention%20rate.md) — *Hard* (Salesforce)
+- [`[2054]` **Consecutive Days**](003%20Hard/2054%20consecutive%20days.md) — *Hard* (Salesforce)
+- [`[2058]` **Total Shipment Weight**](001%20Easy/2058%20total%20shipment%20weight.md) — *Easy* (Tech Industry)
+- [`[2136]` **Customer Tracking**](003%20Hard/2136%20customer%20tracking.md) — *Hard* (Amazon)
+- [`[9892]` **Second Highest Salary**](002%20Medium/9892%20second%20highest%20salary.md) — *Medium* (Tech Industry)
+- [`[10046]` **Top 5 States With 5 Star Businesses**](003%20Hard/10046%20top%205%20states%20with%205%20star%20businesses.md) — *Hard* (Meta / Facebook)
+- [`[10090]` **Find The Percentage Of Shipable Orders**](002%20Medium/10090%20find%20the%20percentage%20of%20shipable%20orders.md) — *Medium* (City of Los Angeles)
+- [`[10148]` **Find The Top 5 Cities With The Most 5 Star Businesses**](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines.md) — *Hard* (Tech Industry)
+- [`[10159]` **Ranking Most Active Guests**](002%20Medium/10159%20ranking%20most%20active%20guests.md) — *Medium* (Airbnb)
+- [`[10161]` **Ranking Hosts By Beds**](002%20Medium/10161%20ranking%20hosts%20by%20beds.md) — *Medium* (Tech Industry)
+- [`[10299]` **Finding Updated Records**](001%20Easy/10299%20finding%20updated%20records.md) — *Easy* (Microsoft)
+- [`[10303]` **Top Percentile Fraud**](003%20Hard/10303%20top%20percentile%20fraud.md) — *Hard* (Tech Industry)
+- [`[10319]` **Monthly Percentage Difference**](003%20Hard/10319%20monthly%20percentage%20difference.md) — *Hard* (Salesforce)
+- [`[10322]` **Finding User Purchases**](002%20Medium/10322%20finding%20user%20purchases.md) — *Medium* (Amazon)
+- [`[10351]` **Activity Rank**](002%20Medium/10351%20activity%20rank.md) — *Medium* (Google)
+- [`[10352]` **Users By Average Session Time**](003%20Hard/10352%20users%20by%20average%20session%20time.md) — *Hard* (Meta / Facebook)
+- [`[10548]` **Top Actor Ratings By Genre**](003%20Hard/10548%20top%20actor%20ratings%20by%20genre.md) — *Hard* (Meta / Facebook)
+- [`[10553]` **Finding Purchases**](002%20Medium/10553%20finding%20purchases.md) — *Medium* (Amazon)
 
 ### Date & Time Analytics (17 Questions)
-- [`[2018]` **Inactive Free Users**](03_Hard/2018_inactive_free_users.md) — *Hard* (Tech Industry)
-- [`[2035]` **Avg Order Cost During Rush Hours**](03_Hard/2035_avg_order_cost_during_rush_hours.md) — *Hard* (DoorDash)
-- [`[2057]` **Weight For First Shipment**](03_Hard/2057_weight_for_first_shipment.md) — *Hard* (Amazon)
-- [`[2059]` **Player With Longest Streak**](03_Hard/2059_player_with_longest_streak.md) — *Hard* (Tech Industry)
-- [`[2063]` **Change Of Currency Exchange Rates**](03_Hard/2063_change_of_currency_exchange_rates.md) — *Hard* (Salesforce)
-- [`[2163]` **Sorting Movies By Duration Time**](02_Medium/2163_sorting_movies_by_duration_time.md) — *Medium* (Netflix)
-- [`[9610]` **Find Students At Median Writing**](02_Medium/9610_find_students_at_median_writing.md) — *Medium* (Tech Industry)
-- [`[9624]` **Accommodates-to-bed Ratio**](03_Hard/9624_accommodates_to_bed_ratio.md) — *Hard* (Airbnb)
-- [`[9628]` **Reviews Bins On Reviews Number**](03_Hard/9628_reviews_bins_on_reviews_number.md) — *Hard* (Airbnb)
-- [`[9650]` **Top 10 Songs 2010**](02_Medium/9650_top_10_songs_2010.md) — *Medium* (Tech Industry)
-- [`[9817]` **Count Occurrences Of Words In Drafts**](02_Medium/9817_count_occurrences_of_words_in_drafts.md) — *Medium* (Google)
-- [`[10004]` **Find All Lyft Rides Which Happened On Rainy Days Before Noon**](01_Easy/10004_find_all_lyft_rides_which_happened_on_rainy_days_b.md) — *Easy* (Lyft)
-- [`[10061]` **Popularity Of Hack**](01_Easy/10061_popularity_of_hack.md) — *Easy* (Meta / Facebook)
-- [`[10128]` **Abigail Breslin Nominations**](01_Easy/10128_abigail_breslin_nominations.md) — *Easy* (Tech Industry)
-- [`[10167]` **Total Number Of Housing Units**](01_Easy/10167_total_number_of_housing_units.md) — *Easy* (Tech Industry)
-- [`[10283]` **Find The Top-ranked Songs For The Past 30 Years.**](02_Medium/10283_find_the_top_ranked_songs_for_the_past_30_years.md) — *Medium* (Tech Industry)
-- [`[10302]` **Distance Per Dollar**](03_Hard/10302_distance_per_dollar.md) — *Hard* (Uber)
+- [`[2018]` **Inactive Free Users**](003%20Hard/2018%20inactive%20free%20users.md) — *Hard* (Tech Industry)
+- [`[2035]` **Avg Order Cost During Rush Hours**](003%20Hard/2035%20avg%20order%20cost%20during%20rush%20hours.md) — *Hard* (DoorDash)
+- [`[2057]` **Weight For First Shipment**](003%20Hard/2057%20weight%20for%20first%20shipment.md) — *Hard* (Amazon)
+- [`[2059]` **Player With Longest Streak**](003%20Hard/2059%20player%20with%20longest%20streak.md) — *Hard* (Tech Industry)
+- [`[2063]` **Change Of Currency Exchange Rates**](003%20Hard/2063%20change%20of%20currency%20exchange%20rates.md) — *Hard* (Salesforce)
+- [`[2163]` **Sorting Movies By Duration Time**](002%20Medium/2163%20sorting%20movies%20by%20duration%20time.md) — *Medium* (Netflix)
+- [`[9610]` **Find Students At Median Writing**](002%20Medium/9610%20find%20students%20at%20median%20writing.md) — *Medium* (Tech Industry)
+- [`[9624]` **Accommodates-to-bed Ratio**](003%20Hard/9624%20accommodates%20to%20bed%20ratio.md) — *Hard* (Airbnb)
+- [`[9628]` **Reviews Bins On Reviews Number**](003%20Hard/9628%20reviews%20bins%20on%20reviews%20number.md) — *Hard* (Airbnb)
+- [`[9650]` **Top 10 Songs 2010**](002%20Medium/9650%20top%2010%20songs%202010.md) — *Medium* (Tech Industry)
+- [`[9817]` **Count Occurrences Of Words In Drafts**](002%20Medium/9817%20count%20occurrences%20of%20words%20in%20drafts.md) — *Medium* (Google)
+- [`[10004]` **Find All Lyft Rides Which Happened On Rainy Days Before Noon**](001%20Easy/10004%20find%20all%20lyft%20rides%20which%20happened%20on%20rainy%20days%20b.md) — *Easy* (Lyft)
+- [`[10061]` **Popularity Of Hack**](001%20Easy/10061%20popularity%20of%20hack.md) — *Easy* (Meta / Facebook)
+- [`[10128]` **Abigail Breslin Nominations**](001%20Easy/10128%20abigail%20breslin%20nominations.md) — *Easy* (Tech Industry)
+- [`[10167]` **Total Number Of Housing Units**](001%20Easy/10167%20total%20number%20of%20housing%20units.md) — *Easy* (Tech Industry)
+- [`[10283]` **Find The Top-ranked Songs For The Past 30 Years.**](002%20Medium/10283%20find%20the%20top%20ranked%20songs%20for%20the%20past%2030%20years.md) — *Medium* (Tech Industry)
+- [`[10302]` **Distance Per Dollar**](003%20Hard/10302%20distance%20per%20dollar.md) — *Hard* (Uber)
 
 ### Filtering & Conditional Logic (5 Questions)
-- [`[2007]` **Rank Variance Per Country**](03_Hard/2007_rank_variance_per_country.md) — *Hard* (Meta / Facebook)
-- [`[2036]` **Lowest Revenue Generated Restaurants**](03_Hard/2036_lowest_revenue_generated_restaurants.md) — *Hard* (DoorDash)
-- [`[2079]` **City With Most Customers**](03_Hard/2079_city_with_most_customers.md) — *Hard* (Lyft)
-- [`[9636]` **Cheapest Neighborhoods With Real Beds And Internet**](03_Hard/9636_cheapest_neighborhoods_with_real_beds_and_internet.md) — *Hard* (Airbnb)
-- [`[10315]` **Cities With The Most Expensive Homes**](02_Medium/10315_cities_with_the_most_expensive_homes.md) — *Medium* (Tech Industry)
+- [`[2007]` **Rank Variance Per Country**](003%20Hard/2007%20rank%20variance%20per%20country.md) — *Hard* (Meta / Facebook)
+- [`[2036]` **Lowest Revenue Generated Restaurants**](003%20Hard/2036%20lowest%20revenue%20generated%20restaurants.md) — *Hard* (DoorDash)
+- [`[2079]` **City With Most Customers**](003%20Hard/2079%20city%20with%20most%20customers.md) — *Hard* (Lyft)
+- [`[9636]` **Cheapest Neighborhoods With Real Beds And Internet**](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet.md) — *Hard* (Airbnb)
+- [`[10315]` **Cities With The Most Expensive Homes**](002%20Medium/10315%20cities%20with%20the%20most%20expensive%20homes.md) — *Medium* (Tech Industry)
 
 ### String & Text Processing (1 Questions)
-- [`[10042]` **Top 3 Wineries In The World**](03_Hard/10042_top_3_wineries_in_the_world.md) — *Hard* (Tech Industry)
+- [`[10042]` **Top 3 Wineries In The World**](003%20Hard/10042%20top%203%20wineries%20in%20the%20world.md) — *Hard* (Tech Industry)
 
 </details>
 
@@ -396,145 +396,145 @@ Essential reading for senior data engineering technical rounds:
 
 | ID | Title | Difficulty | Company | Category | Solution Link |
 | :---: | :--- | :---: | :--- | :--- | :---: |
-| `2000` | **Variable Vs Fixed Rates** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](03_Hard/2000_variable_vs_fixed_rates.md) |
-| `2001` | **Share Of Loan Balance** | 🟢 `Easy` | Tech Industry | Window Functions & Ranking | [View Solution](01_Easy/2001_share_of_loan_balance.md) |
-| `2002` | **Submission Types** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](03_Hard/2002_submission_types.md) |
-| `2003` | **Recent Refinance Submissions** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](03_Hard/2003_recent_refinance_submissions.md) |
-| `2004` | **Number Of Comments Per User In Past 30 Days** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](03_Hard/2004_number_of_comments_per_user_in_past_30_days.md) |
-| `2005` | **Share Of Active Users** | 🔴 `Hard` | Meta / Facebook | Aggregations & Grouping | [View Solution](03_Hard/2005_share_of_active_users.md) |
-| `2006` | **Users Activity Per Month Day** | 🟢 `Easy` | Meta / Facebook | Aggregations & Grouping | [View Solution](01_Easy/2006_users_activity_per_month_day.md) |
-| `2007` | **Rank Variance Per Country** | 🔴 `Hard` | Meta / Facebook | Filtering & Conditional Logic | [View Solution](03_Hard/2007_rank_variance_per_country.md) |
-| `2012` | **Viewers Turned Streamers** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](03_Hard/2012_viewers_turned_streamers.md) |
-| `2018` | **Inactive Free Users** | 🔴 `Hard` | Tech Industry | Date & Time Analytics | [View Solution](03_Hard/2018_inactive_free_users.md) |
-| `2019` | **Top 2 Users With Most Calls** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](03_Hard/2019_top_2_users_with_most_calls.md) |
-| `2024` | **Unique Users Per Client Per Month** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](01_Easy/2024_unique_users_per_client_per_month.md) |
-| `2029` | **Most Popular Client For Calls** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](03_Hard/2029_most_popular_client_for_calls.md) |
-| `2032` | **Signups By Billing Cycle** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](02_Medium/2032_signups_by_billing_cycle.md) |
-| `2033` | **Find The Most Profitable Location** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](03_Hard/2033_find_the_most_profitable_location.md) |
-| `2035` | **Avg Order Cost During Rush Hours** | 🔴 `Hard` | DoorDash | Date & Time Analytics | [View Solution](03_Hard/2035_avg_order_cost_during_rush_hours.md) |
-| `2036` | **Lowest Revenue Generated Restaurants** | 🔴 `Hard` | DoorDash | Filtering & Conditional Logic | [View Solution](03_Hard/2036_lowest_revenue_generated_restaurants.md) |
-| `2039` | **Products Report Summary** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](02_Medium/2039_products_report_summary.md) |
-| `2049` | **Total Order Per Status Per Service** | 🔴 `Hard` | Uber | Data Transformation & Analytics | [View Solution](03_Hard/2049_total_order_per_status_per_service.md) |
-| `2050` | **Daily Active Users** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](01_Easy/2050_daily_active_users.md) |
-| `2051` | **Monthly Active Users** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](02_Medium/2051_monthly_active_users.md) |
-| `2052` | **User Growth Rate** | 🔴 `Hard` | Salesforce | Data Transformation & Analytics | [View Solution](03_Hard/2052_user_growth_rate.md) |
-| `2053` | **Retention Rate** | 🔴 `Hard` | Salesforce | Window Functions & Ranking | [View Solution](03_Hard/2053_retention_rate.md) |
-| `2054` | **Consecutive Days** | 🔴 `Hard` | Salesforce | Window Functions & Ranking | [View Solution](03_Hard/2054_consecutive_days.md) |
-| `2055` | **Average Customers Per City** | 🔴 `Hard` | LinkedIn | Data Transformation & Analytics | [View Solution](03_Hard/2055_average_customers_per_city.md) |
-| `2057` | **Weight For First Shipment** | 🔴 `Hard` | Amazon | Date & Time Analytics | [View Solution](03_Hard/2057_weight_for_first_shipment.md) |
-| `2058` | **Total Shipment Weight** | 🟢 `Easy` | Tech Industry | Window Functions & Ranking | [View Solution](01_Easy/2058_total_shipment_weight.md) |
-| `2059` | **Player With Longest Streak** | 🔴 `Hard` | Tech Industry | Date & Time Analytics | [View Solution](03_Hard/2059_player_with_longest_streak.md) |
-| `2060` | **Manager Of The Largest Department** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](03_Hard/2060_manager_of_the_largest_department.md) |
-| `2062` | **Questions In Second Quarter** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](03_Hard/2062_questions_in_second_quarter.md) |
-| `2063` | **Change Of Currency Exchange Rates** | 🔴 `Hard` | Salesforce | Date & Time Analytics | [View Solution](03_Hard/2063_change_of_currency_exchange_rates.md) |
-| `2072` | **Active Users Per Platform** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](01_Easy/2072_active_users_per_platform.md) |
-| `2075` | **Homework Results** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](03_Hard/2075_homework_results.md) |
-| `2079` | **City With Most Customers** | 🔴 `Hard` | Lyft | Filtering & Conditional Logic | [View Solution](03_Hard/2079_city_with_most_customers.md) |
-| `2097` | **Premium Accounts** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](02_Medium/2097_premium_accounts.md) |
-| `2099` | **Election Results** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](02_Medium/2099_election_results.md) |
-| `2102` | **Flags Per Video** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](02_Medium/2102_flags_per_video.md) |
-| `2104` | **User With Most Approved Flags** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](02_Medium/2104_user_with_most_approved_flags.md) |
-| `2125` | **Process A Refund** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](02_Medium/2125_process_a_refund.md) |
-| `2126` | **Account Registrations** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](02_Medium/2126_account_registrations.md) |
-| `2136` | **Customer Tracking** | 🔴 `Hard` | Amazon | Window Functions & Ranking | [View Solution](03_Hard/2136_customer_tracking.md) |
-| `2150` | **Customers Who Purchased The Same Product** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](02_Medium/2150_customers_who_purchased_the_same_product.md) |
-| `2160` | **Oregon's Prior Month's Sales** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](01_Easy/2160_oregon_s_prior_month_s_sales.md) |
-| `2163` | **Sorting Movies By Duration Time** | 🟡 `Medium` | Netflix | Date & Time Analytics | [View Solution](02_Medium/2163_sorting_movies_by_duration_time.md) |
-| `9610` | **Find Students At Median Writing** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](02_Medium/9610_find_students_at_median_writing.md) |
-| `9613` | **Find The Date With The Highest Opening Stock Price** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](02_Medium/9613_find_the_date_with_the_highest_opening_stock_price.md) |
-| `9614` | **Find The Average Difference Between Booking And Check-in Dates** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](01_Easy/9614_find_the_average_difference_between_booking_and_ch.md) |
-| `9615` | **Solo Apartment Search** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](01_Easy/9615_solo_apartment_search.md) |
-| `9624` | **Accommodates-to-bed Ratio** | 🔴 `Hard` | Airbnb | Date & Time Analytics | [View Solution](03_Hard/9624_accommodates_to_bed_ratio.md) |
-| `9628` | **Reviews Bins On Reviews Number** | 🔴 `Hard` | Airbnb | Date & Time Analytics | [View Solution](03_Hard/9628_reviews_bins_on_reviews_number.md) |
-| `9632` | **Host Popularity Rental Prices** | 🟡 `Medium` | Airbnb | Aggregations & Grouping | [View Solution](02_Medium/9632_host_popularity_rental_prices.md) |
-| `9633` | **City With Most Amenities** | 🔴 `Hard` | Airbnb | Aggregations & Grouping | [View Solution](03_Hard/9633_city_with_most_amenities.md) |
-| `9636` | **Cheapest Neighborhoods With Real Beds And Internet** | 🔴 `Hard` | Airbnb | Filtering & Conditional Logic | [View Solution](03_Hard/9636_cheapest_neighborhoods_with_real_beds_and_internet.md) |
-| `9642` | **Find The Number Of Unique Properties** | 🔴 `Hard` | Airbnb | Data Transformation & Analytics | [View Solution](03_Hard/9642_find_the_number_of_unique_properties.md) |
-| `9650` | **Top 10 Songs 2010** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](02_Medium/9650_top_10_songs_2010.md) |
-| `9653` | **Macbookpro User Event Count** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](01_Easy/9653_macbookpro_user_event_count.md) |
-| `9669` | **Count The Number Of Speakers Per Each Language** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](01_Easy/9669_count_the_number_of_speakers_per_each_language.md) |
-| `9672` | **Count The Unique Origin Airports** | 🟢 `Easy` | Tech Industry | Data Transformation & Analytics | [View Solution](01_Easy/9672_count_the_unique_origin_airports.md) |
-| `9680` | **Most Profitable Companies** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](03_Hard/9680_most_profitable_companies.md) |
-| `9712` | **Find The First And Last Times The Maximum Score Was Awarded** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](02_Medium/9712_find_the_first_and_last_times_the_maximum_score_wa.md) |
-| `9762` | **Find The Day Of The Week That Most People Check In** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](02_Medium/9762_find_the_day_of_the_week_that_most_people_check_in.md) |
-| `9781` | **Processed Ticket Rate By Type** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](02_Medium/9781_processed_ticket_rate_by_type.md) |
-| `9782` | **Customer Revenue In March** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](02_Medium/9782_customer_revenue_in_march.md) |
-| `9791` | **Views Per Keyword** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](03_Hard/9791_views_per_keyword.md) |
-| `9794` | **Words With Two Vowels** | 🔴 `Hard` | Google | Data Transformation & Analytics | [View Solution](03_Hard/9794_words_with_two_vowels.md) |
-| `9814` | **Counting Instances In Text** | 🔴 `Hard` | Google | Aggregations & Grouping | [View Solution](03_Hard/9814_counting_instances_in_text.md) |
-| `9817` | **Count Occurrences Of Words In Drafts** | 🟡 `Medium` | Google | Date & Time Analytics | [View Solution](02_Medium/9817_count_occurrences_of_words_in_drafts.md) |
-| `9818` | **File Contents Shuffle** | 🔴 `Hard` | Google | Data Transformation & Analytics | [View Solution](03_Hard/9818_file_contents_shuffle.md) |
-| `9823` | **Common Letters** | 🔴 `Hard` | Google | Data Transformation & Analytics | [View Solution](03_Hard/9823_common_letters.md) |
-| `9845` | **April Admin Employees** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](01_Easy/9845_april_admin_employees.md) |
-| `9847` | **Workers By Department Since April** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](01_Easy/9847_workers_by_department_since_april.md) |
-| `9870` | **Highest Salary** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](02_Medium/9870_highest_salary.md) |
-| `9881` | **Titanic Survivors And Non-survivors** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](02_Medium/9881_titanic_survivors_and_non_survivors.md) |
-| `9892` | **Second Highest Salary** | 🟡 `Medium` | Tech Industry | Window Functions & Ranking | [View Solution](02_Medium/9892_second_highest_salary.md) |
-| `9895` | **Duplicate Emails** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](01_Easy/9895_duplicate_emails.md) |
-| `9897` | **Highest Salary In Department** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](03_Hard/9897_highest_salary_in_department.md) |
-| `9900` | **Median Salary** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](03_Hard/9900_median_salary.md) |
-| `9905` | **Highest Target Under Manager** | 🟢 `Easy` | Salesforce | Aggregations & Grouping | [View Solution](01_Easy/9905_highest_target_under_manager.md) |
-| `9908` | **Customer Orders And Details** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](03_Hard/9908_customer_orders_and_details.md) |
-| `9909` | **Highest Number Of Orders** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](02_Medium/9909_highest_number_of_orders.md) |
-| `9913` | **Order Details** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](01_Easy/9913_order_details.md) |
-| `9915` | **Highest Cost Orders** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](01_Easy/9915_highest_cost_orders.md) |
-| `9924` | **Email Preference Missing** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](01_Easy/9924_email_preference_missing.md) |
-| `9942` | **Largest Olympics** | 🔴 `Hard` | ESPN | Aggregations & Grouping | [View Solution](03_Hard/9942_largest_olympics.md) |
-| `10004` | **Find All Lyft Rides Which Happened On Rainy Days Before Noon** | 🟢 `Easy` | Lyft | Date & Time Analytics | [View Solution](01_Easy/10004_find_all_lyft_rides_which_happened_on_rainy_days_b.md) |
-| `10005` | **Hour Of Highest Gas Expense** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](01_Easy/10005_hour_of_highest_gas_expense.md) |
-| `10006` | **Find The Averag Distance Traveled In Each Hour** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](01_Easy/10006_find_the_averag_distance_traveled_in_each_hour.md) |
-| `10026` | **Aroma-based Winery Search.** | 🔴 `Hard` | Tech Industry | Aggregations & Grouping | [View Solution](03_Hard/10026_aroma_based_winery_search.md) |
-| `10042` | **Top 3 Wineries In The World** | 🔴 `Hard` | Tech Industry | String & Text Processing | [View Solution](03_Hard/10042_top_3_wineries_in_the_world.md) |
-| `10046` | **Top 5 States With 5 Star Businesses** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](03_Hard/10046_top_5_states_with_5_star_businesses.md) |
-| `10049` | **Reviews Of Categories** | 🟡 `Medium` | Meta / Facebook | Aggregations & Grouping | [View Solution](02_Medium/10049_reviews_of_categories.md) |
-| `10060` | **Top Cool Votes** | 🟡 `Medium` | Yelp | Data Transformation & Analytics | [View Solution](02_Medium/10060_top_cool_votes.md) |
-| `10061` | **Popularity Of Hack** | 🟢 `Easy` | Meta / Facebook | Date & Time Analytics | [View Solution](01_Easy/10061_popularity_of_hack.md) |
-| `10065` | **Find Whether The Number Of Seniors Works At Meta Facebook** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](02_Medium/10065_find_whether_the_number_of_seniors_works_at_meta_f.md) |
-| `10068` | **User Email Labels** | 🟡 `Medium` | Google | Data Transformation & Analytics | [View Solution](02_Medium/10068_user_email_labels.md) |
-| `10073` | **Favorite Host Nationality** | 🟡 `Medium` | Airbnb | Data Transformation & Analytics | [View Solution](02_Medium/10073_favorite_host_nationality.md) |
-| `10077` | **Income By Title And Gender** | 🟡 `Medium` | Salesforce | Joins & Relational Data | [View Solution](02_Medium/10077_income_by_title_and_gender.md) |
-| `10078` | **Matching Similar Hosts And Guests** | 🟡 `Medium` | Airbnb | Joins & Relational Data | [View Solution](02_Medium/10078_matching_similar_hosts_and_guests.md) |
-| `10087` | **Find All Posts Which Were Reacted To With A Heart** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](02_Medium/10087_find_all_posts_which_were_reacted_to_with_a_heart.md) |
-| `10090` | **Find The Percentage Of Shipable Orders** | 🟡 `Medium` | City of Los Angeles | Window Functions & Ranking | [View Solution](02_Medium/10090_find_the_percentage_of_shipable_orders.md) |
-| `10128` | **Abigail Breslin Nominations** | 🟢 `Easy` | Tech Industry | Date & Time Analytics | [View Solution](01_Easy/10128_abigail_breslin_nominations.md) |
-| `10134` | **Spam Posts** | 🟡 `Medium` | Meta / Facebook | Data Transformation & Analytics | [View Solution](02_Medium/10134_spam_posts.md) |
-| `10142` | **No Order Customers** | 🟡 `Medium` | City of Los Angeles | Joins & Relational Data | [View Solution](02_Medium/10142_no_order_customers.md) |
-| `10148` | **Find The Top 5 Cities With The Most 5 Star Businesses** | 🔴 `Hard` | Tech Industry | Window Functions & Ranking | [View Solution](03_Hard/10148_find_the_top_5_cities_with_the_most_5_star_busines.md) |
-| `10159` | **Ranking Most Active Guests** | 🟡 `Medium` | Airbnb | Window Functions & Ranking | [View Solution](02_Medium/10159_ranking_most_active_guests.md) |
-| `10161` | **Ranking Hosts By Beds** | 🟡 `Medium` | Tech Industry | Window Functions & Ranking | [View Solution](02_Medium/10161_ranking_hosts_by_beds.md) |
-| `10164` | **Total Adwords Earnings** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](01_Easy/10164_total_adwords_earnings.md) |
-| `10167` | **Total Number Of Housing Units** | 🟢 `Easy` | Tech Industry | Date & Time Analytics | [View Solution](01_Easy/10167_total_number_of_housing_units.md) |
-| `10170` | **Gende With Most Doctor Appointments** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](01_Easy/10170_gende_with_most_doctor_appointments.md) |
-| `10171` | **Find The Genre Of The Person With The Most Number Of Oscar Winnings** | 🔴 `Hard` | Netflix | Joins & Relational Data | [View Solution](03_Hard/10171_find_the_genre_of_the_person_with_the_most_number_.md) |
-| `10172` | **Best Selling Item** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](03_Hard/10172_best_selling_item.md) |
-| `10176` | **Bikes Last Used** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](01_Easy/10176_bikes_last_used.md) |
-| `10182` | **Number Of Streets Per Zip Code** | 🟡 `Medium` | Salesforce | Aggregations & Grouping | [View Solution](02_Medium/10182_number_of_streets_per_zip_code.md) |
-| `10183` | **Total Cost Of Orders** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](01_Easy/10183_total_cost_of_orders.md) |
-| `10283` | **Find The Top-ranked Songs For The Past 30 Years.** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](02_Medium/10283_find_the_top_ranked_songs_for_the_past_30_years.md) |
-| `10284` | **Popularity Percentage** | 🔴 `Hard` | Meta / Facebook | Aggregations & Grouping | [View Solution](03_Hard/10284_popularity_percentage.md) |
-| `10285` | **Acceptance Rate By Date** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](02_Medium/10285_acceptance_rate_by_date.md) |
-| `10295` | **Most Active Users On Messenger** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](03_Hard/10295_most_active_users_on_messenger.md) |
-| `10296` | **Meta/facebook Accounts** | 🟡 `Medium` | Meta / Facebook | Aggregations & Grouping | [View Solution](02_Medium/10296_meta_facebook_accounts.md) |
-| `10297` | **Comments Distribution** | 🔴 `Hard` | Meta / Facebook | Joins & Relational Data | [View Solution](03_Hard/10297_comments_distribution.md) |
-| `10299` | **Finding Updated Records** | 🟢 `Easy` | Microsoft | Window Functions & Ranking | [View Solution](01_Easy/10299_finding_updated_records.md) |
-| `10300` | **Premium Vs Freemium** | 🟡 `Medium` | Microsoft | Joins & Relational Data | [View Solution](02_Medium/10300_premium_vs_freemium.md) |
-| `10301` | **Expensive Projects** | 🔴 `Hard` | Microsoft | Data Transformation & Analytics | [View Solution](03_Hard/10301_expensive_projects.md) |
-| `10302` | **Distance Per Dollar** | 🔴 `Hard` | Uber | Date & Time Analytics | [View Solution](03_Hard/10302_distance_per_dollar.md) |
-| `10303` | **Top Percentile Fraud** | 🔴 `Hard` | Tech Industry | Window Functions & Ranking | [View Solution](03_Hard/10303_top_percentile_fraud.md) |
-| `10304` | **Risky Projects** | 🔴 `Hard` | LinkedIn | Data Transformation & Analytics | [View Solution](03_Hard/10304_risky_projects.md) |
-| `10308` | **Salaries Differences** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](01_Easy/10308_salaries_differences.md) |
-| `10310` | **Class Performance** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](03_Hard/10310_class_performance.md) |
-| `10315` | **Cities With The Most Expensive Homes** | 🟡 `Medium` | Tech Industry | Filtering & Conditional Logic | [View Solution](02_Medium/10315_cities_with_the_most_expensive_homes.md) |
-| `10318` | **New Products** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](02_Medium/10318_new_products.md) |
-| `10319` | **Monthly Percentage Difference** | 🔴 `Hard` | Salesforce | Window Functions & Ranking | [View Solution](03_Hard/10319_monthly_percentage_difference.md) |
-| `10322` | **Finding User Purchases** | 🟡 `Medium` | Amazon | Window Functions & Ranking | [View Solution](02_Medium/10322_finding_user_purchases.md) |
-| `10324` | **Distances Traveled** | 🔴 `Hard` | Lyft | Data Transformation & Analytics | [View Solution](03_Hard/10324_distances_traveled.md) |
-| `10351` | **Activity Rank** | 🟡 `Medium` | Google | Window Functions & Ranking | [View Solution](02_Medium/10351_activity_rank.md) |
-| `10352` | **Users By Average Session Time** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](03_Hard/10352_users_by_average_session_time.md) |
-| `10353` | **Workers With The Highest Salaries** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](01_Easy/10353_workers_with_the_highest_salaries.md) |
-| `10354` | **Most Profitable Companies** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](03_Hard/10354_most_profitable_companies.md) |
-| `10548` | **Top Actor Ratings By Genre** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](03_Hard/10548_top_actor_ratings_by_genre.md) |
-| `10553` | **Finding Purchases** | 🟡 `Medium` | Amazon | Window Functions & Ranking | [View Solution](02_Medium/10553_finding_purchases.md) |
+| `2000` | **Variable Vs Fixed Rates** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2000%20variable%20vs%20fixed%20rates.md) |
+| `2001` | **Share Of Loan Balance** | 🟢 `Easy` | Tech Industry | Window Functions & Ranking | [View Solution](001%20Easy/2001%20share%20of%20loan%20balance.md) |
+| `2002` | **Submission Types** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2002%20submission%20types.md) |
+| `2003` | **Recent Refinance Submissions** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](003%20Hard/2003%20recent%20refinance%20submissions.md) |
+| `2004` | **Number Of Comments Per User In Past 30 Days** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/2004%20number%20of%20comments%20per%20user%20in%20past%2030%20days.md) |
+| `2005` | **Share Of Active Users** | 🔴 `Hard` | Meta / Facebook | Aggregations & Grouping | [View Solution](003%20Hard/2005%20share%20of%20active%20users.md) |
+| `2006` | **Users Activity Per Month Day** | 🟢 `Easy` | Meta / Facebook | Aggregations & Grouping | [View Solution](001%20Easy/2006%20users%20activity%20per%20month%20day.md) |
+| `2007` | **Rank Variance Per Country** | 🔴 `Hard` | Meta / Facebook | Filtering & Conditional Logic | [View Solution](003%20Hard/2007%20rank%20variance%20per%20country.md) |
+| `2012` | **Viewers Turned Streamers** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2012%20viewers%20turned%20streamers.md) |
+| `2018` | **Inactive Free Users** | 🔴 `Hard` | Tech Industry | Date & Time Analytics | [View Solution](003%20Hard/2018%20inactive%20free%20users.md) |
+| `2019` | **Top 2 Users With Most Calls** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2019%20top%202%20users%20with%20most%20calls.md) |
+| `2024` | **Unique Users Per Client Per Month** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/2024%20unique%20users%20per%20client%20per%20month.md) |
+| `2029` | **Most Popular Client For Calls** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](003%20Hard/2029%20most%20popular%20client%20for%20calls.md) |
+| `2032` | **Signups By Billing Cycle** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2032%20signups%20by%20billing%20cycle.md) |
+| `2033` | **Find The Most Profitable Location** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2033%20find%20the%20most%20profitable%20location.md) |
+| `2035` | **Avg Order Cost During Rush Hours** | 🔴 `Hard` | DoorDash | Date & Time Analytics | [View Solution](003%20Hard/2035%20avg%20order%20cost%20during%20rush%20hours.md) |
+| `2036` | **Lowest Revenue Generated Restaurants** | 🔴 `Hard` | DoorDash | Filtering & Conditional Logic | [View Solution](003%20Hard/2036%20lowest%20revenue%20generated%20restaurants.md) |
+| `2039` | **Products Report Summary** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2039%20products%20report%20summary.md) |
+| `2049` | **Total Order Per Status Per Service** | 🔴 `Hard` | Uber | Data Transformation & Analytics | [View Solution](003%20Hard/2049%20total%20order%20per%20status%20per%20service.md) |
+| `2050` | **Daily Active Users** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/2050%20daily%20active%20users.md) |
+| `2051` | **Monthly Active Users** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/2051%20monthly%20active%20users.md) |
+| `2052` | **User Growth Rate** | 🔴 `Hard` | Salesforce | Data Transformation & Analytics | [View Solution](003%20Hard/2052%20user%20growth%20rate.md) |
+| `2053` | **Retention Rate** | 🔴 `Hard` | Salesforce | Window Functions & Ranking | [View Solution](003%20Hard/2053%20retention%20rate.md) |
+| `2054` | **Consecutive Days** | 🔴 `Hard` | Salesforce | Window Functions & Ranking | [View Solution](003%20Hard/2054%20consecutive%20days.md) |
+| `2055` | **Average Customers Per City** | 🔴 `Hard` | LinkedIn | Data Transformation & Analytics | [View Solution](003%20Hard/2055%20average%20customers%20per%20city.md) |
+| `2057` | **Weight For First Shipment** | 🔴 `Hard` | Amazon | Date & Time Analytics | [View Solution](003%20Hard/2057%20weight%20for%20first%20shipment.md) |
+| `2058` | **Total Shipment Weight** | 🟢 `Easy` | Tech Industry | Window Functions & Ranking | [View Solution](001%20Easy/2058%20total%20shipment%20weight.md) |
+| `2059` | **Player With Longest Streak** | 🔴 `Hard` | Tech Industry | Date & Time Analytics | [View Solution](003%20Hard/2059%20player%20with%20longest%20streak.md) |
+| `2060` | **Manager Of The Largest Department** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2060%20manager%20of%20the%20largest%20department.md) |
+| `2062` | **Questions In Second Quarter** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/2062%20questions%20in%20second%20quarter.md) |
+| `2063` | **Change Of Currency Exchange Rates** | 🔴 `Hard` | Salesforce | Date & Time Analytics | [View Solution](003%20Hard/2063%20change%20of%20currency%20exchange%20rates.md) |
+| `2072` | **Active Users Per Platform** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/2072%20active%20users%20per%20platform.md) |
+| `2075` | **Homework Results** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2075%20homework%20results.md) |
+| `2079` | **City With Most Customers** | 🔴 `Hard` | Lyft | Filtering & Conditional Logic | [View Solution](003%20Hard/2079%20city%20with%20most%20customers.md) |
+| `2097` | **Premium Accounts** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2097%20premium%20accounts.md) |
+| `2099` | **Election Results** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2099%20election%20results.md) |
+| `2102` | **Flags Per Video** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/2102%20flags%20per%20video.md) |
+| `2104` | **User With Most Approved Flags** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2104%20user%20with%20most%20approved%20flags.md) |
+| `2125` | **Process A Refund** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2125%20process%20a%20refund.md) |
+| `2126` | **Account Registrations** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/2126%20account%20registrations.md) |
+| `2136` | **Customer Tracking** | 🔴 `Hard` | Amazon | Window Functions & Ranking | [View Solution](003%20Hard/2136%20customer%20tracking.md) |
+| `2150` | **Customers Who Purchased The Same Product** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2150%20customers%20who%20purchased%20the%20same%20product.md) |
+| `2160` | **Oregon's Prior Month's Sales** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/2160%20oregon%20s%20prior%20month%20s%20sales.md) |
+| `2163` | **Sorting Movies By Duration Time** | 🟡 `Medium` | Netflix | Date & Time Analytics | [View Solution](002%20Medium/2163%20sorting%20movies%20by%20duration%20time.md) |
+| `9610` | **Find Students At Median Writing** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](002%20Medium/9610%20find%20students%20at%20median%20writing.md) |
+| `9613` | **Find The Date With The Highest Opening Stock Price** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9613%20find%20the%20date%20with%20the%20highest%20opening%20stock%20price.md) |
+| `9614` | **Find The Average Difference Between Booking And Check-in Dates** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9614%20find%20the%20average%20difference%20between%20booking%20and%20ch.md) |
+| `9615` | **Solo Apartment Search** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9615%20solo%20apartment%20search.md) |
+| `9624` | **Accommodates-to-bed Ratio** | 🔴 `Hard` | Airbnb | Date & Time Analytics | [View Solution](003%20Hard/9624%20accommodates%20to%20bed%20ratio.md) |
+| `9628` | **Reviews Bins On Reviews Number** | 🔴 `Hard` | Airbnb | Date & Time Analytics | [View Solution](003%20Hard/9628%20reviews%20bins%20on%20reviews%20number.md) |
+| `9632` | **Host Popularity Rental Prices** | 🟡 `Medium` | Airbnb | Aggregations & Grouping | [View Solution](002%20Medium/9632%20host%20popularity%20rental%20prices.md) |
+| `9633` | **City With Most Amenities** | 🔴 `Hard` | Airbnb | Aggregations & Grouping | [View Solution](003%20Hard/9633%20city%20with%20most%20amenities.md) |
+| `9636` | **Cheapest Neighborhoods With Real Beds And Internet** | 🔴 `Hard` | Airbnb | Filtering & Conditional Logic | [View Solution](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet.md) |
+| `9642` | **Find The Number Of Unique Properties** | 🔴 `Hard` | Airbnb | Data Transformation & Analytics | [View Solution](003%20Hard/9642%20find%20the%20number%20of%20unique%20properties.md) |
+| `9650` | **Top 10 Songs 2010** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](002%20Medium/9650%20top%2010%20songs%202010.md) |
+| `9653` | **Macbookpro User Event Count** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9653%20macbookpro%20user%20event%20count.md) |
+| `9669` | **Count The Number Of Speakers Per Each Language** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9669%20count%20the%20number%20of%20speakers%20per%20each%20language.md) |
+| `9672` | **Count The Unique Origin Airports** | 🟢 `Easy` | Tech Industry | Data Transformation & Analytics | [View Solution](001%20Easy/9672%20count%20the%20unique%20origin%20airports.md) |
+| `9680` | **Most Profitable Companies** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/9680%20most%20profitable%20companies.md) |
+| `9712` | **Find The First And Last Times The Maximum Score Was Awarded** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9712%20find%20the%20first%20and%20last%20times%20the%20maximum%20score%20wa.md) |
+| `9762` | **Find The Day Of The Week That Most People Check In** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9762%20find%20the%20day%20of%20the%20week%20that%20most%20people%20check%20in.md) |
+| `9781` | **Processed Ticket Rate By Type** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/9781%20processed%20ticket%20rate%20by%20type.md) |
+| `9782` | **Customer Revenue In March** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9782%20customer%20revenue%20in%20march.md) |
+| `9791` | **Views Per Keyword** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/9791%20views%20per%20keyword.md) |
+| `9794` | **Words With Two Vowels** | 🔴 `Hard` | Google | Data Transformation & Analytics | [View Solution](003%20Hard/9794%20words%20with%20two%20vowels.md) |
+| `9814` | **Counting Instances In Text** | 🔴 `Hard` | Google | Aggregations & Grouping | [View Solution](003%20Hard/9814%20counting%20instances%20in%20text.md) |
+| `9817` | **Count Occurrences Of Words In Drafts** | 🟡 `Medium` | Google | Date & Time Analytics | [View Solution](002%20Medium/9817%20count%20occurrences%20of%20words%20in%20drafts.md) |
+| `9818` | **File Contents Shuffle** | 🔴 `Hard` | Google | Data Transformation & Analytics | [View Solution](003%20Hard/9818%20file%20contents%20shuffle.md) |
+| `9823` | **Common Letters** | 🔴 `Hard` | Google | Data Transformation & Analytics | [View Solution](003%20Hard/9823%20common%20letters.md) |
+| `9845` | **April Admin Employees** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9845%20april%20admin%20employees.md) |
+| `9847` | **Workers By Department Since April** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9847%20workers%20by%20department%20since%20april.md) |
+| `9870` | **Highest Salary** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9870%20highest%20salary.md) |
+| `9881` | **Titanic Survivors And Non-survivors** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/9881%20titanic%20survivors%20and%20non%20survivors.md) |
+| `9892` | **Second Highest Salary** | 🟡 `Medium` | Tech Industry | Window Functions & Ranking | [View Solution](002%20Medium/9892%20second%20highest%20salary.md) |
+| `9895` | **Duplicate Emails** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9895%20duplicate%20emails.md) |
+| `9897` | **Highest Salary In Department** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](003%20Hard/9897%20highest%20salary%20in%20department.md) |
+| `9900` | **Median Salary** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/9900%20median%20salary.md) |
+| `9905` | **Highest Target Under Manager** | 🟢 `Easy` | Salesforce | Aggregations & Grouping | [View Solution](001%20Easy/9905%20highest%20target%20under%20manager.md) |
+| `9908` | **Customer Orders And Details** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/9908%20customer%20orders%20and%20details.md) |
+| `9909` | **Highest Number Of Orders** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/9909%20highest%20number%20of%20orders.md) |
+| `9913` | **Order Details** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9913%20order%20details.md) |
+| `9915` | **Highest Cost Orders** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/9915%20highest%20cost%20orders.md) |
+| `9924` | **Email Preference Missing** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9924%20email%20preference%20missing.md) |
+| `9942` | **Largest Olympics** | 🔴 `Hard` | ESPN | Aggregations & Grouping | [View Solution](003%20Hard/9942%20largest%20olympics.md) |
+| `10004` | **Find All Lyft Rides Which Happened On Rainy Days Before Noon** | 🟢 `Easy` | Lyft | Date & Time Analytics | [View Solution](001%20Easy/10004%20find%20all%20lyft%20rides%20which%20happened%20on%20rainy%20days%20b.md) |
+| `10005` | **Hour Of Highest Gas Expense** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10005%20hour%20of%20highest%20gas%20expense.md) |
+| `10006` | **Find The Averag Distance Traveled In Each Hour** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10006%20find%20the%20averag%20distance%20traveled%20in%20each%20hour.md) |
+| `10026` | **Aroma-based Winery Search.** | 🔴 `Hard` | Tech Industry | Aggregations & Grouping | [View Solution](003%20Hard/10026%20aroma%20based%20winery%20search.md) |
+| `10042` | **Top 3 Wineries In The World** | 🔴 `Hard` | Tech Industry | String & Text Processing | [View Solution](003%20Hard/10042%20top%203%20wineries%20in%20the%20world.md) |
+| `10046` | **Top 5 States With 5 Star Businesses** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10046%20top%205%20states%20with%205%20star%20businesses.md) |
+| `10049` | **Reviews Of Categories** | 🟡 `Medium` | Meta / Facebook | Aggregations & Grouping | [View Solution](002%20Medium/10049%20reviews%20of%20categories.md) |
+| `10060` | **Top Cool Votes** | 🟡 `Medium` | Yelp | Data Transformation & Analytics | [View Solution](002%20Medium/10060%20top%20cool%20votes.md) |
+| `10061` | **Popularity Of Hack** | 🟢 `Easy` | Meta / Facebook | Date & Time Analytics | [View Solution](001%20Easy/10061%20popularity%20of%20hack.md) |
+| `10065` | **Find Whether The Number Of Seniors Works At Meta Facebook** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/10065%20find%20whether%20the%20number%20of%20seniors%20works%20at%20meta%20f.md) |
+| `10068` | **User Email Labels** | 🟡 `Medium` | Google | Data Transformation & Analytics | [View Solution](002%20Medium/10068%20user%20email%20labels.md) |
+| `10073` | **Favorite Host Nationality** | 🟡 `Medium` | Airbnb | Data Transformation & Analytics | [View Solution](002%20Medium/10073%20favorite%20host%20nationality.md) |
+| `10077` | **Income By Title And Gender** | 🟡 `Medium` | Salesforce | Joins & Relational Data | [View Solution](002%20Medium/10077%20income%20by%20title%20and%20gender.md) |
+| `10078` | **Matching Similar Hosts And Guests** | 🟡 `Medium` | Airbnb | Joins & Relational Data | [View Solution](002%20Medium/10078%20matching%20similar%20hosts%20and%20guests.md) |
+| `10087` | **Find All Posts Which Were Reacted To With A Heart** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/10087%20find%20all%20posts%20which%20were%20reacted%20to%20with%20a%20heart.md) |
+| `10090` | **Find The Percentage Of Shipable Orders** | 🟡 `Medium` | City of Los Angeles | Window Functions & Ranking | [View Solution](002%20Medium/10090%20find%20the%20percentage%20of%20shipable%20orders.md) |
+| `10128` | **Abigail Breslin Nominations** | 🟢 `Easy` | Tech Industry | Date & Time Analytics | [View Solution](001%20Easy/10128%20abigail%20breslin%20nominations.md) |
+| `10134` | **Spam Posts** | 🟡 `Medium` | Meta / Facebook | Data Transformation & Analytics | [View Solution](002%20Medium/10134%20spam%20posts.md) |
+| `10142` | **No Order Customers** | 🟡 `Medium` | City of Los Angeles | Joins & Relational Data | [View Solution](002%20Medium/10142%20no%20order%20customers.md) |
+| `10148` | **Find The Top 5 Cities With The Most 5 Star Businesses** | 🔴 `Hard` | Tech Industry | Window Functions & Ranking | [View Solution](003%20Hard/10148%20find%20the%20top%205%20cities%20with%20the%20most%205%20star%20busines.md) |
+| `10159` | **Ranking Most Active Guests** | 🟡 `Medium` | Airbnb | Window Functions & Ranking | [View Solution](002%20Medium/10159%20ranking%20most%20active%20guests.md) |
+| `10161` | **Ranking Hosts By Beds** | 🟡 `Medium` | Tech Industry | Window Functions & Ranking | [View Solution](002%20Medium/10161%20ranking%20hosts%20by%20beds.md) |
+| `10164` | **Total Adwords Earnings** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10164%20total%20adwords%20earnings.md) |
+| `10167` | **Total Number Of Housing Units** | 🟢 `Easy` | Tech Industry | Date & Time Analytics | [View Solution](001%20Easy/10167%20total%20number%20of%20housing%20units.md) |
+| `10170` | **Gende With Most Doctor Appointments** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10170%20gende%20with%20most%20doctor%20appointments.md) |
+| `10171` | **Find The Genre Of The Person With The Most Number Of Oscar Winnings** | 🔴 `Hard` | Netflix | Joins & Relational Data | [View Solution](003%20Hard/10171%20find%20the%20genre%20of%20the%20person%20with%20the%20most%20number%20.md) |
+| `10172` | **Best Selling Item** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](003%20Hard/10172%20best%20selling%20item.md) |
+| `10176` | **Bikes Last Used** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/10176%20bikes%20last%20used.md) |
+| `10182` | **Number Of Streets Per Zip Code** | 🟡 `Medium` | Salesforce | Aggregations & Grouping | [View Solution](002%20Medium/10182%20number%20of%20streets%20per%20zip%20code.md) |
+| `10183` | **Total Cost Of Orders** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/10183%20total%20cost%20of%20orders.md) |
+| `10283` | **Find The Top-ranked Songs For The Past 30 Years.** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](002%20Medium/10283%20find%20the%20top%20ranked%20songs%20for%20the%20past%2030%20years.md) |
+| `10284` | **Popularity Percentage** | 🔴 `Hard` | Meta / Facebook | Aggregations & Grouping | [View Solution](003%20Hard/10284%20popularity%20percentage.md) |
+| `10285` | **Acceptance Rate By Date** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/10285%20acceptance%20rate%20by%20date.md) |
+| `10295` | **Most Active Users On Messenger** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/10295%20most%20active%20users%20on%20messenger.md) |
+| `10296` | **Meta/facebook Accounts** | 🟡 `Medium` | Meta / Facebook | Aggregations & Grouping | [View Solution](002%20Medium/10296%20meta%20facebook%20accounts.md) |
+| `10297` | **Comments Distribution** | 🔴 `Hard` | Meta / Facebook | Joins & Relational Data | [View Solution](003%20Hard/10297%20comments%20distribution.md) |
+| `10299` | **Finding Updated Records** | 🟢 `Easy` | Microsoft | Window Functions & Ranking | [View Solution](001%20Easy/10299%20finding%20updated%20records.md) |
+| `10300` | **Premium Vs Freemium** | 🟡 `Medium` | Microsoft | Joins & Relational Data | [View Solution](002%20Medium/10300%20premium%20vs%20freemium.md) |
+| `10301` | **Expensive Projects** | 🔴 `Hard` | Microsoft | Data Transformation & Analytics | [View Solution](003%20Hard/10301%20expensive%20projects.md) |
+| `10302` | **Distance Per Dollar** | 🔴 `Hard` | Uber | Date & Time Analytics | [View Solution](003%20Hard/10302%20distance%20per%20dollar.md) |
+| `10303` | **Top Percentile Fraud** | 🔴 `Hard` | Tech Industry | Window Functions & Ranking | [View Solution](003%20Hard/10303%20top%20percentile%20fraud.md) |
+| `10304` | **Risky Projects** | 🔴 `Hard` | LinkedIn | Data Transformation & Analytics | [View Solution](003%20Hard/10304%20risky%20projects.md) |
+| `10308` | **Salaries Differences** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/10308%20salaries%20differences.md) |
+| `10310` | **Class Performance** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/10310%20class%20performance.md) |
+| `10315` | **Cities With The Most Expensive Homes** | 🟡 `Medium` | Tech Industry | Filtering & Conditional Logic | [View Solution](002%20Medium/10315%20cities%20with%20the%20most%20expensive%20homes.md) |
+| `10318` | **New Products** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/10318%20new%20products.md) |
+| `10319` | **Monthly Percentage Difference** | 🔴 `Hard` | Salesforce | Window Functions & Ranking | [View Solution](003%20Hard/10319%20monthly%20percentage%20difference.md) |
+| `10322` | **Finding User Purchases** | 🟡 `Medium` | Amazon | Window Functions & Ranking | [View Solution](002%20Medium/10322%20finding%20user%20purchases.md) |
+| `10324` | **Distances Traveled** | 🔴 `Hard` | Lyft | Data Transformation & Analytics | [View Solution](003%20Hard/10324%20distances%20traveled.md) |
+| `10351` | **Activity Rank** | 🟡 `Medium` | Google | Window Functions & Ranking | [View Solution](002%20Medium/10351%20activity%20rank.md) |
+| `10352` | **Users By Average Session Time** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10352%20users%20by%20average%20session%20time.md) |
+| `10353` | **Workers With The Highest Salaries** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/10353%20workers%20with%20the%20highest%20salaries.md) |
+| `10354` | **Most Profitable Companies** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/10354%20most%20profitable%20companies.md) |
+| `10548` | **Top Actor Ratings By Genre** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10548%20top%20actor%20ratings%20by%20genre.md) |
+| `10553` | **Finding Purchases** | 🟡 `Medium` | Amazon | Window Functions & Ranking | [View Solution](002%20Medium/10553%20finding%20purchases.md) |
 
 ---
 
