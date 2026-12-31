@@ -39,3 +39,8 @@ FROM
     ) AS a
 WHERE a.rk = 2 OR a.cnt = 1;
 ```
+
+### Edge Cases & Review Notes
+
+- Double-check tie handling (`RANK` vs. `DENSE_RANK` vs. `ROW_NUMBER`).
+- Confirm tie-breaker sort columns and directions match the specification.
