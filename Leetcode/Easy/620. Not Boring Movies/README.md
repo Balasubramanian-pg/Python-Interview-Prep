@@ -2,3 +2,23 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 620. Not Boring Movies
+
+## Non-Boring Movies with Odd IDs
+
+## Overview
+
+> [!NOTE]  
+> This problem combines conditional filtering with sorting to identify interesting movies from a cinema database.
+
+## 1. Problem Description
+
+### 1.1 Table Structure
+
+> [!TIP]  
+> The Cinema table contains movie metadata including a unique ID, title, description and rating.
+
+## Solution
+
+*Solution coming soon.*
