@@ -14,3 +14,36 @@ This problem asks us to count experiments across all possible combinations of pl
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, outer joins to preserve unmatched rows, `GROUP BY` aggregation, `UNION` to combine result sets.
+
+### Reference SQL Solution
+
+```sql
+WITH Platforms AS (
+    SELECT 'Android' AS platform
+    UNION
+    SELECT 'IOS'
+    UNION
+    SELECT 'Web'
+),
+ExperimentTypes AS (
+    SELECT 'Reading' AS experiment_name
+    UNION
+    SELECT 'Sports'
+    UNION
+    SELECT 'Programming'
+),
+AllCombinations AS (
+    SELECT p.platform, e.experiment_name
+    FROM Platforms p
+    CROSS JOIN ExperimentTypes e
+)
+SELECT
+    a.platform,
+    a.experiment_name,
+    COUNT(e.experiment_id) AS num_experiments
+FROM AllCombinations a
+LEFT JOIN Experiments e
+    ON a.platform = e.platform
+    AND a.experiment_name = e.experiment_name
+GROUP BY a.platform, a.experiment_name
+```
