@@ -41,3 +41,8 @@ FROM Countries c
 JOIN NovemberWeather w ON c.country_id = w.country_id
 GROUP BY c.country_id, c.country_name;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
