@@ -151,7 +151,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10296]` **Meta/facebook Accounts**](002%20Medium/10296.%20Meta%20Facebook%20Accounts/README.md) — *Medium* (Aggregations & Grouping)
 - [`[10297]` **Comments Distribution**](003%20Hard/10297.%20Comments%20Distribution/README.md) — *Hard* (Joins & Relational Data)
 - [`[10352]` **Users By Average Session Time**](003%20Hard/10352.%20Users%20By%20Average%20Session%20Time/README.md) — *Hard* (Window Functions & Ranking)
-- [`[10548]` **Top Actor Ratings By Genre**](003%20Hard/10548%20top%20actor%20ratings%20by%20genre/README.md) — *Hard* (Window Functions & Ranking)
+- [`[10548]` **Top Actor Ratings By Genre**](003%20Hard/10548.%20Top%20Actor%20Ratings%20By%20Genre/README.md) — *Hard* (Window Functions & Ranking)
 
 ### Airbnb (9 Questions)
 - [`[9624]` **Accommodates-to-bed Ratio**](003%20Hard/9624%20accommodates%20to%20bed%20ratio/README.md) — *Hard* (Date & Time Analytics)
@@ -356,7 +356,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10322]` **Finding User Purchases**](002%20Medium/10322.%20Finding%20User%20Purchases/README.md) — *Medium* (Amazon)
 - [`[10351]` **Activity Rank**](002%20Medium/10351.%20Activity%20Rank/README.md) — *Medium* (Google)
 - [`[10352]` **Users By Average Session Time**](003%20Hard/10352.%20Users%20By%20Average%20Session%20Time/README.md) — *Hard* (Meta / Facebook)
-- [`[10548]` **Top Actor Ratings By Genre**](003%20Hard/10548%20top%20actor%20ratings%20by%20genre/README.md) — *Hard* (Meta / Facebook)
+- [`[10548]` **Top Actor Ratings By Genre**](003%20Hard/10548.%20Top%20Actor%20Ratings%20By%20Genre/README.md) — *Hard* (Meta / Facebook)
 - [`[10553]` **Finding Purchases**](002%20Medium/10553.%20Finding%20Purchases/README.md) — *Medium* (Amazon)
 
 ### Date & Time Analytics (17 Questions)
@@ -533,7 +533,7 @@ Essential reading for senior data engineering technical rounds:
 | `10352` | **Users By Average Session Time** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10352.%20Users%20By%20Average%20Session%20Time/README.md) |
 | `10353` | **Workers With The Highest Salaries** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/10353.%20Workers%20With%20The%20Highest%20Salaries/README.md) |
 | `10354` | **Most Profitable Companies** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/10354.%20Most%20Profitable%20Companies/README.md) |
-| `10548` | **Top Actor Ratings By Genre** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10548%20top%20actor%20ratings%20by%20genre/README.md) |
+| `10548` | **Top Actor Ratings By Genre** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10548.%20Top%20Actor%20Ratings%20By%20Genre/README.md) |
 | `10553` | **Finding Purchases** | 🟡 `Medium` | Amazon | Window Functions & Ranking | [View Solution](002%20Medium/10553.%20Finding%20Purchases/README.md) |
 
 ---
