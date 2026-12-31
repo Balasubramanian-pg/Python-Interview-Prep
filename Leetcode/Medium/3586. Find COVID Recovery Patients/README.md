@@ -19,4 +19,6 @@ Return `patient_id`, `patient_name`, `age`, and `recovery_time`, ordered by `rec
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Find each patient's earliest `'Positive'` test date, then join to `'Negative'` tests strictly after it to get the earliest recovery date and day difference.
