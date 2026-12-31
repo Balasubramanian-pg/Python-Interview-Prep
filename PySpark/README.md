@@ -165,7 +165,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10159]` **Ranking Most Active Guests**](002%20Medium/10159.%20Ranking%20Most%20Active%20Guests/README.md) — *Medium* (Window Functions & Ranking)
 
 ### Salesforce (8 Questions)
-- [`[2052]` **User Growth Rate**](003%20Hard/2052%20user%20growth%20rate/README.md) — *Hard* (Data Transformation & Analytics)
+- [`[2052]` **User Growth Rate**](003%20Hard/2052.%20User%20Growth%20Rate/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[2053]` **Retention Rate**](003%20Hard/2053%20retention%20rate/README.md) — *Hard* (Window Functions & Ranking)
 - [`[2054]` **Consecutive Days**](003%20Hard/2054%20consecutive%20days/README.md) — *Hard* (Window Functions & Ranking)
 - [`[2063]` **Change Of Currency Exchange Rates**](003%20Hard/2063%20change%20of%20currency%20exchange%20rates/README.md) — *Hard* (Date & Time Analytics)
@@ -313,7 +313,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2019]` **Top 2 Users With Most Calls**](003%20Hard/2019.%20Top%202%20Users%20With%20Most%20Calls/README.md) — *Hard* (Tech Industry)
 - [`[2033]` **Find The Most Profitable Location**](003%20Hard/2033.%20Find%20The%20Most%20Profitable%20Location/README.md) — *Hard* (Tech Industry)
 - [`[2049]` **Total Order Per Status Per Service**](003%20Hard/2049.%20Total%20Order%20Per%20Status%20Per%20Service/README.md) — *Hard* (Uber)
-- [`[2052]` **User Growth Rate**](003%20Hard/2052%20user%20growth%20rate/README.md) — *Hard* (Salesforce)
+- [`[2052]` **User Growth Rate**](003%20Hard/2052.%20User%20Growth%20Rate/README.md) — *Hard* (Salesforce)
 - [`[2055]` **Average Customers Per City**](003%20Hard/2055%20average%20customers%20per%20city/README.md) — *Hard* (LinkedIn)
 - [`[2060]` **Manager Of The Largest Department**](003%20Hard/2060%20manager%20of%20the%20largest%20department/README.md) — *Hard* (Tech Industry)
 - [`[2062]` **Questions In Second Quarter**](003%20Hard/2062%20questions%20in%20second%20quarter/README.md) — *Hard* (Meta / Facebook)
@@ -417,7 +417,7 @@ Essential reading for senior data engineering technical rounds:
 | `2049` | **Total Order Per Status Per Service** | 🔴 `Hard` | Uber | Data Transformation & Analytics | [View Solution](003%20Hard/2049.%20Total%20Order%20Per%20Status%20Per%20Service/README.md) |
 | `2050` | **Daily Active Users** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/2050.%20Daily%20Active%20Users/README.md) |
 | `2051` | **Monthly Active Users** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/2051.%20Monthly%20Active%20Users/README.md) |
-| `2052` | **User Growth Rate** | 🔴 `Hard` | Salesforce | Data Transformation & Analytics | [View Solution](003%20Hard/2052%20user%20growth%20rate/README.md) |
+| `2052` | **User Growth Rate** | 🔴 `Hard` | Salesforce | Data Transformation & Analytics | [View Solution](003%20Hard/2052.%20User%20Growth%20Rate/README.md) |
 | `2053` | **Retention Rate** | 🔴 `Hard` | Salesforce | Window Functions & Ranking | [View Solution](003%20Hard/2053%20retention%20rate/README.md) |
 | `2054` | **Consecutive Days** | 🔴 `Hard` | Salesforce | Window Functions & Ranking | [View Solution](003%20Hard/2054%20consecutive%20days/README.md) |
 | `2055` | **Average Customers Per City** | 🔴 `Hard` | LinkedIn | Data Transformation & Analytics | [View Solution](003%20Hard/2055%20average%20customers%20per%20city/README.md) |
