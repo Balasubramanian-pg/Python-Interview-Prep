@@ -107,3 +107,8 @@ FROM
 JOIN 
     FirstYearSales f ON s.product_id = f.product_id AND s.year = f.first_year;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
