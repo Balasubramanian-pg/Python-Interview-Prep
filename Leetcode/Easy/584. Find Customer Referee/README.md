@@ -11,4 +11,6 @@ To solve this problem, I need to identify customers who were not referred by the
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query filters and projects the required columns directly from the source table(s).
