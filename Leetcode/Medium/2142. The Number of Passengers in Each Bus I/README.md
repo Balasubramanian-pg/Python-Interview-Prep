@@ -21,3 +21,39 @@ Let's build the solution incrementally:
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, outer joins to preserve unmatched rows, `GROUP BY` aggregation, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH RankedBuses AS (
+    SELECT
+        bus_id,
+        arrival_time,
+        ROW_NUMBER() OVER (ORDER BY arrival_time) AS bus_rank
+    FROM
+        Buses
+),
+PassengerBusAssignment AS (
+    SELECT
+        p.passenger_id,
+        MIN(b.bus_rank) AS bus_rank
+    FROM
+        Passengers p
+    JOIN
+        RankedBuses b ON p.arrival_time <= b.arrival_time
+    GROUP BY
+        p.passenger_id
+)
+
+SELECT
+    b.bus_id,
+    COUNT(pba.passenger_id) AS passengers_cnt
+FROM
+    RankedBuses b
+LEFT JOIN
+    PassengerBusAssignment pba ON b.bus_rank = pba.bus_rank
+GROUP BY
+    b.bus_id
+ORDER BY
+    b.bus_id;
+```
