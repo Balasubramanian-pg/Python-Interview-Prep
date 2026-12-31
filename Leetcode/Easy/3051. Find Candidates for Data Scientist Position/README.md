@@ -35,3 +35,7 @@ WHERE EXISTS (SELECT 1 FROM Candidates c2 WHERE c2.candidate_id = c1.candidate_i
   AND EXISTS (SELECT 1 FROM Candidates c4 WHERE c4.candidate_id = c1.candidate_id AND c4.skill = 'PostgreSQL')
 ORDER BY c1.candidate_id;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
