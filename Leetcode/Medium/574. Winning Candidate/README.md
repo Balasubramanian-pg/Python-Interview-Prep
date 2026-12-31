@@ -42,3 +42,8 @@ FROM Candidate c
 JOIN VoteCounts v ON c.id = v.candidateId
 JOIN MaxVotes m ON v.vote_count = m.max_count;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
