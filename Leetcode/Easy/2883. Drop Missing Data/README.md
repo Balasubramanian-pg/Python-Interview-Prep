@@ -11,4 +11,6 @@ Given a pandas `DataFrame` named `students` with columns `student_id`, `name`, a
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Use `dropna(subset=['name'])` so only rows missing a `name` are removed.
