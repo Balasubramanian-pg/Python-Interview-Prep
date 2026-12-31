@@ -81,3 +81,8 @@ WHERE
 ORDER BY
     sc.student_id;
 ```
+
+### Edge Cases & Review Notes
+
+- Use `COUNT(DISTINCT ...)` carefully when source tables can contain duplicate rows.
+- Confirm tie-breaker sort columns and directions match the specification.
