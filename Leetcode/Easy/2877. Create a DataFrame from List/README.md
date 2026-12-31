@@ -23,3 +23,8 @@ import pandas as pd
 def createDataframe(student_data: list[list[int]]) -> pd.DataFrame:
     return pd.DataFrame(student_data, columns=['student_id', 'age'])
 ```
+
+### Edge Cases & Review Notes
+
+- Handles an empty input list gracefully (returns an empty DataFrame with both columns).
+- Preserves input row ordering and integer types.
