@@ -20,3 +20,25 @@ Return `person_name`.
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, window functions for ranking or row-to-row comparisons, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH CumulativeWeight AS (
+    SELECT
+        person_name,
+        turn,
+        SUM(weight) OVER (ORDER BY turn) AS running_total
+    FROM
+        Queue
+)
+SELECT
+    person_name
+FROM
+    CumulativeWeight
+WHERE
+    running_total <= 1000
+ORDER BY
+    turn DESC
+LIMIT 1;
+```
