@@ -35,3 +35,8 @@ WHERE
     AND b.available_from <= '2019-05-23'
 ORDER BY b.book_id;
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
+- Confirm tie-breaker sort columns and directions match the specification.
