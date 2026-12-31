@@ -170,7 +170,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2054]` **Consecutive Days**](003%20Hard/2054%20consecutive%20days.md) — *Hard* (Window Functions & Ranking)
 - [`[2063]` **Change Of Currency Exchange Rates**](003%20Hard/2063%20change%20of%20currency%20exchange%20rates.md) — *Hard* (Date & Time Analytics)
 - [`[9905]` **Highest Target Under Manager**](001%20Easy/9905%20highest%20target%20under%20manager/README.md) — *Easy* (Aggregations & Grouping)
-- [`[10077]` **Income By Title And Gender**](002%20Medium/10077%20income%20by%20title%20and%20gender.md) — *Medium* (Joins & Relational Data)
+- [`[10077]` **Income By Title And Gender**](002%20Medium/10077%20income%20by%20title%20and%20gender/README.md) — *Medium* (Joins & Relational Data)
 - [`[10182]` **Number Of Streets Per Zip Code**](002%20Medium/10182%20number%20of%20streets%20per%20zip%20code.md) — *Medium* (Aggregations & Grouping)
 - [`[10319]` **Monthly Percentage Difference**](003%20Hard/10319%20monthly%20percentage%20difference.md) — *Hard* (Window Functions & Ranking)
 
@@ -256,7 +256,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9913]` **Order Details**](001%20Easy/9913%20order%20details/README.md) — *Easy* (Tech Industry)
 - [`[9915]` **Highest Cost Orders**](001%20Easy/9915%20highest%20cost%20orders/README.md) — *Easy* (Tech Industry)
 - [`[10065]` **Find Whether The Number Of Seniors Works At Meta Facebook**](002%20Medium/10065%20find%20whether%20the%20number%20of%20seniors%20works%20at%20meta%20f/README.md) — *Medium* (Meta / Facebook)
-- [`[10077]` **Income By Title And Gender**](002%20Medium/10077%20income%20by%20title%20and%20gender.md) — *Medium* (Salesforce)
+- [`[10077]` **Income By Title And Gender**](002%20Medium/10077%20income%20by%20title%20and%20gender/README.md) — *Medium* (Salesforce)
 - [`[10078]` **Matching Similar Hosts And Guests**](002%20Medium/10078%20matching%20similar%20hosts%20and%20guests.md) — *Medium* (Airbnb)
 - [`[10087]` **Find All Posts Which Were Reacted To With A Heart**](002%20Medium/10087%20find%20all%20posts%20which%20were%20reacted%20to%20with%20a%20heart.md) — *Medium* (Meta / Facebook)
 - [`[10142]` **No Order Customers**](002%20Medium/10142%20no%20order%20customers.md) — *Medium* (City of Los Angeles)
@@ -492,7 +492,7 @@ Essential reading for senior data engineering technical rounds:
 | `10065` | **Find Whether The Number Of Seniors Works At Meta Facebook** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/10065%20find%20whether%20the%20number%20of%20seniors%20works%20at%20meta%20f/README.md) |
 | `10068` | **User Email Labels** | 🟡 `Medium` | Google | Data Transformation & Analytics | [View Solution](002%20Medium/10068%20user%20email%20labels/README.md) |
 | `10073` | **Favorite Host Nationality** | 🟡 `Medium` | Airbnb | Data Transformation & Analytics | [View Solution](002%20Medium/10073%20favorite%20host%20nationality/README.md) |
-| `10077` | **Income By Title And Gender** | 🟡 `Medium` | Salesforce | Joins & Relational Data | [View Solution](002%20Medium/10077%20income%20by%20title%20and%20gender.md) |
+| `10077` | **Income By Title And Gender** | 🟡 `Medium` | Salesforce | Joins & Relational Data | [View Solution](002%20Medium/10077%20income%20by%20title%20and%20gender/README.md) |
 | `10078` | **Matching Similar Hosts And Guests** | 🟡 `Medium` | Airbnb | Joins & Relational Data | [View Solution](002%20Medium/10078%20matching%20similar%20hosts%20and%20guests.md) |
 | `10087` | **Find All Posts Which Were Reacted To With A Heart** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/10087%20find%20all%20posts%20which%20were%20reacted%20to%20with%20a%20heart.md) |
 | `10090` | **Find The Percentage Of Shipable Orders** | 🟡 `Medium` | City of Los Angeles | Window Functions & Ranking | [View Solution](002%20Medium/10090%20find%20the%20percentage%20of%20shipable%20orders.md) |
