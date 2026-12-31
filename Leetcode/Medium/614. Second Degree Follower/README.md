@@ -39,3 +39,7 @@ GROUP BY
 ORDER BY
     follower;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
