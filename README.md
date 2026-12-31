@@ -309,7 +309,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1440. Evaluate Boolean Expression](Leetcode/Medium/1440.%20Evaluate%20Boolean%20Expression/README.md)
 - [1445. Apples & Oranges](Leetcode/Medium/1445.%20Apples%20%26%20Oranges/README.md)
 - [1454. Active Users](Leetcode/Medium/1454.%20Active%20Users/README.md)
-- [1459. Rectangles Area](Leetcode/Medium/1459.%20Rectangles%20Area.md)
+- [1459. Rectangles Area](Leetcode/Medium/1459.%20Rectangles%20Area/README.md)
 - [1468. Calculate Salaries](Leetcode/Medium/1468.%20Calculate%20Salaries.md)
 - [1501. Countries You Can Safely Invest In](Leetcode/Medium/1501.%20Countries%20You%20Can%20Safely%20Invest%20In.md)
 - [1532. The Most Recent Three Orders](Leetcode/Medium/1532.%20The%20Most%20Recent%20Three%20Orders.md)
