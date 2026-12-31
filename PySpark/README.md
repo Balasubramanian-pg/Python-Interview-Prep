@@ -135,7 +135,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2004]` **Number Of Comments Per User In Past 30 Days**](003%20Hard/2004%20number%20of%20comments%20per%20user%20in%20past%2030%20days/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[2005]` **Share Of Active Users**](003%20Hard/2005%20share%20of%20active%20users/README.md) — *Hard* (Aggregations & Grouping)
 - [`[2006]` **Users Activity Per Month Day**](001%20Easy/2006%20users%20activity%20per%20month%20day/README.md) — *Easy* (Aggregations & Grouping)
-- [`[2007]` **Rank Variance Per Country**](003%20Hard/2007%20rank%20variance%20per%20country.md) — *Hard* (Filtering & Conditional Logic)
+- [`[2007]` **Rank Variance Per Country**](003%20Hard/2007%20rank%20variance%20per%20country/README.md) — *Hard* (Filtering & Conditional Logic)
 - [`[2062]` **Questions In Second Quarter**](003%20Hard/2062%20questions%20in%20second%20quarter.md) — *Hard* (Data Transformation & Analytics)
 - [`[9781]` **Processed Ticket Rate By Type**](002%20Medium/9781%20processed%20ticket%20rate%20by%20type/README.md) — *Medium* (Joins & Relational Data)
 - [`[9791]` **Views Per Keyword**](003%20Hard/9791%20views%20per%20keyword.md) — *Hard* (Data Transformation & Analytics)
@@ -379,7 +379,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10302]` **Distance Per Dollar**](003%20Hard/10302%20distance%20per%20dollar/README.md) — *Hard* (Uber)
 
 ### Filtering & Conditional Logic (5 Questions)
-- [`[2007]` **Rank Variance Per Country**](003%20Hard/2007%20rank%20variance%20per%20country.md) — *Hard* (Meta / Facebook)
+- [`[2007]` **Rank Variance Per Country**](003%20Hard/2007%20rank%20variance%20per%20country/README.md) — *Hard* (Meta / Facebook)
 - [`[2036]` **Lowest Revenue Generated Restaurants**](003%20Hard/2036%20lowest%20revenue%20generated%20restaurants.md) — *Hard* (DoorDash)
 - [`[2079]` **City With Most Customers**](003%20Hard/2079%20city%20with%20most%20customers.md) — *Hard* (Lyft)
 - [`[9636]` **Cheapest Neighborhoods With Real Beds And Internet**](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet.md) — *Hard* (Airbnb)
@@ -403,7 +403,7 @@ Essential reading for senior data engineering technical rounds:
 | `2004` | **Number Of Comments Per User In Past 30 Days** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/2004%20number%20of%20comments%20per%20user%20in%20past%2030%20days/README.md) |
 | `2005` | **Share Of Active Users** | 🔴 `Hard` | Meta / Facebook | Aggregations & Grouping | [View Solution](003%20Hard/2005%20share%20of%20active%20users/README.md) |
 | `2006` | **Users Activity Per Month Day** | 🟢 `Easy` | Meta / Facebook | Aggregations & Grouping | [View Solution](001%20Easy/2006%20users%20activity%20per%20month%20day/README.md) |
-| `2007` | **Rank Variance Per Country** | 🔴 `Hard` | Meta / Facebook | Filtering & Conditional Logic | [View Solution](003%20Hard/2007%20rank%20variance%20per%20country.md) |
+| `2007` | **Rank Variance Per Country** | 🔴 `Hard` | Meta / Facebook | Filtering & Conditional Logic | [View Solution](003%20Hard/2007%20rank%20variance%20per%20country/README.md) |
 | `2012` | **Viewers Turned Streamers** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2012%20viewers%20turned%20streamers.md) |
 | `2018` | **Inactive Free Users** | 🔴 `Hard` | Tech Industry | Date & Time Analytics | [View Solution](003%20Hard/2018%20inactive%20free%20users.md) |
 | `2019` | **Top 2 Users With Most Calls** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2019%20top%202%20users%20with%20most%20calls.md) |
