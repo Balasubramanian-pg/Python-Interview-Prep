@@ -23,3 +23,8 @@ import pandas as pd
 def dropDuplicateEmails(customers: pd.DataFrame) -> pd.DataFrame:
     return customers.drop_duplicates(subset='email', keep='first')
 ```
+
+### Edge Cases & Review Notes
+
+- Preserves the first row's original `customer_id` and `name`.
+- Does not mutate the input unless `inplace=True`.
