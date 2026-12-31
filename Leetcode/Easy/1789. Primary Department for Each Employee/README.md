@@ -39,3 +39,8 @@ HAVING COUNT(*) = 1
 
 ORDER BY employee_id;
 ```
+
+### Edge Cases & Review Notes
+
+- Keep row-level filters in `WHERE` and group-level filters in `HAVING`.
+- Confirm tie-breaker sort columns and directions match the specification.
