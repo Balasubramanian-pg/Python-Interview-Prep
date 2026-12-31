@@ -232,7 +232,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2877. Create A Dataframe From List](Leetcode/Easy/2877.%20Create%20a%20DataFrame%20from%20List/README.md)
 - [2878. Get The Size Of A Dataframe](Leetcode/Easy/2878.%20Get%20the%20Size%20of%20a%20DataFrame/README.md)
 - [2879. Display The First Three Rows](Leetcode/Easy/2879.%20Display%20the%20First%20Three%20Rows/README.md)
-- [2880. Select Data](Leetcode/Easy/2880.%20Select%20Data.md)
+- [2880. Select Data](Leetcode/Easy/2880.%20Select%20Data/README.md)
 - [2881. Create A New Column](Leetcode/Easy/2881.%20Create%20a%20New%20Column.md)
 - [2882. Drop Duplicate Rows](Leetcode/Easy/2882.%20Drop%20Duplicate%20Rows.md)
 - [2883. Drop Missing Data](Leetcode/Easy/2883.%20Drop%20Missing%20Data.md)
