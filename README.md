@@ -257,7 +257,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [3358. Books With Null Ratings](Leetcode/Easy/3358.%20Books%20with%20NULL%20Ratings/README.md)
 - [3415. Find Products With Three Consecutive Digits](Leetcode/Easy/3415.%20Find%20Products%20with%20Three%20Consecutive%20Digits/README.md)
 - [3436. Find Valid Emails](Leetcode/Easy/3436.%20Find%20Valid%20Emails/README.md)
-- [3465. Find Products With Valid Serial Numbers](Leetcode/Easy/3465.%20Find%20Products%20with%20Valid%20Serial%20Numbers.md)
+- [3465. Find Products With Valid Serial Numbers](Leetcode/Easy/3465.%20Find%20Products%20with%20Valid%20Serial%20Numbers/README.md)
 - [3570. Find Books With No Available Copies](Leetcode/Easy/3570.%20Find%20Books%20with%20No%20Available%20Copies.md)
 - [511. Game Play Analysis I](Leetcode/Easy/511.%20Game%20Play%20Analysis%20I.md)
 - [512. Game Play Analysis Ii](Leetcode/Easy/512.%20Game%20Play%20Analysis%20II.md)
