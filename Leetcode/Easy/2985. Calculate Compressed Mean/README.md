@@ -19,3 +19,14 @@ Table: `Orders`
 ### Approach
 
 The reference SQL query filters and projects the required columns directly from the source table(s).
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    -- Divide total items by total orders to get the average
+    CAST(SUM(item_count * order_occurrences) AS DECIMAL) / SUM(order_occurrences) AS raw_average
+FROM Orders;
+-- This performs the division of total items by total orders.
+-- Casting to DECIMAL ensures that we get a decimal result for the average.
+```
