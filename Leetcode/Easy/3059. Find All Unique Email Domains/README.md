@@ -24,3 +24,15 @@ Date: 2025-07-29
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    REGEXP_EXTRACT(email, r'@(.+)$') AS email_domain,
+    COUNT(*) AS count
+FROM Emails
+WHERE REGEXP_EXTRACT(email, r'@(.+)$') LIKE '%.com'
+GROUP BY email_domain
+ORDER BY email_domain;
+```
