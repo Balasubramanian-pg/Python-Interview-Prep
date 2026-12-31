@@ -455,7 +455,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2362. Generate The Invoice](Leetcode/Hard/2362.%20Generate%20the%20Invoice/README.md)
 - [2474. Customers With Strictly Increasing Purchases](Leetcode/Hard/2474.%20Customers%20With%20Strictly%20Increasing%20Purchases/README.md)
 - [2494. Merge Overlapping Events In The Same Hall](Leetcode/Hard/2494.%20Merge%20Overlapping%20Events%20in%20the%20Same%20Hall/README.md)
-- [262. Trips And Users](Leetcode/Hard/262.%20Trips%20and%20Users.md)
+- [262. Trips And Users](Leetcode/Hard/262.%20Trips%20and%20Users/README.md)
 - [2701. Consecutive Transactions With Increasing Amounts](Leetcode/Hard/2701.%20Consecutive%20Transactions%20with%20Increasing%20Amounts.md)
 - [2720. Popularity Percentage](Leetcode/Hard/2720.%20Popularity%20Percentage.md)
 - [2752. Customers With Maximum Number Of Transactions On Consecutive Days](Leetcode/Hard/2752.%20Customers%20with%20Maximum%20Number%20of%20Transactions%20on%20Consecutive%20Days.md)
