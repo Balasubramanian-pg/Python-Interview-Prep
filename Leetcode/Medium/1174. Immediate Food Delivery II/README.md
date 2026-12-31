@@ -36,3 +36,8 @@ WHERE (customer_id, order_date) IN (
     GROUP BY customer_id
 );
 ```
+
+### Edge Cases & Review Notes
+
+- Each customer has exactly one first order by problem definition.
+- Multiply by `100.0` before rounding to avoid integer truncation in non-MySQL engines.
