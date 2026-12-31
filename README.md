@@ -288,7 +288,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1112. Highest Grade For Each Student](Leetcode/Medium/1112.%20Highest%20Grade%20For%20Each%20Student/README.md)
 - [1126. Active Businesses](Leetcode/Medium/1126.%20Active%20Businesses/README.md)
 - [1132. Reported Posts Ii](Leetcode/Medium/1132.%20Reported%20Posts%20II/README.md)
-- [1149. Article Views Ii](Leetcode/Medium/1149.%20Article%20Views%20II.md)
+- [1149. Article Views Ii](Leetcode/Medium/1149.%20Article%20Views%20II/README.md)
 - [1158. Market Analysis I](Leetcode/Medium/1158.%20Market%20Analysis%20I.md)
 - [1164. Product Price At A Given Date](Leetcode/Medium/1164.%20Product%20Price%20at%20a%20Given%20Date.md)
 - [1174. Immediate Food Delivery Ii](Leetcode/Medium/1174.%20Immediate%20Food%20Delivery%20II.md)
