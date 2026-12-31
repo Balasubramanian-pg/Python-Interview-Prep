@@ -335,7 +335,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1875. Group Employees Of The Same Salary](Leetcode/Medium/1875.%20Group%20Employees%20of%20the%20Same%20Salary/README.md)
 - [1907. Count Salary Categories](Leetcode/Medium/1907.%20Count%20Salary%20Categories/README.md)
 - [1934. Confirmation Rate](Leetcode/Medium/1934.%20Confirmation%20Rate/README.md)
-- [1949. Strong Friendship](Leetcode/Medium/1949.%20Strong%20Friendship.md)
+- [1949. Strong Friendship](Leetcode/Medium/1949.%20Strong%20Friendship/README.md)
 - [1951. All The Pairs With The Maximum Number Of Common Followers](Leetcode/Medium/1951.%20All%20the%20Pairs%20With%20the%20Maximum%20Number%20of%20Common%20Followers.md)
 - [1988. Find Cutoff Score For Each School](Leetcode/Medium/1988.%20Find%20Cutoff%20Score%20for%20Each%20School.md)
 - [1990. Count The Number Of Experiments](Leetcode/Medium/1990.%20Count%20the%20Number%20of%20Experiments.md)
