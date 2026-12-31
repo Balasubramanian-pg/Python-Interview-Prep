@@ -11,4 +11,6 @@ The task is to find the total score for each gender on each day, with results or
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using table joins to combine related entities, `GROUP BY` aggregation, `ORDER BY` to match required output ordering.
