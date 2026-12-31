@@ -647,7 +647,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 9642 - Find The Number Of Unique Properties](PySpark/003%20Hard/9642%20find%20the%20number%20of%20unique%20properties/README.md)
 - [StrataScratch Question ID: 9680 - Most Profitable Companies](PySpark/003%20Hard/9680%20most%20profitable%20companies/README.md)
 - [StrataScratch Question ID: 9791 - Views Per Keyword](PySpark/003%20Hard/9791%20views%20per%20keyword/README.md)
-- [StrataScratch Question ID: 9794 - Words With Two Vowels](PySpark/003%20Hard/9794%20words%20with%20two%20vowels.md)
+- [StrataScratch Question ID: 9794 - Words With Two Vowels](PySpark/003%20Hard/9794%20words%20with%20two%20vowels/README.md)
 - [StrataScratch Question ID: 9814 - Counting Instances In Text](PySpark/003%20Hard/9814%20counting%20instances%20in%20text.md)
 - [StrataScratch Question ID: 9818 - File Contents Shuffle](PySpark/003%20Hard/9818%20file%20contents%20shuffle.md)
 - [StrataScratch Question ID: 9823 - Common Letters](PySpark/003%20Hard/9823%20common%20letters.md)
