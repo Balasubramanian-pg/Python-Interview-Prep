@@ -2,3 +2,19 @@
 Difficulty: Medium
 Date: 2025-07-29
 ---
+
+# 626. Exchange Seats
+
+## Problem
+
+Swap the seat `id` of every **two consecutive students**. If the total number of students is odd, the last student's `id` remains unchanged.
+
+**Table:**
+- **`Seat`**: `id` (`int`, PK), `student` (`varchar`)
+
+**Output:**
+Return `id` and `student`, ordered by `id ASC`.
+
+## Solution
+
+*Solution coming soon.*
