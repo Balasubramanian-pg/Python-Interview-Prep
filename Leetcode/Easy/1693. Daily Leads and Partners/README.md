@@ -32,3 +32,8 @@ SELECT
 FROM DailySales
 GROUP BY date_id, make_name;
 ```
+
+### Edge Cases & Review Notes
+
+- Always use `COUNT(DISTINCT ...)` because duplicate pairs are allowed in `DailySales`.
+- Result ordering is not constrained.
