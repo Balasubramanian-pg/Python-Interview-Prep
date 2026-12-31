@@ -14,3 +14,12 @@ Given a pandas `DataFrame` named `employees`, return a `DataFrame` containing on
 ### Approach
 
 Use `DataFrame.head(3)` to slice the first three rows cleanly.
+
+### Python (Pandas) Solution
+
+```python
+import pandas as pd
+
+def selectFirstRows(employees: pd.DataFrame) -> pd.DataFrame:
+    return employees.head(3)
+```
