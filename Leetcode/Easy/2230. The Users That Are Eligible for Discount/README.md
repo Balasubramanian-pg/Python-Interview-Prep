@@ -30,3 +30,7 @@ AND time_stamp >= '2022-03-08 00:00:00'
 AND time_stamp < '2022-03-21 00:00:00'
 ORDER BY user_id
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
