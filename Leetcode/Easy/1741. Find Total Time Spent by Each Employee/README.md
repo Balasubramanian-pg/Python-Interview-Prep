@@ -11,4 +11,6 @@ To solve this problem, I need to calculate the total time each employee spent in
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using `GROUP BY` aggregation, `ORDER BY` to match required output ordering.
