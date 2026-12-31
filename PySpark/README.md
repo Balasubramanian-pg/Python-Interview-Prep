@@ -190,7 +190,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10553]` **Finding Purchases**](002%20Medium/10553.%20Finding%20Purchases/README.md) — *Medium* (Window Functions & Ranking)
 
 ### Lyft (3 Questions)
-- [`[2079]` **City With Most Customers**](003%20Hard/2079%20city%20with%20most%20customers/README.md) — *Hard* (Filtering & Conditional Logic)
+- [`[2079]` **City With Most Customers**](003%20Hard/2079.%20City%20With%20Most%20Customers/README.md) — *Hard* (Filtering & Conditional Logic)
 - [`[10004]` **Find All Lyft Rides Which Happened On Rainy Days Before Noon**](001%20Easy/10004.%20Find%20All%20Lyft%20Rides%20Which%20Happened%20On%20Rainy%20Days%20B/README.md) — *Easy* (Date & Time Analytics)
 - [`[10324]` **Distances Traveled**](003%20Hard/10324.%20Distances%20Traveled/README.md) — *Hard* (Data Transformation & Analytics)
 
@@ -381,7 +381,7 @@ Essential reading for senior data engineering technical rounds:
 ### Filtering & Conditional Logic (5 Questions)
 - [`[2007]` **Rank Variance Per Country**](003%20Hard/2007.%20Rank%20Variance%20Per%20Country/README.md) — *Hard* (Meta / Facebook)
 - [`[2036]` **Lowest Revenue Generated Restaurants**](003%20Hard/2036.%20Lowest%20Revenue%20Generated%20Restaurants/README.md) — *Hard* (DoorDash)
-- [`[2079]` **City With Most Customers**](003%20Hard/2079%20city%20with%20most%20customers/README.md) — *Hard* (Lyft)
+- [`[2079]` **City With Most Customers**](003%20Hard/2079.%20City%20With%20Most%20Customers/README.md) — *Hard* (Lyft)
 - [`[9636]` **Cheapest Neighborhoods With Real Beds And Internet**](003%20Hard/9636%20cheapest%20neighborhoods%20with%20real%20beds%20and%20internet/README.md) — *Hard* (Airbnb)
 - [`[10315]` **Cities With The Most Expensive Homes**](002%20Medium/10315.%20Cities%20With%20The%20Most%20Expensive%20Homes/README.md) — *Medium* (Tech Industry)
 
@@ -429,7 +429,7 @@ Essential reading for senior data engineering technical rounds:
 | `2063` | **Change Of Currency Exchange Rates** | 🔴 `Hard` | Salesforce | Date & Time Analytics | [View Solution](003%20Hard/2063.%20Change%20Of%20Currency%20Exchange%20Rates/README.md) |
 | `2072` | **Active Users Per Platform** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/2072.%20Active%20Users%20Per%20Platform/README.md) |
 | `2075` | **Homework Results** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2075.%20Homework%20Results/README.md) |
-| `2079` | **City With Most Customers** | 🔴 `Hard` | Lyft | Filtering & Conditional Logic | [View Solution](003%20Hard/2079%20city%20with%20most%20customers/README.md) |
+| `2079` | **City With Most Customers** | 🔴 `Hard` | Lyft | Filtering & Conditional Logic | [View Solution](003%20Hard/2079.%20City%20With%20Most%20Customers/README.md) |
 | `2097` | **Premium Accounts** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2097.%20Premium%20Accounts/README.md) |
 | `2099` | **Election Results** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2099.%20Election%20Results/README.md) |
 | `2102` | **Flags Per Video** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/2102.%20Flags%20Per%20Video/README.md) |
