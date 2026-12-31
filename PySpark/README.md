@@ -204,7 +204,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2036]` **Lowest Revenue Generated Restaurants**](003%20Hard/2036.%20Lowest%20Revenue%20Generated%20Restaurants/README.md) — *Hard* (Filtering & Conditional Logic)
 
 ### Uber (2 Questions)
-- [`[2049]` **Total Order Per Status Per Service**](003%20Hard/2049%20total%20order%20per%20status%20per%20service/README.md) — *Hard* (Data Transformation & Analytics)
+- [`[2049]` **Total Order Per Status Per Service**](003%20Hard/2049.%20Total%20Order%20Per%20Status%20Per%20Service/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[10302]` **Distance Per Dollar**](003%20Hard/10302.%20Distance%20Per%20Dollar/README.md) — *Hard* (Date & Time Analytics)
 
 ### LinkedIn (2 Questions)
@@ -312,7 +312,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2012]` **Viewers Turned Streamers**](003%20Hard/2012.%20Viewers%20Turned%20Streamers/README.md) — *Hard* (Tech Industry)
 - [`[2019]` **Top 2 Users With Most Calls**](003%20Hard/2019.%20Top%202%20Users%20With%20Most%20Calls/README.md) — *Hard* (Tech Industry)
 - [`[2033]` **Find The Most Profitable Location**](003%20Hard/2033.%20Find%20The%20Most%20Profitable%20Location/README.md) — *Hard* (Tech Industry)
-- [`[2049]` **Total Order Per Status Per Service**](003%20Hard/2049%20total%20order%20per%20status%20per%20service/README.md) — *Hard* (Uber)
+- [`[2049]` **Total Order Per Status Per Service**](003%20Hard/2049.%20Total%20Order%20Per%20Status%20Per%20Service/README.md) — *Hard* (Uber)
 - [`[2052]` **User Growth Rate**](003%20Hard/2052%20user%20growth%20rate/README.md) — *Hard* (Salesforce)
 - [`[2055]` **Average Customers Per City**](003%20Hard/2055%20average%20customers%20per%20city/README.md) — *Hard* (LinkedIn)
 - [`[2060]` **Manager Of The Largest Department**](003%20Hard/2060%20manager%20of%20the%20largest%20department/README.md) — *Hard* (Tech Industry)
@@ -414,7 +414,7 @@ Essential reading for senior data engineering technical rounds:
 | `2035` | **Avg Order Cost During Rush Hours** | 🔴 `Hard` | DoorDash | Date & Time Analytics | [View Solution](003%20Hard/2035.%20Avg%20Order%20Cost%20During%20Rush%20Hours/README.md) |
 | `2036` | **Lowest Revenue Generated Restaurants** | 🔴 `Hard` | DoorDash | Filtering & Conditional Logic | [View Solution](003%20Hard/2036.%20Lowest%20Revenue%20Generated%20Restaurants/README.md) |
 | `2039` | **Products Report Summary** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2039.%20Products%20Report%20Summary/README.md) |
-| `2049` | **Total Order Per Status Per Service** | 🔴 `Hard` | Uber | Data Transformation & Analytics | [View Solution](003%20Hard/2049%20total%20order%20per%20status%20per%20service/README.md) |
+| `2049` | **Total Order Per Status Per Service** | 🔴 `Hard` | Uber | Data Transformation & Analytics | [View Solution](003%20Hard/2049.%20Total%20Order%20Per%20Status%20Per%20Service/README.md) |
 | `2050` | **Daily Active Users** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/2050.%20Daily%20Active%20Users/README.md) |
 | `2051` | **Monthly Active Users** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/2051.%20Monthly%20Active%20Users/README.md) |
 | `2052` | **User Growth Rate** | 🔴 `Hard` | Salesforce | Data Transformation & Analytics | [View Solution](003%20Hard/2052%20user%20growth%20rate/README.md) |
