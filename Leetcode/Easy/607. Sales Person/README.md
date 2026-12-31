@@ -11,4 +11,6 @@ To solve this problem, I need to identify salespersons who have never made any s
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using table joins to combine related entities, `DISTINCT` to eliminate duplicates.
