@@ -14,3 +14,20 @@ To solve this problem, I need to calculate the total distance traveled by each u
 ### Approach
 
 The reference SQL query solves this problem using outer joins to preserve unmatched rows, `GROUP BY` aggregation, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    u.name,
+    COALESCE(SUM(r.distance), 0) AS travelled_distance
+FROM
+    Users u
+LEFT JOIN
+    Rides r ON u.id = r.user_id
+GROUP BY
+    u.id, u.name
+ORDER BY
+    travelled_distance DESC,
+    name ASC;
+```
