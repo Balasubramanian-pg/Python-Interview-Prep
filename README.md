@@ -395,7 +395,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [3308. Find Top Performing Driver](Leetcode/Medium/3308.%20Find%20Top%20Performing%20Driver/README.md)
 - [3322. Premier League Table Ranking Iii](Leetcode/Medium/3322.%20Premier%20League%20Table%20Ranking%20III/README.md)
 - [3328. Find Cities In Each State Ii](Leetcode/Medium/3328.%20Find%20Cities%20in%20Each%20State%20II/README.md)
-- [3338. Second Highest Salary Ii](Leetcode/Medium/3338.%20Second%20Highest%20Salary%20II.md)
+- [3338. Second Highest Salary Ii](Leetcode/Medium/3338.%20Second%20Highest%20Salary%20II/README.md)
 - [3421. Find Students Who Improved](Leetcode/Medium/3421.%20Find%20Students%20Who%20Improved.md)
 - [3475. Dna Pattern Recognition](Leetcode/Medium/3475.%20DNA%20Pattern%20Recognition.md)
 - [3497. Analyze Subscription Conversion](Leetcode/Medium/3497.%20Analyze%20Subscription%20Conversion.md)
