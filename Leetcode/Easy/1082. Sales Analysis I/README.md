@@ -39,3 +39,7 @@ HAVING
         ) AS seller_totals
     );
 ```
+
+### Edge Cases & Review Notes
+
+- Keep row-level filters in `WHERE` and group-level filters in `HAVING`.
