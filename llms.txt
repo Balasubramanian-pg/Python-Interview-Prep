@@ -323,7 +323,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [1949. Strong Friendship](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1949.%20Strong%20Friendship/README.md)
 - [1951. All The Pairs With The Maximum Number Of Common Followers](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1951.%20All%20the%20Pairs%20With%20the%20Maximum%20Number%20of%20Common%20Followers/README.md)
 - [1988. Find Cutoff Score For Each School](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1988.%20Find%20Cutoff%20Score%20for%20Each%20School/README.md)
-- [1990. Count The Number Of Experiments](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1990.%20Count%20the%20Number%20of%20Experiments.md)
+- [1990. Count The Number Of Experiments](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1990.%20Count%20the%20Number%20of%20Experiments/README.md)
 - [2020. Number Of Accounts That Did Not Stream](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2020.%20Number%20of%20Accounts%20That%20Did%20Not%20Stream.md)
 - [2041. Accepted Candidates From The Interviews](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2041.%20Accepted%20Candidates%20From%20the%20Interviews.md)
 - [2051. The Category Of Each Member In The Store](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2051.%20The%20Category%20of%20Each%20Member%20in%20the%20Store.md)
