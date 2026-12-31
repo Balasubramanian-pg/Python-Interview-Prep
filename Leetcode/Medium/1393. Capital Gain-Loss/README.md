@@ -82,3 +82,17 @@ Return the result table in any order.
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `CASE WHEN` conditional logic, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT 
+    stock_name,
+    SUM(CASE WHEN operation = 'Sell' THEN price ELSE -price END) AS capital_gain_loss
+FROM 
+    Stocks
+GROUP BY 
+    stock_name
+ORDER BY 
+    stock_name;
+```
