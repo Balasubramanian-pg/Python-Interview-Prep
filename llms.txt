@@ -82,7 +82,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [1069. Product Sales Analysis Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1069.%20Product%20Sales%20Analysis%20II/README.md)
 - [1075. Project Employees I](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1075.%20Project%20Employees%20I/README.md)
 - [1076. Project Employees Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1076.%20Project%20Employees%20II/README.md)
-- [1082. Sales Analysis I](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1082.%20Sales%20Analysis%20I.md)
+- [1082. Sales Analysis I](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1082.%20Sales%20Analysis%20I/README.md)
 - [1083. Sales Analysis Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1083.%20Sales%20Analysis%20II.md)
 - [1084. Sales Analysis Iii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1084.%20Sales%20Analysis%20III.md)
 - [1113. Reported Posts](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/1113.%20Reported%20Posts.md)
