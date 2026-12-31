@@ -2,3 +2,13 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 2884. Modify Columns
+
+## Problem
+
+Given a pandas `DataFrame` named `employees` with columns `name` and `salary`, modify the `salary` column in place by multiplying every employee's salary by `2`, and return the `DataFrame`.
+
+## Solution
+
+*Solution coming soon.*
