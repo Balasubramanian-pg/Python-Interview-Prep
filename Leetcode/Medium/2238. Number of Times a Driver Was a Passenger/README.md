@@ -28,3 +28,7 @@ FROM Rides r1
 LEFT JOIN Rides r2 ON r1.driver_id = r2.passenger_id
 GROUP BY r1.driver_id
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
