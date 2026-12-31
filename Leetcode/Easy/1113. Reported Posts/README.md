@@ -33,3 +33,8 @@ WHERE action_date = '2019-07-04'
   AND extra IS NOT NULL
 GROUP BY extra;
 ```
+
+### Edge Cases & Review Notes
+
+- Use `COUNT(DISTINCT post_id)` because the same post can be reported multiple times.
+- Exclude rows where `extra IS NULL`.
