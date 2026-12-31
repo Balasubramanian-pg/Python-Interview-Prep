@@ -212,7 +212,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10304]` **Risky Projects**](003%20Hard/10304%20risky%20projects/README.md) — *Hard* (Data Transformation & Analytics)
 
 ### Netflix (2 Questions)
-- [`[2163]` **Sorting Movies By Duration Time**](002%20Medium/2163%20sorting%20movies%20by%20duration%20time/README.md) — *Medium* (Date & Time Analytics)
+- [`[2163]` **Sorting Movies By Duration Time**](002%20Medium/2163.%20Sorting%20Movies%20By%20Duration%20Time/README.md) — *Medium* (Date & Time Analytics)
 - [`[10171]` **Find The Genre Of The Person With The Most Number Of Oscar Winnings**](003%20Hard/10171%20find%20the%20genre%20of%20the%20person%20with%20the%20most%20number%20/README.md) — *Hard* (Joins & Relational Data)
 
 ### City of Los Angeles (2 Questions)
@@ -365,7 +365,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2057]` **Weight For First Shipment**](003%20Hard/2057%20weight%20for%20first%20shipment/README.md) — *Hard* (Amazon)
 - [`[2059]` **Player With Longest Streak**](003%20Hard/2059%20player%20with%20longest%20streak/README.md) — *Hard* (Tech Industry)
 - [`[2063]` **Change Of Currency Exchange Rates**](003%20Hard/2063%20change%20of%20currency%20exchange%20rates/README.md) — *Hard* (Salesforce)
-- [`[2163]` **Sorting Movies By Duration Time**](002%20Medium/2163%20sorting%20movies%20by%20duration%20time/README.md) — *Medium* (Netflix)
+- [`[2163]` **Sorting Movies By Duration Time**](002%20Medium/2163.%20Sorting%20Movies%20By%20Duration%20Time/README.md) — *Medium* (Netflix)
 - [`[9610]` **Find Students At Median Writing**](002%20Medium/9610%20find%20students%20at%20median%20writing/README.md) — *Medium* (Tech Industry)
 - [`[9624]` **Accommodates-to-bed Ratio**](003%20Hard/9624%20accommodates%20to%20bed%20ratio/README.md) — *Hard* (Airbnb)
 - [`[9628]` **Reviews Bins On Reviews Number**](003%20Hard/9628%20reviews%20bins%20on%20reviews%20number/README.md) — *Hard* (Airbnb)
@@ -439,7 +439,7 @@ Essential reading for senior data engineering technical rounds:
 | `2136` | **Customer Tracking** | 🔴 `Hard` | Amazon | Window Functions & Ranking | [View Solution](003%20Hard/2136%20customer%20tracking/README.md) |
 | `2150` | **Customers Who Purchased The Same Product** | 🟡 `Medium` | Tech Industry | Joins & Relational Data | [View Solution](002%20Medium/2150.%20Customers%20Who%20Purchased%20The%20Same%20Product/README.md) |
 | `2160` | **Oregon's Prior Month's Sales** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/2160.%20Oregon%20S%20Prior%20Month%20S%20Sales/README.md) |
-| `2163` | **Sorting Movies By Duration Time** | 🟡 `Medium` | Netflix | Date & Time Analytics | [View Solution](002%20Medium/2163%20sorting%20movies%20by%20duration%20time/README.md) |
+| `2163` | **Sorting Movies By Duration Time** | 🟡 `Medium` | Netflix | Date & Time Analytics | [View Solution](002%20Medium/2163.%20Sorting%20Movies%20By%20Duration%20Time/README.md) |
 | `9610` | **Find Students At Median Writing** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](002%20Medium/9610%20find%20students%20at%20median%20writing/README.md) |
 | `9613` | **Find The Date With The Highest Opening Stock Price** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9613%20find%20the%20date%20with%20the%20highest%20opening%20stock%20price/README.md) |
 | `9614` | **Find The Average Difference Between Booking And Check-in Dates** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9614.%20Find%20The%20Average%20Difference%20Between%20Booking%20And%20Ch/README.md) |

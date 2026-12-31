@@ -575,7 +575,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 2125 - Process A Refund](PySpark/002%20Medium/2125.%20Process%20A%20Refund/README.md)
 - [StrataScratch Question ID: 2126 - Account Registrations](PySpark/002%20Medium/2126.%20Account%20Registrations/README.md)
 - [StrataScratch Question ID: 2150 - Customers Who Purchased The Same Product](PySpark/002%20Medium/2150.%20Customers%20Who%20Purchased%20The%20Same%20Product/README.md)
-- [StrataScratch Question ID: 2163 - Sorting Movies By Duration Time](PySpark/002%20Medium/2163%20sorting%20movies%20by%20duration%20time/README.md)
+- [StrataScratch Question ID: 2163 - Sorting Movies By Duration Time](PySpark/002%20Medium/2163.%20Sorting%20Movies%20By%20Duration%20Time/README.md)
 - [StrataScratch Question ID: 9610 - Find Students At Median Writing](PySpark/002%20Medium/9610%20find%20students%20at%20median%20writing/README.md)
 - [StrataScratch Question ID: 9613 - Find The Date With The Highest Opening Stock Price](PySpark/002%20Medium/9613%20find%20the%20date%20with%20the%20highest%20opening%20stock%20price/README.md)
 - [StrataScratch Question ID: 9632 - Host Popularity Rental Prices](PySpark/002%20Medium/9632%20host%20popularity%20rental%20prices/README.md)
