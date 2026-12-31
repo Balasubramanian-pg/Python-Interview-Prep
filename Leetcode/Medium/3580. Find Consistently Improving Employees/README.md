@@ -55,3 +55,8 @@ WHERE lt.r3 IS NOT NULL
   AND lt.r2 < lt.r1
 ORDER BY improvement_score DESC, e.name ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- `lt.r3 IS NOT NULL` guarantees the employee has at least 3 reviews.
+- Only **strictly** increasing ratings (`r3 < r2 < r1`) qualify.
