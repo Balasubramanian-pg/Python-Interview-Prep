@@ -19,3 +19,16 @@ Let's build the solution incrementally.
 ### Approach
 
 The reference SQL query filters and projects the required columns directly from the source table(s).
+
+### Reference SQL Solution
+
+```sql
+SELECT COUNT(*) AS accounts_count
+FROM Subscriptions
+WHERE YEAR(start_date) = 2021 OR YEAR(end_date) = 2021 OR (start_date < '2021-01-01' AND end_date > '2021-12-31')
+  AND account_id NOT IN (
+    SELECT account_id
+    FROM Streams
+    WHERE YEAR(stream_date) = 2021
+  )
+```
