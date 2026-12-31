@@ -261,7 +261,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [3554. Find Category Recommendation Pairs](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/3554.%20Find%20Category%20Recommendation%20Pairs/README.md)
 - [3617. Find Students With Study Spiral Pattern](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/3617.%20Find%20Students%20with%20Study%20Spiral%20Pattern/README.md)
 - [569. Median Employee Salary](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/569.%20Median%20Employee%20Salary/README.md)
-- [571. Find Median Given Frequency Of Numbers](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/571.%20Find%20Median%20Given%20Frequency%20of%20Numbers.md)
+- [571. Find Median Given Frequency Of Numbers](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/571.%20Find%20Median%20Given%20Frequency%20of%20Numbers/README.md)
 - [579. Find Cumulative Salary Of An Employee](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/579.%20Find%20Cumulative%20Salary%20of%20an%20Employee.md)
 - [601. Human Traffic Of Stadium](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/601.%20Human%20Traffic%20of%20Stadium.md)
 - [618. Students Report By Geography](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Hard/618.%20Students%20Report%20By%20Geography.md)
