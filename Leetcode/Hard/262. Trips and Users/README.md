@@ -39,3 +39,8 @@ JOIN Users d
 WHERE t.request_at BETWEEN '2013-10-01' AND '2013-10-03'
 GROUP BY t.request_at;
 ```
+
+### Edge Cases & Review Notes
+
+- Both client AND driver must have `banned = 'No'`.
+- Note the exact column alias with a space: `Cancellation Rate`.
