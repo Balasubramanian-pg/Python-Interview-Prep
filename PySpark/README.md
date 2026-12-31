@@ -60,7 +60,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2000]` **Variable Vs Fixed Rates**](003%20Hard/2000.%20Variable%20Vs%20Fixed%20Rates/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[2001]` **Share Of Loan Balance**](001%20Easy/2001.%20Share%20Of%20Loan%20Balance/README.md) — *Easy* (Window Functions & Ranking)
 - [`[2002]` **Submission Types**](003%20Hard/2002.%20Submission%20Types/README.md) — *Hard* (Data Transformation & Analytics)
-- [`[2003]` **Recent Refinance Submissions**](003%20Hard/2003%20recent%20refinance%20submissions/README.md) — *Hard* (Joins & Relational Data)
+- [`[2003]` **Recent Refinance Submissions**](003%20Hard/2003.%20Recent%20Refinance%20Submissions/README.md) — *Hard* (Joins & Relational Data)
 - [`[2012]` **Viewers Turned Streamers**](003%20Hard/2012%20viewers%20turned%20streamers/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[2018]` **Inactive Free Users**](003%20Hard/2018%20inactive%20free%20users/README.md) — *Hard* (Date & Time Analytics)
 - [`[2019]` **Top 2 Users With Most Calls**](003%20Hard/2019%20top%202%20users%20with%20most%20calls/README.md) — *Hard* (Data Transformation & Analytics)
@@ -236,7 +236,7 @@ Essential reading for senior data engineering technical rounds:
 
 
 ### Joins & Relational Data (33 Questions)
-- [`[2003]` **Recent Refinance Submissions**](003%20Hard/2003%20recent%20refinance%20submissions/README.md) — *Hard* (Tech Industry)
+- [`[2003]` **Recent Refinance Submissions**](003%20Hard/2003.%20Recent%20Refinance%20Submissions/README.md) — *Hard* (Tech Industry)
 - [`[2029]` **Most Popular Client For Calls**](003%20Hard/2029%20most%20popular%20client%20for%20calls/README.md) — *Hard* (Tech Industry)
 - [`[2032]` **Signups By Billing Cycle**](002%20Medium/2032.%20Signups%20By%20Billing%20Cycle/README.md) — *Medium* (Tech Industry)
 - [`[2039]` **Products Report Summary**](002%20Medium/2039.%20Products%20Report%20Summary/README.md) — *Medium* (Tech Industry)
@@ -399,7 +399,7 @@ Essential reading for senior data engineering technical rounds:
 | `2000` | **Variable Vs Fixed Rates** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2000.%20Variable%20Vs%20Fixed%20Rates/README.md) |
 | `2001` | **Share Of Loan Balance** | 🟢 `Easy` | Tech Industry | Window Functions & Ranking | [View Solution](001%20Easy/2001.%20Share%20Of%20Loan%20Balance/README.md) |
 | `2002` | **Submission Types** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/2002.%20Submission%20Types/README.md) |
-| `2003` | **Recent Refinance Submissions** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](003%20Hard/2003%20recent%20refinance%20submissions/README.md) |
+| `2003` | **Recent Refinance Submissions** | 🔴 `Hard` | Tech Industry | Joins & Relational Data | [View Solution](003%20Hard/2003.%20Recent%20Refinance%20Submissions/README.md) |
 | `2004` | **Number Of Comments Per User In Past 30 Days** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/2004%20number%20of%20comments%20per%20user%20in%20past%2030%20days/README.md) |
 | `2005` | **Share Of Active Users** | 🔴 `Hard` | Meta / Facebook | Aggregations & Grouping | [View Solution](003%20Hard/2005%20share%20of%20active%20users/README.md) |
 | `2006` | **Users Activity Per Month Day** | 🟢 `Easy` | Meta / Facebook | Aggregations & Grouping | [View Solution](001%20Easy/2006.%20Users%20Activity%20Per%20Month%20Day/README.md) |
