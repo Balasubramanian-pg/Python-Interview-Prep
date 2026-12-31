@@ -145,7 +145,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10065]` **Find Whether The Number Of Seniors Works At Meta Facebook**](002%20Medium/10065.%20Find%20Whether%20The%20Number%20Of%20Seniors%20Works%20At%20Meta%20F/README.md) — *Medium* (Joins & Relational Data)
 - [`[10087]` **Find All Posts Which Were Reacted To With A Heart**](002%20Medium/10087.%20Find%20All%20Posts%20Which%20Were%20Reacted%20To%20With%20A%20Heart/README.md) — *Medium* (Joins & Relational Data)
 - [`[10134]` **Spam Posts**](002%20Medium/10134.%20Spam%20Posts/README.md) — *Medium* (Data Transformation & Analytics)
-- [`[10284]` **Popularity Percentage**](003%20Hard/10284%20popularity%20percentage/README.md) — *Hard* (Aggregations & Grouping)
+- [`[10284]` **Popularity Percentage**](003%20Hard/10284.%20Popularity%20Percentage/README.md) — *Hard* (Aggregations & Grouping)
 - [`[10285]` **Acceptance Rate By Date**](002%20Medium/10285.%20Acceptance%20Rate%20By%20Date/README.md) — *Medium* (Joins & Relational Data)
 - [`[10295]` **Most Active Users On Messenger**](003%20Hard/10295%20most%20active%20users%20on%20messenger/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[10296]` **Meta/facebook Accounts**](002%20Medium/10296.%20Meta%20Facebook%20Accounts/README.md) — *Medium* (Aggregations & Grouping)
@@ -302,7 +302,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10170]` **Gende With Most Doctor Appointments**](001%20Easy/10170.%20Gende%20With%20Most%20Doctor%20Appointments/README.md) — *Easy* (Tech Industry)
 - [`[10176]` **Bikes Last Used**](001%20Easy/10176.%20Bikes%20Last%20Used/README.md) — *Easy* (Tech Industry)
 - [`[10182]` **Number Of Streets Per Zip Code**](002%20Medium/10182.%20Number%20Of%20Streets%20Per%20Zip%20Code/README.md) — *Medium* (Salesforce)
-- [`[10284]` **Popularity Percentage**](003%20Hard/10284%20popularity%20percentage/README.md) — *Hard* (Meta / Facebook)
+- [`[10284]` **Popularity Percentage**](003%20Hard/10284.%20Popularity%20Percentage/README.md) — *Hard* (Meta / Facebook)
 - [`[10296]` **Meta/facebook Accounts**](002%20Medium/10296.%20Meta%20Facebook%20Accounts/README.md) — *Medium* (Meta / Facebook)
 
 ### Data Transformation & Analytics (31 Questions)
@@ -511,7 +511,7 @@ Essential reading for senior data engineering technical rounds:
 | `10182` | **Number Of Streets Per Zip Code** | 🟡 `Medium` | Salesforce | Aggregations & Grouping | [View Solution](002%20Medium/10182.%20Number%20Of%20Streets%20Per%20Zip%20Code/README.md) |
 | `10183` | **Total Cost Of Orders** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/10183.%20Total%20Cost%20Of%20Orders/README.md) |
 | `10283` | **Find The Top-ranked Songs For The Past 30 Years.** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](002%20Medium/10283.%20Find%20The%20Top%20Ranked%20Songs%20For%20The%20Past%2030%20Years/README.md) |
-| `10284` | **Popularity Percentage** | 🔴 `Hard` | Meta / Facebook | Aggregations & Grouping | [View Solution](003%20Hard/10284%20popularity%20percentage/README.md) |
+| `10284` | **Popularity Percentage** | 🔴 `Hard` | Meta / Facebook | Aggregations & Grouping | [View Solution](003%20Hard/10284.%20Popularity%20Percentage/README.md) |
 | `10285` | **Acceptance Rate By Date** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/10285.%20Acceptance%20Rate%20By%20Date/README.md) |
 | `10295` | **Most Active Users On Messenger** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/10295%20most%20active%20users%20on%20messenger/README.md) |
 | `10296` | **Meta/facebook Accounts** | 🟡 `Medium` | Meta / Facebook | Aggregations & Grouping | [View Solution](002%20Medium/10296.%20Meta%20Facebook%20Accounts/README.md) |
