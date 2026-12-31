@@ -86,7 +86,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2160]` **Oregon's Prior Month's Sales**](001%20Easy/2160.%20Oregon%20S%20Prior%20Month%20S%20Sales/README.md) — *Easy* (Joins & Relational Data)
 - [`[9610]` **Find Students At Median Writing**](002%20Medium/9610%20find%20students%20at%20median%20writing/README.md) — *Medium* (Date & Time Analytics)
 - [`[9613]` **Find The Date With The Highest Opening Stock Price**](002%20Medium/9613%20find%20the%20date%20with%20the%20highest%20opening%20stock%20price/README.md) — *Medium* (Aggregations & Grouping)
-- [`[9614]` **Find The Average Difference Between Booking And Check-in Dates**](001%20Easy/9614%20find%20the%20average%20difference%20between%20booking%20and%20ch/README.md) — *Easy* (Aggregations & Grouping)
+- [`[9614]` **Find The Average Difference Between Booking And Check-in Dates**](001%20Easy/9614.%20Find%20The%20Average%20Difference%20Between%20Booking%20And%20Ch/README.md) — *Easy* (Aggregations & Grouping)
 - [`[9615]` **Solo Apartment Search**](001%20Easy/9615%20solo%20apartment%20search/README.md) — *Easy* (Aggregations & Grouping)
 - [`[9650]` **Top 10 Songs 2010**](002%20Medium/9650%20top%2010%20songs%202010/README.md) — *Medium* (Date & Time Analytics)
 - [`[9653]` **Macbookpro User Event Count**](001%20Easy/9653%20macbookpro%20user%20event%20count/README.md) — *Easy* (Aggregations & Grouping)
@@ -280,7 +280,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2102]` **Flags Per Video**](002%20Medium/2102%20flags%20per%20video/README.md) — *Medium* (Tech Industry)
 - [`[2126]` **Account Registrations**](002%20Medium/2126%20account%20registrations/README.md) — *Medium* (Tech Industry)
 - [`[9613]` **Find The Date With The Highest Opening Stock Price**](002%20Medium/9613%20find%20the%20date%20with%20the%20highest%20opening%20stock%20price/README.md) — *Medium* (Tech Industry)
-- [`[9614]` **Find The Average Difference Between Booking And Check-in Dates**](001%20Easy/9614%20find%20the%20average%20difference%20between%20booking%20and%20ch/README.md) — *Easy* (Tech Industry)
+- [`[9614]` **Find The Average Difference Between Booking And Check-in Dates**](001%20Easy/9614.%20Find%20The%20Average%20Difference%20Between%20Booking%20And%20Ch/README.md) — *Easy* (Tech Industry)
 - [`[9615]` **Solo Apartment Search**](001%20Easy/9615%20solo%20apartment%20search/README.md) — *Easy* (Tech Industry)
 - [`[9632]` **Host Popularity Rental Prices**](002%20Medium/9632%20host%20popularity%20rental%20prices/README.md) — *Medium* (Airbnb)
 - [`[9633]` **City With Most Amenities**](003%20Hard/9633%20city%20with%20most%20amenities/README.md) — *Hard* (Airbnb)
@@ -442,7 +442,7 @@ Essential reading for senior data engineering technical rounds:
 | `2163` | **Sorting Movies By Duration Time** | 🟡 `Medium` | Netflix | Date & Time Analytics | [View Solution](002%20Medium/2163%20sorting%20movies%20by%20duration%20time/README.md) |
 | `9610` | **Find Students At Median Writing** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](002%20Medium/9610%20find%20students%20at%20median%20writing/README.md) |
 | `9613` | **Find The Date With The Highest Opening Stock Price** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9613%20find%20the%20date%20with%20the%20highest%20opening%20stock%20price/README.md) |
-| `9614` | **Find The Average Difference Between Booking And Check-in Dates** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9614%20find%20the%20average%20difference%20between%20booking%20and%20ch/README.md) |
+| `9614` | **Find The Average Difference Between Booking And Check-in Dates** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9614.%20Find%20The%20Average%20Difference%20Between%20Booking%20And%20Ch/README.md) |
 | `9615` | **Solo Apartment Search** | 🟢 `Easy` | Tech Industry | Aggregations & Grouping | [View Solution](001%20Easy/9615%20solo%20apartment%20search/README.md) |
 | `9624` | **Accommodates-to-bed Ratio** | 🔴 `Hard` | Airbnb | Date & Time Analytics | [View Solution](003%20Hard/9624%20accommodates%20to%20bed%20ratio/README.md) |
 | `9628` | **Reviews Bins On Reviews Number** | 🔴 `Hard` | Airbnb | Date & Time Analytics | [View Solution](003%20Hard/9628%20reviews%20bins%20on%20reviews%20number/README.md) |
