@@ -21,3 +21,25 @@ Return `first_name`, `type`, and `duration_formatted`, ordered by `type DESC`, `
 ### Approach
 
 Join `Calls` with `Contacts`, rank durations descending within each call `type` using `ROW_NUMBER()`, keep top 3 per type, and format duration as `HH:MM:SS`.
+
+### Reference SQL Solution
+
+```sql
+WITH RankedCalls AS (
+    SELECT
+        ct.first_name,
+        c.type,
+        c.duration,
+        ROW_NUMBER() OVER (PARTITION BY c.type ORDER BY c.duration DESC) AS rn
+    FROM Calls c
+    JOIN Contacts ct
+      ON c.contact_id = ct.id
+)
+SELECT
+    first_name,
+    type,
+    SEC_TO_TIME(duration) AS duration_formatted
+FROM RankedCalls
+WHERE rn <= 3
+ORDER BY type DESC, duration_formatted DESC, first_name DESC;
+```
