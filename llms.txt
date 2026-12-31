@@ -343,7 +343,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [2346. Compute The Rank As A Percentage](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2346.%20Compute%20the%20Rank%20as%20a%20Percentage/README.md)
 - [2372. Calculate The Influence Of Each Salesperson](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2372.%20Calculate%20the%20Influence%20of%20Each%20Salesperson/README.md)
 - [2388. Change Null Values In A Table To The Previous Value](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2388.%20Change%20Null%20Values%20in%20a%20Table%20to%20the%20Previous%20Value/README.md)
-- [2394. Employees With Deductions](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2394.%20Employees%20With%20Deductions.md)
+- [2394. Employees With Deductions](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2394.%20Employees%20With%20Deductions/README.md)
 - [2686. Immediate Food Delivery Iii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2686.%20Immediate%20Food%20Delivery%20III.md)
 - [2688. Find Active Users](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2688.%20Find%20Active%20Users.md)
 - [2738. Count Occurrences In Text](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/2738.%20Count%20Occurrences%20in%20Text.md)
