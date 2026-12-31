@@ -14,4 +14,6 @@ To solve this problem, I need to calculate two metrics for each query_name:
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using `GROUP BY` aggregation, `CASE WHEN` conditional logic.
