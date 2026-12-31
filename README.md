@@ -149,7 +149,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 <summary><strong>LeetCode — Easy (126 guides)</strong></summary>
 
 - [1050. Actors And Directors Who Cooperated At Least Three Times](Leetcode/Easy/1050.%20Actors%20and%20Directors%20Who%20Cooperated%20At%20Least%20Three%20Times/README.md)
-- [1068. Product Sales Analysis I](Leetcode/Easy/1068.%20Product%20Sales%20Analysis%20I.md)
+- [1068. Product Sales Analysis I](Leetcode/Easy/1068.%20Product%20Sales%20Analysis%20I/README.md)
 - [1069. Product Sales Analysis Ii](Leetcode/Easy/1069.%20Product%20Sales%20Analysis%20II.md)
 - [1075. Project Employees I](Leetcode/Easy/1075.%20Project%20Employees%20I.md)
 - [1076. Project Employees Ii](Leetcode/Easy/1076.%20Project%20Employees%20II.md)
