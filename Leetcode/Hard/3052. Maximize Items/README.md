@@ -26,3 +26,53 @@ We'll solve this step-by-step.
 ### Approach
 
 The reference SQL query solves this problem using a CTE (`WITH` clause) to stage intermediate results, `CASE WHEN` conditional logic, `UNION` to combine result sets, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+WITH prime_items AS (
+  SELECT square_footage
+  FROM Inventory
+  WHERE item_type = 'prime_eligible'
+),
+not_prime_items AS (
+  SELECT square_footage
+  FROM Inventory
+  WHERE item_type = 'not_prime'
+),
+prime_stats AS (
+  SELECT
+    COUNT(*) AS item_count,
+    SUM(square_footage) AS total_space
+  FROM prime_items
+),
+max_prime_fit AS (
+  SELECT
+    FLOOR(500000 / total_space) AS combo_count
+  FROM prime_stats
+),
+prime_total AS (
+  SELECT
+    'prime_eligible' AS item_type,
+    combo_count * item_count AS item_count,
+    combo_count * total_space AS used_space
+  FROM max_prime_fit, prime_stats
+),
+not_prime_total AS (
+  SELECT
+    'not_prime' AS item_type,
+    CASE
+      WHEN SUM(square_footage) = 0 THEN 0
+      ELSE FLOOR((500000 - used_space) / SUM(square_footage))
+    END * COUNT(*) AS item_count
+  FROM Inventory, prime_total
+  WHERE item_type = 'not_prime'
+)
+SELECT item_type, item_count
+FROM (
+  SELECT item_type, item_count FROM prime_total
+  UNION ALL
+  SELECT item_type, item_count FROM not_prime_total
+) AS final_result
+ORDER BY item_count DESC
+```
