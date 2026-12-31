@@ -2,3 +2,13 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 584. Find Customer Referee
+
+## Finding Customers Not Referred by Customer ID 2
+
+To solve this problem, I need to identify customers who were not referred by the customer with id = 2. This includes customers who were referred by someone else or not referred at all (referee_id is NULL).
+
+## Solution
+
+*Solution coming soon.*
