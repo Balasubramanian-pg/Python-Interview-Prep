@@ -357,7 +357,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2324. Product Sales Analysis Iv](Leetcode/Medium/2324.%20Product%20Sales%20Analysis%20IV/README.md)
 - [2346. Compute The Rank As A Percentage](Leetcode/Medium/2346.%20Compute%20the%20Rank%20as%20a%20Percentage/README.md)
 - [2372. Calculate The Influence Of Each Salesperson](Leetcode/Medium/2372.%20Calculate%20the%20Influence%20of%20Each%20Salesperson/README.md)
-- [2388. Change Null Values In A Table To The Previous Value](Leetcode/Medium/2388.%20Change%20Null%20Values%20in%20a%20Table%20to%20the%20Previous%20Value.md)
+- [2388. Change Null Values In A Table To The Previous Value](Leetcode/Medium/2388.%20Change%20Null%20Values%20in%20a%20Table%20to%20the%20Previous%20Value/README.md)
 - [2394. Employees With Deductions](Leetcode/Medium/2394.%20Employees%20With%20Deductions.md)
 - [2686. Immediate Food Delivery Iii](Leetcode/Medium/2686.%20Immediate%20Food%20Delivery%20III.md)
 - [2688. Find Active Users](Leetcode/Medium/2688.%20Find%20Active%20Users.md)
