@@ -387,7 +387,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [3182. Find Top Scoring Students](Leetcode/Medium/3182.%20Find%20Top%20Scoring%20Students/README.md)
 - [3204. Bitwise User Permissions Analysis](Leetcode/Medium/3204.%20Bitwise%20User%20Permissions%20Analysis/README.md)
 - [3220. Odd And Even Transactions](Leetcode/Medium/3220.%20Odd%20and%20Even%20Transactions/README.md)
-- [3230. Customer Purchasing Behavior Analysis](Leetcode/Medium/3230.%20Customer%20Purchasing%20Behavior%20Analysis.md)
+- [3230. Customer Purchasing Behavior Analysis](Leetcode/Medium/3230.%20Customer%20Purchasing%20Behavior%20Analysis/README.md)
 - [3252. Premier League Table Ranking Ii](Leetcode/Medium/3252.%20Premier%20League%20Table%20Ranking%20II.md)
 - [3262. Find Overlapping Shifts](Leetcode/Medium/3262.%20Find%20Overlapping%20Shifts.md)
 - [3278. Find Candidates For Data Scientist Position Ii](Leetcode/Medium/3278.%20Find%20Candidates%20for%20Data%20Scientist%20Position%20II.md)
