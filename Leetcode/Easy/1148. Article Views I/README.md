@@ -17,4 +17,6 @@ Return distinct `id` (the `author_id`), ordered by `id ASC`.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Filter rows where `author_id = viewer_id`, take `DISTINCT author_id AS id`, and sort ascending.
