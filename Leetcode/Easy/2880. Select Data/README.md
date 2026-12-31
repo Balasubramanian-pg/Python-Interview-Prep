@@ -14,3 +14,12 @@ Given a pandas `DataFrame` named `students` with columns `student_id`, `name`, a
 ### Approach
 
 Filter rows with boolean indexing `students['student_id'] == 101` and select `['name', 'age']` via `.loc`.
+
+### Python (Pandas) Solution
+
+```python
+import pandas as pd
+
+def selectData(students: pd.DataFrame) -> pd.DataFrame:
+    return students.loc[students['student_id'] == 101, ['name', 'age']]
+```
