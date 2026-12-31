@@ -44,3 +44,8 @@ INSERT INTO Student (student_id, student_name, gender, dept_id) VALUES
 (2, 'Jane', 'F', 1),
 (3, 'Mark', 'M', 2);
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
