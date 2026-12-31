@@ -95,7 +95,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9680]` **Most Profitable Companies**](003%20Hard/9680%20most%20profitable%20companies/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[9712]` **Find The First And Last Times The Maximum Score Was Awarded**](002%20Medium/9712.%20Find%20The%20First%20And%20Last%20Times%20The%20Maximum%20Score%20Wa/README.md) — *Medium* (Aggregations & Grouping)
 - [`[9762]` **Find The Day Of The Week That Most People Check In**](002%20Medium/9762.%20Find%20The%20Day%20Of%20The%20Week%20That%20Most%20People%20Check%20In/README.md) — *Medium* (Aggregations & Grouping)
-- [`[9782]` **Customer Revenue In March**](002%20Medium/9782%20customer%20revenue%20in%20march/README.md) — *Medium* (Aggregations & Grouping)
+- [`[9782]` **Customer Revenue In March**](002%20Medium/9782.%20Customer%20Revenue%20In%20March/README.md) — *Medium* (Aggregations & Grouping)
 - [`[9845]` **April Admin Employees**](001%20Easy/9845.%20April%20Admin%20Employees/README.md) — *Easy* (Joins & Relational Data)
 - [`[9847]` **Workers By Department Since April**](001%20Easy/9847.%20Workers%20By%20Department%20Since%20April/README.md) — *Easy* (Joins & Relational Data)
 - [`[9870]` **Highest Salary**](002%20Medium/9870%20highest%20salary/README.md) — *Medium* (Aggregations & Grouping)
@@ -287,7 +287,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9653]` **Macbookpro User Event Count**](001%20Easy/9653.%20Macbookpro%20User%20Event%20Count/README.md) — *Easy* (Tech Industry)
 - [`[9712]` **Find The First And Last Times The Maximum Score Was Awarded**](002%20Medium/9712.%20Find%20The%20First%20And%20Last%20Times%20The%20Maximum%20Score%20Wa/README.md) — *Medium* (Tech Industry)
 - [`[9762]` **Find The Day Of The Week That Most People Check In**](002%20Medium/9762.%20Find%20The%20Day%20Of%20The%20Week%20That%20Most%20People%20Check%20In/README.md) — *Medium* (Tech Industry)
-- [`[9782]` **Customer Revenue In March**](002%20Medium/9782%20customer%20revenue%20in%20march/README.md) — *Medium* (Tech Industry)
+- [`[9782]` **Customer Revenue In March**](002%20Medium/9782.%20Customer%20Revenue%20In%20March/README.md) — *Medium* (Tech Industry)
 - [`[9814]` **Counting Instances In Text**](003%20Hard/9814%20counting%20instances%20in%20text/README.md) — *Hard* (Google)
 - [`[9870]` **Highest Salary**](002%20Medium/9870%20highest%20salary/README.md) — *Medium* (Tech Industry)
 - [`[9895]` **Duplicate Emails**](001%20Easy/9895.%20Duplicate%20Emails/README.md) — *Easy* (Tech Industry)
@@ -458,7 +458,7 @@ Essential reading for senior data engineering technical rounds:
 | `9712` | **Find The First And Last Times The Maximum Score Was Awarded** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9712.%20Find%20The%20First%20And%20Last%20Times%20The%20Maximum%20Score%20Wa/README.md) |
 | `9762` | **Find The Day Of The Week That Most People Check In** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9762.%20Find%20The%20Day%20Of%20The%20Week%20That%20Most%20People%20Check%20In/README.md) |
 | `9781` | **Processed Ticket Rate By Type** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/9781.%20Processed%20Ticket%20Rate%20By%20Type/README.md) |
-| `9782` | **Customer Revenue In March** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9782%20customer%20revenue%20in%20march/README.md) |
+| `9782` | **Customer Revenue In March** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9782.%20Customer%20Revenue%20In%20March/README.md) |
 | `9791` | **Views Per Keyword** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/9791%20views%20per%20keyword/README.md) |
 | `9794` | **Words With Two Vowels** | 🔴 `Hard` | Google | Data Transformation & Analytics | [View Solution](003%20Hard/9794%20words%20with%20two%20vowels/README.md) |
 | `9814` | **Counting Instances In Text** | 🔴 `Hard` | Google | Aggregations & Grouping | [View Solution](003%20Hard/9814%20counting%20instances%20in%20text/README.md) |
