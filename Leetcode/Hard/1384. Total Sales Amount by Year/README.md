@@ -61,3 +61,7 @@ ORDER BY
     spy.product_id,
     spy.report_year;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
