@@ -18,4 +18,6 @@ Return `Day` and `Cancellation Rate` in any order.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Join `Trips` to `Users` twice (once for client, once for driver), filter to unbanned users and dates `2013-10-01`..`2013-10-03`, and compute the daily cancellation ratio rounded to 2 decimals.
