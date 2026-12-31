@@ -36,3 +36,8 @@ SELECT
         question_id
     LIMIT 1;
 ```
+
+### Edge Cases & Review Notes
+
+- Check rounding precision and guard against division by zero on empty groups.
+- Confirm tie-breaker sort columns and directions match the specification.
