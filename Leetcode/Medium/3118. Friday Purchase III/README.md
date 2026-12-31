@@ -74,3 +74,8 @@ ORDER BY
     mf.week_of_month, 
     mf.membership;
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
+- Confirm tie-breaker sort columns and directions match the specification.
