@@ -57,3 +57,8 @@ JOIN Friendship f ON
     cl.user1_id = f.user1_id AND
     cl.user2_id = f.user2_id
 ```
+
+### Edge Cases & Review Notes
+
+- Use `COUNT(DISTINCT ...)` carefully when source tables can contain duplicate rows.
+- Keep row-level filters in `WHERE` and group-level filters in `HAVING`.
