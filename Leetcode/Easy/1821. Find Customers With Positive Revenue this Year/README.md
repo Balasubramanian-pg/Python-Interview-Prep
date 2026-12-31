@@ -26,3 +26,8 @@ SELECT customer_id
 FROM Customers
 WHERE year = 2021 AND revenue > 0
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
