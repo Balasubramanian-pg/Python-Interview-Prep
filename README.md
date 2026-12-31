@@ -373,7 +373,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2989. Class Performance](Leetcode/Medium/2989.%20Class%20Performance/README.md)
 - [2993. Friday Purchases I](Leetcode/Medium/2993.%20Friday%20Purchases%20I/README.md)
 - [3050. Pizza Toppings Cost Analysis](Leetcode/Medium/3050.%20Pizza%20Toppings%20Cost%20Analysis/README.md)
-- [3054. Binary Tree Nodes](Leetcode/Medium/3054.%20Binary%20Tree%20Nodes.md)
+- [3054. Binary Tree Nodes](Leetcode/Medium/3054.%20Binary%20Tree%20Nodes/README.md)
 - [3055. Top Percentile Fraud](Leetcode/Medium/3055.%20Top%20Percentile%20Fraud.md)
 - [3056. Snaps Analysis](Leetcode/Medium/3056.%20Snaps%20Analysis.md)
 - [3058. Friends With No Mutual Friends](Leetcode/Medium/3058.%20Friends%20With%20No%20Mutual%20Friends.md)
