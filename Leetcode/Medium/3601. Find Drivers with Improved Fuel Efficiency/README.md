@@ -48,3 +48,8 @@ WHERE h.first_half_avg IS NOT NULL
   AND h.second_half_avg > h.first_half_avg
 ORDER BY efficiency_improvement DESC, d.driver_name ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Compute `efficiency_improvement` from unrounded averages, then round to 2 decimal places.
+- Exclude drivers who only drove in one half of the year.
