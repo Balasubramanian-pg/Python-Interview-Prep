@@ -19,4 +19,6 @@ Return `employee_id`, `name`, and `improvement_score`, ordered by `improvement_s
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Number each employee's reviews from newest to oldest (`rn = 1, 2, 3`), pivot the last 3 ratings via conditional `MAX`, and keep strictly increasing sequences (`r3 < r2 < r1`).
