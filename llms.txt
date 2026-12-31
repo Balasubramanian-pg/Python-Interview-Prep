@@ -160,7 +160,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [2853. Highest Salaries Difference](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/2853.%20Highest%20Salaries%20Difference/README.md)
 - [2877. Create A Dataframe From List](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/2877.%20Create%20a%20DataFrame%20from%20List/README.md)
 - [2878. Get The Size Of A Dataframe](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/2878.%20Get%20the%20Size%20of%20a%20DataFrame/README.md)
-- [2879. Display The First Three Rows](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/2879.%20Display%20the%20First%20Three%20Rows.md)
+- [2879. Display The First Three Rows](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/2879.%20Display%20the%20First%20Three%20Rows/README.md)
 - [2880. Select Data](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/2880.%20Select%20Data.md)
 - [2881. Create A New Column](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/2881.%20Create%20a%20New%20Column.md)
 - [2882. Drop Duplicate Rows](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/2882.%20Drop%20Duplicate%20Rows.md)
