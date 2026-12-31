@@ -26,3 +26,8 @@ The reference SQL query filters and projects the required columns directly from 
 SELECT DATE_FORMAT(day, '%W, %M %d, %Y') AS day
 FROM Days
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
