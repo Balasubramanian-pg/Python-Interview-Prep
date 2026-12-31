@@ -23,3 +23,19 @@ ORDER BY 1;
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    followee AS follower,
+    COUNT(*) AS num
+FROM
+    Follow
+WHERE
+    followee IN (SELECT follower FROM Follow)
+GROUP BY
+    followee
+ORDER BY
+    follower;
+```
