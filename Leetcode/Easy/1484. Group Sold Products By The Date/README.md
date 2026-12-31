@@ -19,3 +19,18 @@ To solve this problem, I need to:
 ### Approach
 
 The reference SQL query solves this problem using `GROUP BY` aggregation, `DISTINCT` to eliminate duplicates, `ORDER BY` to match required output ordering.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    sell_date,
+    COUNT(DISTINCT product) AS num_sold,
+    GROUP_CONCAT(DISTINCT product ORDER BY product SEPARATOR ',') AS products
+FROM
+    Activities
+GROUP BY
+    sell_date
+ORDER BY
+    sell_date;
+```
