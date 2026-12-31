@@ -309,7 +309,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [176. Second Highest Salary](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/176.%20Second%20Highest%20Salary/README.md)
 - [177. Nth Highest Salary](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/177.%20Nth%20Highest%20Salary/README.md)
 - [178. Rank Scores](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/178.%20Rank%20Scores/README.md)
-- [1783. Grand Slam Titles](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1783.%20Grand%20Slam%20Titles.md)
+- [1783. Grand Slam Titles](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1783.%20Grand%20Slam%20Titles/README.md)
 - [180. Consecutive Numbers](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/180.%20Consecutive%20Numbers.md)
 - [1811. Find Interview Candidates](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1811.%20Find%20Interview%20Candidates.md)
 - [1831. Maximum Transaction Each Day](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/1831.%20Maximum%20Transaction%20Each%20Day.md)
