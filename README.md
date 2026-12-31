@@ -380,7 +380,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [3087. Find Trending Hashtags](Leetcode/Medium/3087.%20Find%20Trending%20Hashtags/README.md)
 - [3089. Find Bursty Behavior](Leetcode/Medium/3089.%20Find%20Bursty%20Behavior/README.md)
 - [3118. Friday Purchase Iii](Leetcode/Medium/3118.%20Friday%20Purchase%20III/README.md)
-- [3124. Find Longest Calls](Leetcode/Medium/3124.%20Find%20Longest%20Calls.md)
+- [3124. Find Longest Calls](Leetcode/Medium/3124.%20Find%20Longest%20Calls/README.md)
 - [3126. Server Utilization Time](Leetcode/Medium/3126.%20Server%20Utilization%20Time.md)
 - [3140. Consecutive Available Seats Ii](Leetcode/Medium/3140.%20Consecutive%20Available%20Seats%20II.md)
 - [3166. Calculate Parking Fees And Duration](Leetcode/Medium/3166.%20Calculate%20Parking%20Fees%20and%20Duration.md)
