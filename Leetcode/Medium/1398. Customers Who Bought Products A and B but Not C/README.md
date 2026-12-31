@@ -18,4 +18,6 @@ Table: `Customers`
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using `ORDER BY` to match required output ordering.
