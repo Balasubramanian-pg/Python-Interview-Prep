@@ -255,7 +255,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [3198. Find Cities In Each State](Leetcode/Easy/3198.%20Find%20Cities%20in%20Each%20State/README.md)
 - [3246. Premier League Table Ranking](Leetcode/Easy/3246.%20Premier%20League%20Table%20Ranking/README.md)
 - [3358. Books With Null Ratings](Leetcode/Easy/3358.%20Books%20with%20NULL%20Ratings/README.md)
-- [3415. Find Products With Three Consecutive Digits](Leetcode/Easy/3415.%20Find%20Products%20with%20Three%20Consecutive%20Digits.md)
+- [3415. Find Products With Three Consecutive Digits](Leetcode/Easy/3415.%20Find%20Products%20with%20Three%20Consecutive%20Digits/README.md)
 - [3436. Find Valid Emails](Leetcode/Easy/3436.%20Find%20Valid%20Emails.md)
 - [3465. Find Products With Valid Serial Numbers](Leetcode/Easy/3465.%20Find%20Products%20with%20Valid%20Serial%20Numbers.md)
 - [3570. Find Books With No Available Copies](Leetcode/Easy/3570.%20Find%20Books%20with%20No%20Available%20Copies.md)
