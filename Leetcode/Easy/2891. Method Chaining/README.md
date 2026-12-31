@@ -14,3 +14,15 @@ Given a pandas `DataFrame` named `animals` with columns `name`, `species`, `age`
 ### Approach
 
 Chain filtering (`weight > 100`), sorting (`weight` descending), and selecting the single-column DataFrame `[['name']]`.
+
+### Python (Pandas) Solution
+
+```python
+import pandas as pd
+
+def findHeavyAnimals(animals: pd.DataFrame) -> pd.DataFrame:
+    return (
+        animals[animals['weight'] > 100]
+        .sort_values(by='weight', ascending=False)[['name']]
+    )
+```
