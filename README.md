@@ -174,7 +174,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1378. Replace Employee Id With The Unique Identifier](Leetcode/Easy/1378.%20Replace%20Employee%20ID%20With%20The%20Unique%20Identifier/README.md)
 - [1407. Top Travellers](Leetcode/Easy/1407.%20Top%20Travellers/README.md)
 - [1421. Npv Queries](Leetcode/Easy/1421.%20NPV%20Queries/README.md)
-- [1435. Create A Session Bar Chart](Leetcode/Easy/1435.%20Create%20a%20Session%20Bar%20Chart.md)
+- [1435. Create A Session Bar Chart](Leetcode/Easy/1435.%20Create%20a%20Session%20Bar%20Chart/README.md)
 - [1484. Group Sold Products By The Date](Leetcode/Easy/1484.%20Group%20Sold%20Products%20By%20The%20Date.md)
 - [1495. Friendly Movies Streamed Last Month](Leetcode/Easy/1495.%20Friendly%20Movies%20Streamed%20Last%20Month.md)
 - [1517. Find Users With Valid E Mails](Leetcode/Easy/1517.%20Find%20Users%20With%20Valid%20E-Mails.md)
