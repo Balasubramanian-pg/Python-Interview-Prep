@@ -197,7 +197,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [596. Classes With At Least 5 Students](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/596.%20Classes%20With%20at%20Least%205%20Students/README.md)
 - [597. Friend Requests I](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/597.%20Friend%20Requests%20I/README.md)
 - [603. Consecutive Available Seats](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/603.%20Consecutive%20Available%20Seats/README.md)
-- [607. Sales Person](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/607.%20Sales%20Person.md)
+- [607. Sales Person](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/607.%20Sales%20Person/README.md)
 - [610. Triangle Judgement](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/610.%20Triangle%20Judgement.md)
 - [613. Shortest Distance In A Line](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/613.%20Shortest%20Distance%20in%20a%20Line.md)
 - [619. Biggest Single Number](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Easy/619.%20Biggest%20Single%20Number.md)
