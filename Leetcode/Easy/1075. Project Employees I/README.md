@@ -15,3 +15,14 @@ Table: `Project`
 ### Approach
 
 The reference SQL query solves this problem using table joins to combine related entities, `GROUP BY` aggregation.
+
+### Reference SQL Solution
+
+```sql
+SELECT
+    Project.project_id,
+    ROUND(AVG(Employee.experience_years), 2) AS average_years
+FROM Project
+JOIN Employee ON Project.employee_id = Employee.employee_id
+GROUP BY Project.project_id;
+```
