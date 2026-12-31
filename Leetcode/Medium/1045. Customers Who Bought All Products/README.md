@@ -80,3 +80,13 @@ Therefore, customers with `customer_id` 1 and 3 are the ones who bought all prod
 ### Approach
 
 The reference SQL query solves this problem using table joins to combine related entities, `GROUP BY` aggregation, `HAVING` to filter aggregated groups, `DISTINCT` to eliminate duplicates.
+
+### Reference SQL Solution
+
+```sql
+SELECT c.customer_id
+FROM Customer c
+JOIN Product p ON c.product_key = p.product_key
+GROUP BY c.customer_id
+HAVING COUNT(DISTINCT c.product_key) = (SELECT COUNT(*) FROM Product);
+```
