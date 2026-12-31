@@ -21,4 +21,6 @@ Return `user_id`, `name`, and `traveled distance`, ordered by `user_id` ascendin
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+`LEFT JOIN` `Users` to `Rides` on `user_id`, sum `distance` with `COALESCE(..., 0)`, group by `user_id, name`, and order by `user_id ASC`.
