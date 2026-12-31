@@ -36,3 +36,7 @@ WHERE REGEXP_EXTRACT(email, r'@(.+)$') LIKE '%.com'
 GROUP BY email_domain
 ORDER BY email_domain;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
