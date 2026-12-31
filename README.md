@@ -221,7 +221,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2329. Product Sales Analysis V](Leetcode/Easy/2329.%20Product%20Sales%20Analysis%20V/README.md)
 - [2339. All The Matches Of The League](Leetcode/Easy/2339.%20All%20the%20Matches%20of%20the%20League/README.md)
 - [2356. Number Of Unique Subjects Taught By Each Teacher](Leetcode/Easy/2356.%20Number%20of%20Unique%20Subjects%20Taught%20by%20Each%20Teacher/README.md)
-- [2377. Sort The Olympic Table](Leetcode/Easy/2377.%20Sort%20the%20Olympic%20Table.md)
+- [2377. Sort The Olympic Table](Leetcode/Easy/2377.%20Sort%20the%20Olympic%20Table/README.md)
 - [2480. Form A Chemical Bond](Leetcode/Easy/2480.%20Form%20a%20Chemical%20Bond.md)
 - [2504. Concatenate The Name And The Profession](Leetcode/Easy/2504.%20Concatenate%20the%20Name%20and%20the%20Profession.md)
 - [2668. Find Latest Salaries](Leetcode/Easy/2668.%20Find%20Latest%20Salaries.md)
