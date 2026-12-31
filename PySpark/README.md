@@ -147,7 +147,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10134]` **Spam Posts**](002%20Medium/10134%20spam%20posts/README.md) — *Medium* (Data Transformation & Analytics)
 - [`[10284]` **Popularity Percentage**](003%20Hard/10284%20popularity%20percentage/README.md) — *Hard* (Aggregations & Grouping)
 - [`[10285]` **Acceptance Rate By Date**](002%20Medium/10285%20acceptance%20rate%20by%20date/README.md) — *Medium* (Joins & Relational Data)
-- [`[10295]` **Most Active Users On Messenger**](003%20Hard/10295%20most%20active%20users%20on%20messenger.md) — *Hard* (Data Transformation & Analytics)
+- [`[10295]` **Most Active Users On Messenger**](003%20Hard/10295%20most%20active%20users%20on%20messenger/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[10296]` **Meta/facebook Accounts**](002%20Medium/10296%20meta%20facebook%20accounts/README.md) — *Medium* (Aggregations & Grouping)
 - [`[10297]` **Comments Distribution**](003%20Hard/10297%20comments%20distribution.md) — *Hard* (Joins & Relational Data)
 - [`[10352]` **Users By Average Session Time**](003%20Hard/10352%20users%20by%20average%20session%20time.md) — *Hard* (Window Functions & Ranking)
@@ -331,7 +331,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10068]` **User Email Labels**](002%20Medium/10068%20user%20email%20labels/README.md) — *Medium* (Google)
 - [`[10073]` **Favorite Host Nationality**](002%20Medium/10073%20favorite%20host%20nationality/README.md) — *Medium* (Airbnb)
 - [`[10134]` **Spam Posts**](002%20Medium/10134%20spam%20posts/README.md) — *Medium* (Meta / Facebook)
-- [`[10295]` **Most Active Users On Messenger**](003%20Hard/10295%20most%20active%20users%20on%20messenger.md) — *Hard* (Meta / Facebook)
+- [`[10295]` **Most Active Users On Messenger**](003%20Hard/10295%20most%20active%20users%20on%20messenger/README.md) — *Hard* (Meta / Facebook)
 - [`[10301]` **Expensive Projects**](003%20Hard/10301%20expensive%20projects.md) — *Hard* (Microsoft)
 - [`[10304]` **Risky Projects**](003%20Hard/10304%20risky%20projects.md) — *Hard* (LinkedIn)
 - [`[10310]` **Class Performance**](003%20Hard/10310%20class%20performance.md) — *Hard* (Tech Industry)
@@ -513,7 +513,7 @@ Essential reading for senior data engineering technical rounds:
 | `10283` | **Find The Top-ranked Songs For The Past 30 Years.** | 🟡 `Medium` | Tech Industry | Date & Time Analytics | [View Solution](002%20Medium/10283%20find%20the%20top%20ranked%20songs%20for%20the%20past%2030%20years/README.md) |
 | `10284` | **Popularity Percentage** | 🔴 `Hard` | Meta / Facebook | Aggregations & Grouping | [View Solution](003%20Hard/10284%20popularity%20percentage/README.md) |
 | `10285` | **Acceptance Rate By Date** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/10285%20acceptance%20rate%20by%20date/README.md) |
-| `10295` | **Most Active Users On Messenger** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/10295%20most%20active%20users%20on%20messenger.md) |
+| `10295` | **Most Active Users On Messenger** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/10295%20most%20active%20users%20on%20messenger/README.md) |
 | `10296` | **Meta/facebook Accounts** | 🟡 `Medium` | Meta / Facebook | Aggregations & Grouping | [View Solution](002%20Medium/10296%20meta%20facebook%20accounts/README.md) |
 | `10297` | **Comments Distribution** | 🔴 `Hard` | Meta / Facebook | Joins & Relational Data | [View Solution](003%20Hard/10297%20comments%20distribution.md) |
 | `10299` | **Finding Updated Records** | 🟢 `Easy` | Microsoft | Window Functions & Ranking | [View Solution](001%20Easy/10299%20finding%20updated%20records/README.md) |

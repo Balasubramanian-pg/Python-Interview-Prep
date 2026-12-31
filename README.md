@@ -602,7 +602,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [StrataScratch Question ID: 10171 - Find The Genre Of The Person With The Most Number Of Oscar Winnings](PySpark/003%20Hard/10171%20find%20the%20genre%20of%20the%20person%20with%20the%20most%20number%20/README.md)
 - [StrataScratch Question ID: 10172 - Best Selling Item](PySpark/003%20Hard/10172%20best%20selling%20item/README.md)
 - [StrataScratch Question ID: 10284 - Popularity Percentage](PySpark/003%20Hard/10284%20popularity%20percentage/README.md)
-- [StrataScratch Question ID: 10295 - Most Active Users On Messenger](PySpark/003%20Hard/10295%20most%20active%20users%20on%20messenger.md)
+- [StrataScratch Question ID: 10295 - Most Active Users On Messenger](PySpark/003%20Hard/10295%20most%20active%20users%20on%20messenger/README.md)
 - [StrataScratch Question ID: 10297 - Comments Distribution](PySpark/003%20Hard/10297%20comments%20distribution.md)
 - [StrataScratch Question ID: 10301 - Expensive Projects](PySpark/003%20Hard/10301%20expensive%20projects.md)
 - [StrataScratch Question ID: 10302 - Distance Per Dollar](PySpark/003%20Hard/10302%20distance%20per%20dollar.md)
