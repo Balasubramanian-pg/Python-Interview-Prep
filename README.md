@@ -406,7 +406,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [3601. Find Drivers With Improved Fuel Efficiency](Leetcode/Medium/3601.%20Find%20Drivers%20with%20Improved%20Fuel%20Efficiency/README.md)
 - [3611. Find Overbooked Employees](Leetcode/Medium/3611.%20Find%20Overbooked%20Employees/README.md)
 - [3626. Find Stores With Inventory Imbalance](Leetcode/Medium/3626.%20Find%20Stores%20with%20Inventory%20Imbalance/README.md)
-- [534. Game Play Analysis Iii](Leetcode/Medium/534.%20Game%20Play%20Analysis%20III.md)
+- [534. Game Play Analysis Iii](Leetcode/Medium/534.%20Game%20Play%20Analysis%20III/README.md)
 - [550. Game Play Analysis Iv](Leetcode/Medium/550.%20Game%20Play%20Analysis%20IV.md)
 - [570. Managers With At Least 5 Direct Reports](Leetcode/Medium/570.%20Managers%20with%20at%20Least%205%20Direct%20Reports.md)
 - [574. Winning Candidate](Leetcode/Medium/574.%20Winning%20Candidate.md)
