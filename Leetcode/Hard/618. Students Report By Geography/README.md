@@ -11,4 +11,6 @@ Let me solve this problem step by step, sharing my thought process as I work thr
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using window functions for ranking or row-to-row comparisons, `GROUP BY` aggregation, `ORDER BY` to match required output ordering.
