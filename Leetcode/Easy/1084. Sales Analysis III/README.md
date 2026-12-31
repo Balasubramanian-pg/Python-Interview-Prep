@@ -17,3 +17,22 @@ To solve this problem, I need to identify products that were sold exclusively du
 ### Approach
 
 The reference SQL query filters and projects the required columns directly from the source table(s).
+
+### Reference SQL Solution
+
+```sql
+SELECT p.product_id, p.product_name
+FROM Product p
+WHERE p.product_id IN (
+    -- Products sold in Q1 2019
+    SELECT s.product_id
+    FROM Sales s
+    WHERE s.sale_date BETWEEN '2019-01-01' AND '2019-03-31'
+)
+AND p.product_id NOT IN (
+    -- Products sold outside Q1 2019
+    SELECT s.product_id
+    FROM Sales s
+    WHERE s.sale_date < '2019-01-01' OR s.sale_date > '2019-03-31'
+);
+```
