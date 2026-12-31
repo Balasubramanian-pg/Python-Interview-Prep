@@ -2,3 +2,23 @@
 Difficulty: Easy
 Date: 2025-07-29
 ---
+
+# 596. Classes With at Least 5 Students
+
+## Finding Classes with At Least 5 Students
+
+## Overview
+
+> [!NOTE]  
+> This problem demonstrates the use of GROUP BY with HAVING clause to filter aggregated results, and the importance of counting distinct values.
+
+## 1. Problem Description
+
+### 1.1 Table Structure
+
+> [!TIP]  
+> The courses table tracks student enrollments with a simple two-column structure.
+
+## Solution
+
+*Solution coming soon.*
