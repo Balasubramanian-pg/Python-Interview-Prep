@@ -29,3 +29,8 @@ The reference SQL query solves this problem using a CTE (`WITH` clause) to stage
 -- Each pair of teams plays twice: once with team A as home and team B as away, and vice versa
 -- For n teams, there will be n*(n-1) total matches
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
