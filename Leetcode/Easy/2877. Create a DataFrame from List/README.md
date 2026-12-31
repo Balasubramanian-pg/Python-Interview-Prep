@@ -11,4 +11,6 @@ Write a function that accepts a 2D list `student_data` containing `[student_id, 
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Pass the 2D list directly to `pd.DataFrame` with explicit column names `['student_id', 'age']`.
