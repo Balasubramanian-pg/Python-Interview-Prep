@@ -32,3 +32,8 @@ JOIN Coordinates c2 ON c1.X = c2.Y AND c1.Y = c2.X
 WHERE c1.X <= c1.Y; -- Filter to keep only pairs where the first coordinate satisfies X <= Y
 -- This selects the (X, Y) from the first half of each symmetric pair, but only if X <= Y for that coordinate.
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm duplicate rows, `NULL` values, and empty result sets behave as expected.
+- Verify output column names match the exact required schema.
