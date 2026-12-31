@@ -33,3 +33,7 @@ FROM Cinema
 WHERE id % 2 = 1 AND LOWER(description) != 'boring'
 ORDER BY rating DESC;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
