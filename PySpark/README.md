@@ -176,7 +176,7 @@ Essential reading for senior data engineering technical rounds:
 
 ### Google (7 Questions)
 - [`[9794]` **Words With Two Vowels**](003%20Hard/9794.%20Words%20With%20Two%20Vowels/README.md) — *Hard* (Data Transformation & Analytics)
-- [`[9814]` **Counting Instances In Text**](003%20Hard/9814%20counting%20instances%20in%20text/README.md) — *Hard* (Aggregations & Grouping)
+- [`[9814]` **Counting Instances In Text**](003%20Hard/9814.%20Counting%20Instances%20In%20Text/README.md) — *Hard* (Aggregations & Grouping)
 - [`[9817]` **Count Occurrences Of Words In Drafts**](002%20Medium/9817.%20Count%20Occurrences%20Of%20Words%20In%20Drafts/README.md) — *Medium* (Date & Time Analytics)
 - [`[9818]` **File Contents Shuffle**](003%20Hard/9818%20file%20contents%20shuffle/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[9823]` **Common Letters**](003%20Hard/9823%20common%20letters/README.md) — *Hard* (Data Transformation & Analytics)
@@ -288,7 +288,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9712]` **Find The First And Last Times The Maximum Score Was Awarded**](002%20Medium/9712.%20Find%20The%20First%20And%20Last%20Times%20The%20Maximum%20Score%20Wa/README.md) — *Medium* (Tech Industry)
 - [`[9762]` **Find The Day Of The Week That Most People Check In**](002%20Medium/9762.%20Find%20The%20Day%20Of%20The%20Week%20That%20Most%20People%20Check%20In/README.md) — *Medium* (Tech Industry)
 - [`[9782]` **Customer Revenue In March**](002%20Medium/9782.%20Customer%20Revenue%20In%20March/README.md) — *Medium* (Tech Industry)
-- [`[9814]` **Counting Instances In Text**](003%20Hard/9814%20counting%20instances%20in%20text/README.md) — *Hard* (Google)
+- [`[9814]` **Counting Instances In Text**](003%20Hard/9814.%20Counting%20Instances%20In%20Text/README.md) — *Hard* (Google)
 - [`[9870]` **Highest Salary**](002%20Medium/9870.%20Highest%20Salary/README.md) — *Medium* (Tech Industry)
 - [`[9895]` **Duplicate Emails**](001%20Easy/9895.%20Duplicate%20Emails/README.md) — *Easy* (Tech Industry)
 - [`[9905]` **Highest Target Under Manager**](001%20Easy/9905.%20Highest%20Target%20Under%20Manager/README.md) — *Easy* (Salesforce)
@@ -461,7 +461,7 @@ Essential reading for senior data engineering technical rounds:
 | `9782` | **Customer Revenue In March** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9782.%20Customer%20Revenue%20In%20March/README.md) |
 | `9791` | **Views Per Keyword** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/9791.%20Views%20Per%20Keyword/README.md) |
 | `9794` | **Words With Two Vowels** | 🔴 `Hard` | Google | Data Transformation & Analytics | [View Solution](003%20Hard/9794.%20Words%20With%20Two%20Vowels/README.md) |
-| `9814` | **Counting Instances In Text** | 🔴 `Hard` | Google | Aggregations & Grouping | [View Solution](003%20Hard/9814%20counting%20instances%20in%20text/README.md) |
+| `9814` | **Counting Instances In Text** | 🔴 `Hard` | Google | Aggregations & Grouping | [View Solution](003%20Hard/9814.%20Counting%20Instances%20In%20Text/README.md) |
 | `9817` | **Count Occurrences Of Words In Drafts** | 🟡 `Medium` | Google | Date & Time Analytics | [View Solution](002%20Medium/9817.%20Count%20Occurrences%20Of%20Words%20In%20Drafts/README.md) |
 | `9818` | **File Contents Shuffle** | 🔴 `Hard` | Google | Data Transformation & Analytics | [View Solution](003%20Hard/9818%20file%20contents%20shuffle/README.md) |
 | `9823` | **Common Letters** | 🔴 `Hard` | Google | Data Transformation & Analytics | [View Solution](003%20Hard/9823%20common%20letters/README.md) |
