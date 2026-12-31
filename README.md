@@ -197,7 +197,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [1741. Find Total Time Spent By Each Employee](Leetcode/Easy/1741.%20Find%20Total%20Time%20Spent%20by%20Each%20Employee/README.md)
 - [175. Combine Two Tables](Leetcode/Easy/175.%20Combine%20Two%20Tables/README.md)
 - [1757. Recyclable And Low Fat Products](Leetcode/Easy/1757.%20Recyclable%20and%20Low%20Fat%20Products/README.md)
-- [1777. Product'S Price For Each Store](Leetcode/Easy/1777.%20Product%27s%20Price%20for%20Each%20Store.md)
+- [1777. Product'S Price For Each Store](Leetcode/Easy/1777.%20Product%27s%20Price%20for%20Each%20Store/README.md)
 - [1789. Primary Department For Each Employee](Leetcode/Easy/1789.%20Primary%20Department%20for%20Each%20Employee.md)
 - [1795. Rearrange Products Table](Leetcode/Easy/1795.%20Rearrange%20Products%20Table.md)
 - [1809. Ad Free Sessions](Leetcode/Easy/1809.%20Ad-Free%20Sessions.md)
