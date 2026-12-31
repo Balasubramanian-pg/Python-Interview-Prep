@@ -75,3 +75,8 @@ ORDER BY
     th.team_name ASC,
     th.half_number ASC
 ```
+
+### Edge Cases & Review Notes
+
+- Verify `NULL` handling and `COALESCE`/`IFNULL` defaults for unmatched rows.
+- Confirm tie-breaker sort columns and directions match the specification.
