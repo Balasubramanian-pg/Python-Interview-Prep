@@ -138,7 +138,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[2007]` **Rank Variance Per Country**](003%20Hard/2007.%20Rank%20Variance%20Per%20Country/README.md) — *Hard* (Filtering & Conditional Logic)
 - [`[2062]` **Questions In Second Quarter**](003%20Hard/2062.%20Questions%20In%20Second%20Quarter/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[9781]` **Processed Ticket Rate By Type**](002%20Medium/9781.%20Processed%20Ticket%20Rate%20By%20Type/README.md) — *Medium* (Joins & Relational Data)
-- [`[9791]` **Views Per Keyword**](003%20Hard/9791%20views%20per%20keyword/README.md) — *Hard* (Data Transformation & Analytics)
+- [`[9791]` **Views Per Keyword**](003%20Hard/9791.%20Views%20Per%20Keyword/README.md) — *Hard* (Data Transformation & Analytics)
 - [`[10046]` **Top 5 States With 5 Star Businesses**](003%20Hard/10046.%20Top%205%20States%20With%205%20Star%20Businesses/README.md) — *Hard* (Window Functions & Ranking)
 - [`[10049]` **Reviews Of Categories**](002%20Medium/10049.%20Reviews%20Of%20Categories/README.md) — *Medium* (Aggregations & Grouping)
 - [`[10061]` **Popularity Of Hack**](001%20Easy/10061.%20Popularity%20Of%20Hack/README.md) — *Easy* (Date & Time Analytics)
@@ -321,7 +321,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[9642]` **Find The Number Of Unique Properties**](003%20Hard/9642.%20Find%20The%20Number%20Of%20Unique%20Properties/README.md) — *Hard* (Airbnb)
 - [`[9672]` **Count The Unique Origin Airports**](001%20Easy/9672.%20Count%20The%20Unique%20Origin%20Airports/README.md) — *Easy* (Tech Industry)
 - [`[9680]` **Most Profitable Companies**](003%20Hard/9680.%20Most%20Profitable%20Companies/README.md) — *Hard* (Tech Industry)
-- [`[9791]` **Views Per Keyword**](003%20Hard/9791%20views%20per%20keyword/README.md) — *Hard* (Meta / Facebook)
+- [`[9791]` **Views Per Keyword**](003%20Hard/9791.%20Views%20Per%20Keyword/README.md) — *Hard* (Meta / Facebook)
 - [`[9794]` **Words With Two Vowels**](003%20Hard/9794%20words%20with%20two%20vowels/README.md) — *Hard* (Google)
 - [`[9818]` **File Contents Shuffle**](003%20Hard/9818%20file%20contents%20shuffle/README.md) — *Hard* (Google)
 - [`[9823]` **Common Letters**](003%20Hard/9823%20common%20letters/README.md) — *Hard* (Google)
@@ -459,7 +459,7 @@ Essential reading for senior data engineering technical rounds:
 | `9762` | **Find The Day Of The Week That Most People Check In** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9762.%20Find%20The%20Day%20Of%20The%20Week%20That%20Most%20People%20Check%20In/README.md) |
 | `9781` | **Processed Ticket Rate By Type** | 🟡 `Medium` | Meta / Facebook | Joins & Relational Data | [View Solution](002%20Medium/9781.%20Processed%20Ticket%20Rate%20By%20Type/README.md) |
 | `9782` | **Customer Revenue In March** | 🟡 `Medium` | Tech Industry | Aggregations & Grouping | [View Solution](002%20Medium/9782.%20Customer%20Revenue%20In%20March/README.md) |
-| `9791` | **Views Per Keyword** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/9791%20views%20per%20keyword/README.md) |
+| `9791` | **Views Per Keyword** | 🔴 `Hard` | Meta / Facebook | Data Transformation & Analytics | [View Solution](003%20Hard/9791.%20Views%20Per%20Keyword/README.md) |
 | `9794` | **Words With Two Vowels** | 🔴 `Hard` | Google | Data Transformation & Analytics | [View Solution](003%20Hard/9794%20words%20with%20two%20vowels/README.md) |
 | `9814` | **Counting Instances In Text** | 🔴 `Hard` | Google | Aggregations & Grouping | [View Solution](003%20Hard/9814%20counting%20instances%20in%20text/README.md) |
 | `9817` | **Count Occurrences Of Words In Drafts** | 🟡 `Medium` | Google | Date & Time Analytics | [View Solution](002%20Medium/9817.%20Count%20Occurrences%20Of%20Words%20In%20Drafts/README.md) |
