@@ -14,3 +14,11 @@ To solve this problem, I need to identify customers who were not referred by the
 ### Approach
 
 The reference SQL query filters and projects the required columns directly from the source table(s).
+
+### Reference SQL Solution
+
+```sql
+SELECT name
+FROM Customer
+WHERE referee_id IS NULL OR referee_id != 2;
+```
