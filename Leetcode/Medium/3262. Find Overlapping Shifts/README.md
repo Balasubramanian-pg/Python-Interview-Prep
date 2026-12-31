@@ -51,3 +51,7 @@ GROUP BY
 ORDER BY
     employee_id ASC;
 ```
+
+### Edge Cases & Review Notes
+
+- Confirm tie-breaker sort columns and directions match the specification.
