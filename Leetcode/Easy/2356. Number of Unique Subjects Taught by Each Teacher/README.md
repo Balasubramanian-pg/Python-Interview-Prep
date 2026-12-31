@@ -17,4 +17,6 @@ Return `teacher_id` and `cnt` in any order.
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+Group `Teacher` by `teacher_id` and count distinct `subject_id` values.
