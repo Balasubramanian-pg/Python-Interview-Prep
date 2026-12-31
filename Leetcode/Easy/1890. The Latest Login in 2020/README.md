@@ -11,4 +11,6 @@ To solve this problem, I need to identify the most recent login timestamp for ea
 
 ## Solution
 
-*Solution coming soon.*
+### Approach
+
+The reference SQL query solves this problem using `GROUP BY` aggregation.
