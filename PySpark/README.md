@@ -129,7 +129,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10315]` **Cities With The Most Expensive Homes**](002%20Medium/10315%20cities%20with%20the%20most%20expensive%20homes/README.md) — *Medium* (Filtering & Conditional Logic)
 - [`[10318]` **New Products**](002%20Medium/10318%20new%20products/README.md) — *Medium* (Joins & Relational Data)
 - [`[10353]` **Workers With The Highest Salaries**](001%20Easy/10353%20workers%20with%20the%20highest%20salaries/README.md) — *Easy* (Joins & Relational Data)
-- [`[10354]` **Most Profitable Companies**](003%20Hard/10354%20most%20profitable%20companies.md) — *Hard* (Data Transformation & Analytics)
+- [`[10354]` **Most Profitable Companies**](003%20Hard/10354%20most%20profitable%20companies/README.md) — *Hard* (Data Transformation & Analytics)
 
 ### Meta / Facebook (20 Questions)
 - [`[2004]` **Number Of Comments Per User In Past 30 Days**](003%20Hard/2004%20number%20of%20comments%20per%20user%20in%20past%2030%20days.md) — *Hard* (Data Transformation & Analytics)
@@ -336,7 +336,7 @@ Essential reading for senior data engineering technical rounds:
 - [`[10304]` **Risky Projects**](003%20Hard/10304%20risky%20projects/README.md) — *Hard* (LinkedIn)
 - [`[10310]` **Class Performance**](003%20Hard/10310%20class%20performance/README.md) — *Hard* (Tech Industry)
 - [`[10324]` **Distances Traveled**](003%20Hard/10324%20distances%20traveled/README.md) — *Hard* (Lyft)
-- [`[10354]` **Most Profitable Companies**](003%20Hard/10354%20most%20profitable%20companies.md) — *Hard* (Tech Industry)
+- [`[10354]` **Most Profitable Companies**](003%20Hard/10354%20most%20profitable%20companies/README.md) — *Hard* (Tech Industry)
 
 ### Window Functions & Ranking (19 Questions)
 - [`[2001]` **Share Of Loan Balance**](001%20Easy/2001%20share%20of%20loan%20balance/README.md) — *Easy* (Tech Industry)
@@ -532,7 +532,7 @@ Essential reading for senior data engineering technical rounds:
 | `10351` | **Activity Rank** | 🟡 `Medium` | Google | Window Functions & Ranking | [View Solution](002%20Medium/10351%20activity%20rank/README.md) |
 | `10352` | **Users By Average Session Time** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10352%20users%20by%20average%20session%20time/README.md) |
 | `10353` | **Workers With The Highest Salaries** | 🟢 `Easy` | Tech Industry | Joins & Relational Data | [View Solution](001%20Easy/10353%20workers%20with%20the%20highest%20salaries/README.md) |
-| `10354` | **Most Profitable Companies** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/10354%20most%20profitable%20companies.md) |
+| `10354` | **Most Profitable Companies** | 🔴 `Hard` | Tech Industry | Data Transformation & Analytics | [View Solution](003%20Hard/10354%20most%20profitable%20companies/README.md) |
 | `10548` | **Top Actor Ratings By Genre** | 🔴 `Hard` | Meta / Facebook | Window Functions & Ranking | [View Solution](003%20Hard/10548%20top%20actor%20ratings%20by%20genre.md) |
 | `10553` | **Finding Purchases** | 🟡 `Medium` | Amazon | Window Functions & Ranking | [View Solution](002%20Medium/10553%20finding%20purchases/README.md) |
 
