@@ -227,7 +227,7 @@ All **524 lesson guides** are linked directly below by module and difficulty. Ex
 - [2668. Find Latest Salaries](Leetcode/Easy/2668.%20Find%20Latest%20Salaries/README.md)
 - [2669. Count Artist Occurrences On Spotify Ranking List](Leetcode/Easy/2669.%20Count%20Artist%20Occurrences%20On%20Spotify%20Ranking%20List/README.md)
 - [2687. Bikes Last Time Used](Leetcode/Easy/2687.%20Bikes%20Last%20Time%20Used/README.md)
-- [2830. Total Traveled Distance](Leetcode/Easy/2830.%20Total%20Traveled%20Distance.md)
+- [2830. Total Traveled Distance](Leetcode/Easy/2830.%20Total%20Traveled%20Distance/README.md)
 - [2853. Highest Salaries Difference](Leetcode/Easy/2853.%20Highest%20Salaries%20Difference.md)
 - [2877. Create A Dataframe From List](Leetcode/Easy/2877.%20Create%20a%20DataFrame%20from%20List.md)
 - [2878. Get The Size Of A Dataframe](Leetcode/Easy/2878.%20Get%20the%20Size%20of%20a%20DataFrame.md)
