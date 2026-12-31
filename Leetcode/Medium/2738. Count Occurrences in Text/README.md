@@ -69,3 +69,7 @@ SELECT
     total_bear AS count
 FROM TotalWordCounts;
 ```
+
+### Edge Cases & Review Notes
+
+- Check rounding precision and guard against division by zero on empty groups.
