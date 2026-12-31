@@ -367,7 +367,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [3118. Friday Purchase Iii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3118.%20Friday%20Purchase%20III/README.md)
 - [3124. Find Longest Calls](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3124.%20Find%20Longest%20Calls/README.md)
 - [3126. Server Utilization Time](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3126.%20Server%20Utilization%20Time/README.md)
-- [3140. Consecutive Available Seats Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3140.%20Consecutive%20Available%20Seats%20II.md)
+- [3140. Consecutive Available Seats Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3140.%20Consecutive%20Available%20Seats%20II/README.md)
 - [3166. Calculate Parking Fees And Duration](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3166.%20Calculate%20Parking%20Fees%20and%20Duration.md)
 - [3182. Find Top Scoring Students](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3182.%20Find%20Top%20Scoring%20Students.md)
 - [3204. Bitwise User Permissions Analysis](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3204.%20Bitwise%20User%20Permissions%20Analysis.md)
