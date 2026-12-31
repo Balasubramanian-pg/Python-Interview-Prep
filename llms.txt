@@ -373,7 +373,7 @@ The README also preserves a 69-pattern guide distinguishing junior Python code f
 - [3204. Bitwise User Permissions Analysis](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3204.%20Bitwise%20User%20Permissions%20Analysis/README.md)
 - [3220. Odd And Even Transactions](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3220.%20Odd%20and%20Even%20Transactions/README.md)
 - [3230. Customer Purchasing Behavior Analysis](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3230.%20Customer%20Purchasing%20Behavior%20Analysis/README.md)
-- [3252. Premier League Table Ranking Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3252.%20Premier%20League%20Table%20Ranking%20II.md)
+- [3252. Premier League Table Ranking Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3252.%20Premier%20League%20Table%20Ranking%20II/README.md)
 - [3262. Find Overlapping Shifts](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3262.%20Find%20Overlapping%20Shifts.md)
 - [3278. Find Candidates For Data Scientist Position Ii](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3278.%20Find%20Candidates%20for%20Data%20Scientist%20Position%20II.md)
 - [3293. Calculate Product Final Price](https://github.com/Balasubramanian-pg/Python-Interview-Prep/blob/main/Leetcode/Medium/3293.%20Calculate%20Product%20Final%20Price.md)
